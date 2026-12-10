@@ -1,0 +1,43 @@
+{"id":"template.ja-en.domain.gaming.play","direction":"ja-en","pattern":"{game}しよ","slots":{"game":"game"},"modes":{"standard":"Let's play {game}"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.played","direction":"ja-en","pattern":"きのう{game}した","slots":{"game":"game"},"modes":{"standard":"I played {game} yesterday"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.own","direction":"ja-en","pattern":"{game}持ってる？","slots":{"game":"game"},"modes":{"standard":"Do you have {game}?"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.buy","direction":"ja-en","pattern":"{game}買った","slots":{"game":"game"},"modes":{"standard":"I bought {game}"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.started","direction":"ja-en","pattern":"{game}始めたよ","slots":{"game":"game"},"modes":{"standard":"I just started {game}"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.finished","direction":"ja-en","pattern":"{game}クリアした","slots":{"game":"game"},"modes":{"standard":"I beat {game}"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.recommend","direction":"ja-en","pattern":"{game}おすすめだよ","slots":{"game":"game"},"modes":{"standard":"I recommend {game}"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.gaming.online","direction":"ja-en","pattern":"{game}で遊んでる","slots":{"game":"game"},"modes":{"standard":"I'm playing {game}"},"category":"domain.gaming","priority":90}
+{"id":"template.ja-en.domain.music.listening","direction":"ja-en","pattern":"{song}聴いてる","slots":{"song":"song"},"modes":{"standard":"I'm listening to {song}"},"category":"domain.music","priority":90}
+{"id":"template.ja-en.domain.music.sing","direction":"ja-en","pattern":"{song}歌える？","slots":{"song":"song"},"modes":{"standard":"Can you sing {song}?"},"category":"domain.music","priority":90}
+{"id":"template.ja-en.domain.music.put_on","direction":"ja-en","pattern":"{song}かけて","slots":{"song":"song"},"modes":{"standard":"Put on {song}"},"category":"domain.music","priority":90}
+{"id":"template.ja-en.domain.music.learn_song","direction":"ja-en","pattern":"{song}練習してる","slots":{"song":"song"},"modes":{"standard":"I'm practicing {song}"},"category":"domain.music","priority":90}
+{"id":"template.ja-en.domain.music.artist_fan","direction":"ja-en","pattern":"{artist}のファンです","slots":{"artist":"artist"},"modes":{"standard":"I'm a fan of {artist}"},"category":"domain.music","priority":90}
+{"id":"template.ja-en.domain.music.artist_listen","direction":"ja-en","pattern":"{artist}よく聴く","slots":{"artist":"artist"},"modes":{"standard":"I listen to {artist} a lot"},"category":"domain.music","priority":90}
+{"id":"template.ja-en.domain.food.want_food","direction":"ja-en","pattern":"{food}食べたい","slots":{"food":"food"},"modes":{"standard":"I feel like {food}"},"category":"domain.food","priority":90}
+{"id":"template.ja-en.domain.food.taste","direction":"ja-en","pattern":"{food}ってどんな味？","slots":{"food":"food"},"modes":{"standard":"What does {food} taste like?"},"category":"domain.food","priority":90}
+{"id":"template.ja-en.domain.food.order","direction":"ja-en","pattern":"{food}を注文した","slots":{"food":"food"},"modes":{"standard":"I ordered {food}"},"category":"domain.food","priority":90}
+{"id":"template.ja-en.domain.geography.move_to","direction":"ja-en","pattern":"{place}に引っ越した","slots":{"place":"place"},"modes":{"standard":"I moved to {place}"},"category":"domain.geography","priority":90}
+{"id":"template.ja-en.domain.geography.want_visit","direction":"ja-en","pattern":"いつか{place}に行きたい","slots":{"place":"place"},"modes":{"standard":"I'd love to visit {place} someday"},"category":"domain.geography","priority":90}
+{"id":"template.ja-en.domain.sports.team_win","direction":"ja-en","pattern":"{team}が勝った","slots":{"team":"team"},"modes":{"standard":"{team} won"},"category":"domain.sports","priority":90}
+{"id":"template.ja-en.domain.sports.team_performance","direction":"ja-en","pattern":"{team}どうだった？","slots":{"team":"team"},"modes":{"standard":"How did {team} do?"},"category":"domain.sports","priority":90}
+{"id":"template.ja-en.domain.brands.chose_brand","direction":"ja-en","pattern":"{brand}にした","slots":{"brand":"brand"},"modes":{"standard":"I went with {brand}"},"category":"domain.brands","priority":90}
+{"id":"template.ja-en.domain.animals.spotted_animal","direction":"ja-en","pattern":"{animal}がいた","slots":{"animal":"animal"},"modes":{"standard":"I spotted one {animal}"},"category":"domain.animals","priority":90}
+{"id":"template.ja-en.domain.people.about_person","direction":"ja-en","pattern":"{person}について教えて","slots":{"person":"person"},"modes":{"standard":"Tell me about {person}"},"category":"domain.people","priority":90}
+{"id":"template.en-ja.domain.gaming.play","direction":"en-ja","pattern":"Let's play {game}","slots":{"game":"game"},"modes":{"standard":"{game}しよ"},"category":"domain.gaming","priority":90}
+{"id":"template.en-ja.domain.gaming.played","direction":"en-ja","pattern":"I played {game} yesterday","slots":{"game":"game"},"modes":{"standard":"きのう{game}で遊んだ"},"category":"domain.gaming","priority":90}
+{"id":"template.en-ja.domain.gaming.start","direction":"en-ja","pattern":"I just started {game}","slots":{"game":"game"},"modes":{"standard":"{game}始めたばっか"},"category":"domain.gaming","priority":90}
+{"id":"template.en-ja.domain.gaming.finished","direction":"en-ja","pattern":"I beat {game}","slots":{"game":"game"},"modes":{"standard":"{game}クリアした"},"category":"domain.gaming","priority":90}
+{"id":"template.en-ja.domain.gaming.own","direction":"en-ja","pattern":"Do you play {game}?","slots":{"game":"game"},"modes":{"standard":"{game}やってる？"},"category":"domain.gaming","priority":90}
+{"id":"template.en-ja.domain.music.listen","direction":"en-ja","pattern":"I'm listening to {song}","slots":{"song":"song"},"modes":{"standard":"{song}聴いてる"},"category":"domain.music","priority":90}
+{"id":"template.en-ja.domain.music.sing","direction":"en-ja","pattern":"Can you sing {song}?","slots":{"song":"song"},"modes":{"standard":"{song}歌える？"},"category":"domain.music","priority":90}
+{"id":"template.en-ja.domain.music.artist_fan","direction":"en-ja","pattern":"I'm a fan of {artist}","slots":{"artist":"artist"},"modes":{"standard":"{artist}のファンです"},"category":"domain.music","priority":90}
+{"id":"template.en-ja.domain.music.artist_live","direction":"en-ja","pattern":"I've seen {artist} live","slots":{"artist":"artist"},"modes":{"standard":"{artist}のライブに行ったことある"},"category":"domain.music","priority":90}
+{"id":"template.en-ja.domain.food.feel_like","direction":"en-ja","pattern":"I feel like {food}","slots":{"food":"food"},"modes":{"standard":"{food}食べたい"},"category":"domain.food","priority":90}
+{"id":"template.en-ja.domain.food.recommend_food","direction":"en-ja","pattern":"I recommend {food}","slots":{"food":"food"},"modes":{"standard":"{food}がおすすめ"},"category":"domain.food","priority":90}
+{"id":"template.en-ja.domain.food.taste","direction":"en-ja","pattern":"What does {food} taste like?","slots":{"food":"food"},"modes":{"standard":"{food}ってどんな味？"},"category":"domain.food","priority":90}
+{"id":"template.en-ja.domain.geography.move","direction":"en-ja","pattern":"I moved to {place}","slots":{"place":"place"},"modes":{"standard":"{place}に引っ越したよ"},"category":"domain.geography","priority":90}
+{"id":"template.en-ja.domain.geography.stay","direction":"en-ja","pattern":"I'm staying in {place}","slots":{"place":"place"},"modes":{"standard":"{place}に泊まってる"},"category":"domain.geography","priority":90}
+{"id":"template.en-ja.domain.sports.team_won","direction":"en-ja","pattern":"{team} won","slots":{"team":"team"},"modes":{"standard":"{team}が勝った"},"category":"domain.sports","priority":90}
+{"id":"template.en-ja.domain.sports.root_for","direction":"en-ja","pattern":"I support {team}","slots":{"team":"team"},"modes":{"standard":"{team}を応援してる"},"category":"domain.sports","priority":90}
+{"id":"template.en-ja.domain.brands.brand_choice","direction":"en-ja","pattern":"I went with {brand}","slots":{"brand":"brand"},"modes":{"standard":"{brand}にした"},"category":"domain.brands","priority":90}
+{"id":"template.en-ja.domain.animals.animal_spotted","direction":"en-ja","pattern":"I spotted one {animal}","slots":{"animal":"animal"},"modes":{"standard":"{animal}を1匹見かけた"},"category":"domain.animals","priority":90}
+{"id":"template.en-ja.domain.people.person_about","direction":"en-ja","pattern":"Tell me about {person}","slots":{"person":"person"},"modes":{"standard":"{person}について教えて"},"category":"domain.people","priority":90}

@@ -43,6 +43,7 @@ jobs:
         run: |
           python -m unittest discover -s tests
           node --test tests/*.test.mjs
+          python scripts/evaluate.py --split holdout --output .build/evaluation.json
       - name: Benchmark smoke test
         run: python scripts/benchmark.py --sizes 1000,10000 --output .build/benchmarks.json
       - if: inputs.pages

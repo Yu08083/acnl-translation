@@ -2,6 +2,7 @@ __pycache__/
 .build/
 docs/api/
 docs/assets/client.mjs
+docs/assets/hybrid.mjs
 docs/third-party-notices.txt
 data/external/
 *.exe

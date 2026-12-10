@@ -1,0 +1,40 @@
+{"id":"short-chat.001","direction":"ja-en","group":"wsd","input":"ソフトがまた落ちた","accepted":["The software crashed again","The game crashed again"],"context":["software"]}
+{"id":"short-chat.002","direction":"ja-en","group":"wsd","input":"次の面接も落ちた","accepted":["I failed the next interview too","I didn't pass the next interview either"],"context":["selection"]}
+{"id":"short-chat.003","direction":"ja-en","group":"wsd","input":"崖から石が落ちた","accepted":["A rock fell off the cliff","A stone fell from the cliff"],"context":["physical"]}
+{"id":"short-chat.004","direction":"ja-en","group":"wsd","input":"窓側の席取って","accepted":["Book a window seat, please","Get a window seat, please"],"context":["booking"]}
+{"id":"short-chat.005","direction":"ja-en","group":"wsd","input":"髪のリボン取って","accepted":["Take the ribbon out of my hair","Take off the hair ribbon"],"context":["removal"]}
+{"id":"short-chat.006","direction":"ja-en","group":"wsd","input":"ドアに鍵をかけた","accepted":["I locked the door","I locked up"]}
+{"id":"short-chat.007","direction":"ja-en","group":"wsd","input":"予算を超えそうでやばい","accepted":["Looks like I'm going over budget","This is bad. I'm about to go over budget"],"context":["negative"]}
+{"id":"short-chat.008","direction":"ja-en","group":"grammar","input":"来ないなら閉めるね","accepted":["I'll close it if you're not coming","If you're not coming, I'll close it"]}
+{"id":"short-chat.009","direction":"ja-en","group":"morphology","input":"もう手紙送った？","accepted":["Did you send the letter already?","Have you sent the letter yet?"]}
+{"id":"short-chat.010","direction":"ja-en","group":"morphology","input":"何も聞こえなかったよ","accepted":["I didn't hear anything","I couldn't hear a thing"]}
+{"id":"short-chat.011","direction":"ja-en","group":"mixed","input":"Devin、島に着いたよ","accepted":["Devin, I got to the island","Devin, I'm on the island now"],"context":["acnl"]}
+{"id":"short-chat.012","direction":"ja-en","group":"mixed","input":"Lina、19時に来て","accepted":["Lina, come at 19:00","Lina, come at 7 PM"]}
+{"id":"short-chat.013","direction":"ja-en","group":"context","input":"金の網、売ってる？","accepted":["Are you selling a golden net?","Do you have a golden net for sale?"],"context":["acnl"]}
+{"id":"short-chat.014","direction":"ja-en","group":"context","input":"まめつぶの店ってどこ？","accepted":["Where's Timmy and Tommy's shop?","Where's the Nooklings' store?"],"context":["acnl"]}
+{"id":"short-chat.015","direction":"ja-en","group":"slang","input":"それ地味にうれしい","accepted":["That low-key makes me happy","That actually makes me pretty happy"],"context":["chat","meme"]}
+{"id":"short-chat.016","direction":"ja-en","group":"name","input":"ケント見かけた？","accepted":["Have you seen Digby?","Did you see Digby?"],"context":["acnl"]}
+{"id":"short-chat.017","direction":"ja-en","group":"chat","input":"また次回やろ","accepted":["Let's play again next time","Let's do it again next time"]}
+{"id":"short-chat.018","direction":"ja-en","group":"unknown","input":"〈ぺぎθテネ9〉","accepted":["〈ぺぎθテネ9〉"],"preserve":true}
+{"id":"short-chat.019","direction":"ja-en","group":"typo","input":"ｲﾏから ｴｷいく","accepted":["I'm going to the station now","I'm heading to the station now"],"corrections":true}
+{"id":"short-chat.020","direction":"ja-en","group":"typo","input":"あっちむいいて","accepted":["Look over there","Look the other way","Turn that way"],"corrections":true}
+{"id":"short-chat.021","direction":"en-ja","group":"wsd","input":"Pick me up at the bridge.","accepted":["橋まで迎えに来て","橋で迎えに来て"],"context":["transport"]}
+{"id":"short-chat.022","direction":"en-ja","group":"wsd","input":"Pick up the blue bag.","accepted":["青いバッグを拾って","青いかばんを取って"],"context":["collection"]}
+{"id":"short-chat.023","direction":"en-ja","group":"wsd","input":"I turned down the job.","accepted":["その仕事は断った","その仕事の話を断った"],"context":["refusal"]}
+{"id":"short-chat.024","direction":"en-ja","group":"wsd","input":"Turn the sound down.","accepted":["音を小さくして","音量を下げて"],"context":["audio"]}
+{"id":"short-chat.025","direction":"en-ja","group":"wsd","input":"He took his hat off.","accepted":["彼は帽子を脱いだ","彼が帽子を外した"],"context":["clothing"]}
+{"id":"short-chat.026","direction":"en-ja","group":"wsd","input":"The plane took off.","accepted":["飛行機が離陸した","飛行機が飛び立った"],"context":["aircraft"]}
+{"id":"short-chat.027","direction":"en-ja","group":"wsd","input":"I can't make it tonight.","accepted":["今夜は行けない","今夜は参加できない","今晩は無理"]}
+{"id":"short-chat.028","direction":"en-ja","group":"grammar","input":"Wait till I get there.","accepted":["着くまで待って","私が着くまで待ってて"]}
+{"id":"short-chat.029","direction":"en-ja","group":"morphology","input":"I've sent both letters.","accepted":["手紙は両方送ったよ","手紙を2通とも送った"]}
+{"id":"short-chat.030","direction":"en-ja","group":"example","input":"Can you see the river?","accepted":["川が見える？","川見える？"]}
+{"id":"short-chat.031","direction":"en-ja","group":"mixed","input":"Meet at Re-Tail at 8.","accepted":["8時にR・パーカーズで集合","8時にRパーカーズで待ち合わせ"],"context":["acnl"]}
+{"id":"short-chat.032","direction":"en-ja","group":"mixed","input":"Jo, 500 Bells is enough.","accepted":["Jo、500ベルで足りるよ","Jo、500ベルで十分だよ"],"context":["acnl"]}
+{"id":"short-chat.033","direction":"en-ja","group":"context","input":"Caught a coelacanth!","accepted":["シーラカンスが釣れた！","シーラカンス釣った！"],"context":["acnl"]}
+{"id":"short-chat.034","direction":"en-ja","group":"context","input":"Can I sell turnips here?","accepted":["ここでカブ売ってもいい？","ここでカブは売れる？"],"context":["acnl"]}
+{"id":"short-chat.035","direction":"en-ja","group":"slang","input":"dw I can wait","accepted":["心配しないで、待てるよ","大丈夫、待ってるよ"],"context":["chat"]}
+{"id":"short-chat.036","direction":"en-ja","group":"name","input":"Luna is in the Dream Suite.","accepted":["ゆめみは夢見の館にいるよ","ゆめみが夢見の館にいる"],"context":["acnl"]}
+{"id":"short-chat.037","direction":"en-ja","group":"chat","input":"I'll bring my own net.","accepted":["自分のあみを持っていくね","自分の虫あみを持ってくよ"],"context":["acnl"]}
+{"id":"short-chat.038","direction":"en-ja","group":"unknown","input":"vexzulq-9💠","accepted":["vexzulq-9💠"],"preserve":true}
+{"id":"short-chat.039","direction":"en-ja","group":"typo","input":"plese open the gate","accepted":["改札を開けてください","改札開けて"],"context":["acnl"],"corrections":true}
+{"id":"short-chat.040","direction":"en-ja","group":"typo","input":"I cant finnd my rod","accepted":["つりざおが見つからない","釣り竿が見つからない"],"context":["acnl"],"corrections":true}

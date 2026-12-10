@@ -1,0 +1,3052 @@
+{
+  "dataset": "holdout",
+  "cases": 69,
+  "method": "accepted-rendering match",
+  "profiles": {
+    "exact": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 39.835,
+      "maxMs": 142.27,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "normalized": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 33.746,
+      "maxMs": 164.306,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "morphology": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 47.522,
+      "maxMs": 206.012,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "grammar": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 42.547,
+      "maxMs": 243.347,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "examples": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 31.382,
+      "maxMs": 190.548,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "context": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 30.48,
+      "maxMs": 189.268,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "hybrid": {
+      "counts": {
+        "untranslated": 65,
+        "correct": 4
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 9
+        },
+        "morphology": {
+          "untranslated": 8
+        },
+        "example": {
+          "untranslated": 4
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5
+        },
+        "slang": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 5
+        },
+        "chat": {
+          "untranslated": 4
+        },
+        "unknown": {
+          "correct": 4
+        },
+        "typo": {
+          "untranslated": 5
+        }
+      },
+      "medianMs": 26.991,
+      "maxMs": 162.879,
+      "mismatches": [
+        {
+          "id": "holdout.001",
+          "method": "unchanged",
+          "text": "出かける前に母へ電話をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.002",
+          "method": "unchanged",
+          "text": "うっかりノートに水をかけちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.003",
+          "method": "unchanged",
+          "text": "ライブの前に整理券を取ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.004",
+          "method": "unchanged",
+          "text": "色が落ちるから濡らさないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.005",
+          "method": "unchanged",
+          "text": "雨が上がったら公園で会おう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.006",
+          "method": "unchanged",
+          "text": "前列で見られるとかやばい、楽しみ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.007",
+          "method": "unchanged",
+          "text": "鍵がどこにもない、やばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.008",
+          "method": "unchanged",
+          "text": "Could you pick up Sora after practice?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.009",
+          "method": "unchanged",
+          "text": "I can pick up the package Friday morning",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.010",
+          "method": "unchanged",
+          "text": "I'll pass on the extra ticket",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.011",
+          "method": "unchanged",
+          "text": "Would you pass it on to Kai before lunch?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.012",
+          "method": "unchanged",
+          "text": "The flight took off just before noon",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.013",
+          "method": "unchanged",
+          "text": "Did you turn down the invite to the party?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.014",
+          "method": "unchanged",
+          "text": "The old batteries died halfway through the tour",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.015",
+          "method": "unchanged",
+          "text": "駅に着いたら連絡するね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.016",
+          "method": "unchanged",
+          "text": "知らない番号には出ないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.017",
+          "method": "unchanged",
+          "text": "来られる人だけで始めよう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.018",
+          "method": "unchanged",
+          "text": "ここでは走っても大丈夫？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.019",
+          "method": "unchanged",
+          "text": "海が見えるところまで歩こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.020",
+          "method": "unchanged",
+          "text": "I would've gone if it hadn't rained",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.021",
+          "method": "unchanged",
+          "text": "Please tell me when the gate opens",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.022",
+          "method": "unchanged",
+          "text": "Would you mind keeping the gate open?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.023",
+          "method": "unchanged",
+          "text": "If you're still online, I'll send it now",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.024",
+          "method": "unchanged",
+          "text": "にんじん、まだ食べられない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.025",
+          "method": "unchanged",
+          "text": "あの魚、一度も釣れなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.026",
+          "method": "unchanged",
+          "text": "新しくできた店を見に行ってた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.027",
+          "method": "unchanged",
+          "text": "今週はぜんぜん眠れてない",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.028",
+          "method": "unchanged",
+          "text": "I didn't realize you'd already left",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.029",
+          "method": "unchanged",
+          "text": "I'd already put both items away",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.030",
+          "method": "unchanged",
+          "text": "The flowers haven't grown back yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.031",
+          "method": "unchanged",
+          "text": "When I checked, the shop was closing",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.032",
+          "method": "unchanged",
+          "text": "帰り道にコンビニ寄ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.033",
+          "method": "unchanged",
+          "text": "ベルは玄関の横に置いといたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.034",
+          "method": "unchanged",
+          "text": "I was just about to make some tea",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.035",
+          "method": "unchanged",
+          "text": "I only meant it as a compliment",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.036",
+          "method": "unchanged",
+          "text": "Kai、19:30に博物館で集合ね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.037",
+          "method": "unchanged",
+          "text": "そのURLあとでDiscordに投げとくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.038",
+          "method": "unchanged",
+          "text": "Mina、バッテリーあと10%だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.039",
+          "method": "unchanged",
+          "text": "Maya, are you coming to みどり村 at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.040",
+          "method": "unchanged",
+          "text": "I left the きんのオノ by the station",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.041",
+          "method": "unchanged",
+          "text": "Can we play マイクラ again next week?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.042",
+          "method": "unchanged",
+          "text": "スプラのバイトに行こう",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.043",
+          "method": "unchanged",
+          "text": "暁のメンバーって誰だった？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.044",
+          "method": "unchanged",
+          "text": "この村のカブ価、夕方まで変わらないよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.045",
+          "method": "unchanged",
+          "text": "I finally ran into a shiny on Route 3",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.046",
+          "method": "unchanged",
+          "text": "Can I come over to catalog that lamp?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.047",
+          "method": "unchanged",
+          "text": "ほんまに今来れるん？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.048",
+          "method": "unchanged",
+          "text": "あの映画しぬほどおもろかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.049",
+          "method": "unchanged",
+          "text": "brb my cat stole my seat",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.050",
+          "method": "unchanged",
+          "text": "NGL that was kind of a mess",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.051",
+          "method": "unchanged",
+          "text": "wyd after dinner?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.052",
+          "method": "unchanged",
+          "text": "しずえにお礼を言いに行こ",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.053",
+          "method": "unchanged",
+          "text": "ルイージで先に遊んでて",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.054",
+          "method": "unchanged",
+          "text": "ヨルシカのライブに初めて行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.055",
+          "method": "unchanged",
+          "text": "Find Whitney near the bridge",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.056",
+          "method": "unchanged",
+          "text": "Wisp didn't show up this time",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.057",
+          "method": "unchanged",
+          "text": "帰ったら写真送るね",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.058",
+          "method": "unchanged",
+          "text": "明日は午後からなら空いてる",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.059",
+          "method": "unchanged",
+          "text": "Let me know if you need a ride",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.060",
+          "method": "unchanged",
+          "text": "Do you feel like grabbing a bite later?",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.065",
+          "method": "unchanged",
+          "text": "あしたあそべるぅ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.066",
+          "method": "unchanged",
+          "text": "りがと、ほんと助かった",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.067",
+          "method": "unchanged",
+          "text": "ｵｹ！あと５ふんで行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.068",
+          "method": "unchanged",
+          "text": "thnaks for the invite",
+          "status": "untranslated"
+        },
+        {
+          "id": "holdout.069",
+          "method": "unchanged",
+          "text": "whre's the train station?",
+          "status": "untranslated"
+        }
+      ]
+    }
+  }
+}

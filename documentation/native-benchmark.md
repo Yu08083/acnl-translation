@@ -42,3 +42,18 @@ python benchmarks/native.py .build/native/acnl-dict --output .build/native-bench
 ```
 
 元の計測結果には読み取りバイト数、キャッシュヒット数、初期化中の読み取り回数、差分の生成時間を含みます。 [Windows 計測 JSON](../benchmarks/windows-synthetic.json)
+
+## v1.1.0 の配信辞書
+
+本番のバイナリを Windows で検証し、manifest のサイズ・SHA-256・キー数の照合と、C++ での日英・英日 25 例を確認しました。
+
+| 方向 | キー数 | JSON B | バイナリ B | バイナリ gzip B | 完全一致 µs | 固定キー µs |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 日英 | 635,720 | 25,189,703 | 72,997,404 | 20,275,058 | 195.80 | 1.37 |
+| 英日 | 389,282 | 14,377,962 | 48,546,098 | 13,227,043 | 206.54 | 0.63 |
+
+```sh
+python benchmarks/release_native.py .build/native/acnl-dict --output .build/release-native.json
+```
+
+配信辞書の gzip、読み込み時間、照合結果、C++ で行った追加の確認例を計測ファイルに記録しています。 [v1.1.0 Windows 計測 JSON](../benchmarks/windows-release-v1.1.json)

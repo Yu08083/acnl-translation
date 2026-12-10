@@ -1,0 +1,1 @@
+{"id":"conversation.kelp","category":"food","languages":{"ja":{"default":"昆布","aliases":["こんぶ","コンブ"]},"en":{"default":"Kelp","aliases":["Kombu"],"gaming":"Kelp"}},"source":"original","license":"CC0-1.0","kind":"term","priority":103,"verified":true,"slotTypes":["food"],"context":["food","seaweed"]}

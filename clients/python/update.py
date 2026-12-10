@@ -18,7 +18,7 @@ from generate_manifest import VERSION, digest, validate_manifest
 from model import write_json
 
 
-CLIENT_VERSION = (1, 0, 0)
+CLIENT_VERSION = (1, 1, 0)
 PACK_FILES = ("manifest.json", "selection.json")
 
 
@@ -119,9 +119,12 @@ def select_files(manifest, profile, categories, packs):
     else:
         essential.update(direction["binary"] for direction in manifest["directions"].values())
     for pack in packs:
-        if pack not in manifest.get("packs", {}):
+        if pack in manifest.get("packDetails", {}):
+            essential.update(manifest["packDetails"][pack]["files"])
+        elif pack in manifest.get("packs", {}):
+            essential.update(manifest["packs"][pack].values())
+        else:
             raise ValueError(f"Unknown pack: {pack}")
-        essential.update(manifest["packs"][pack].values())
     for category in categories:
         paths = [path for path, detail in manifest["files"].items() if detail.get("category") == category]
         if not paths:

@@ -115,7 +115,7 @@ bool apply_mode(std::string_view mode, acnl::Options& options) {
 int translate(Dictionary& dictionary, std::string_view query, const acnl::Options& options) {
     std::array<char, Dictionary::max_text_bytes + 1> text;
     const auto status = dictionary.translate(query, text.data(), text.size(), options);
-    if (status != Status::Translated && status != Status::Unchanged) {
+    if (status != Status::Translated && status != Status::Unchanged && status != Status::BudgetExceeded && status != Status::Cancelled) {
         std::cerr << "Translation failed (" << static_cast<int>(status) << ")\n";
         return 1;
     }

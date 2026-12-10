@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f7f3">
+  <meta name="theme-color" content="#ffffff">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
   <title>ACNL Translation</title>
   <link rel="stylesheet" href="./assets/style.css">
@@ -12,20 +12,15 @@
 <body>
   <header class="masthead">
     <div class="frame masthead-inner">
-      <div class="title-group">
-        <h1>ACNL Translation</h1>
-        <p>とびだせ どうぶつの森のチャット辞書</p>
-      </div>
+      <h1>ACNL Translation</h1>
       <nav aria-label="関連情報">
-        <a href="#dictionary">辞書検索</a>
         <a href="./api.html">API・ダウンロード</a>
       </nav>
     </div>
   </header>
   <main class="frame workspace">
-    <section class="translator" aria-labelledby="translation-label">
+    <section aria-label="翻訳">
       <div class="toolbar">
-        <h2 id="translation-label">翻訳</h2>
         <div class="controls">
           <label class="control">方向
             <select id="direction">
@@ -33,7 +28,7 @@
               <option value="en-ja">English → 日本語</option>
             </select>
           </label>
-          <button id="swap" class="swap" type="button" aria-label="翻訳の方向を入れ替える" title="翻訳の方向を入れ替える">⇄</button>
+          <button id="swap" class="swap" type="button" aria-label="翻訳の方向を入れ替える">入替</button>
           <label class="control mode-control">モード
             <select id="mode">
               <option value="gaming">Gaming</option>
@@ -48,7 +43,7 @@
       <div class="editor">
         <div class="editor-column">
           <label class="editor-label" for="source">原文 <span id="source-language">日本語</span></label>
-          <textarea id="source" rows="5" maxlength="2048" spellcheck="false" placeholder="チャットを入力" lang="ja"></textarea>
+          <textarea id="source" rows="4" maxlength="2048" spellcheck="false" placeholder="チャットを入力" lang="ja"></textarea>
           <div class="editor-footer">
             <span id="source-count" class="count">0 文字</span>
             <button type="button" id="clear" class="text-button" disabled>クリア</button>
@@ -66,10 +61,9 @@
       <div class="translation-details">
         <p id="translation-status" class="status" role="status" hidden></p>
         <div id="alternatives-section" class="alternatives" hidden>
-          <h3>翻訳候補</h3>
+          <h3>候補</h3>
           <ul id="alternatives"></ul>
         </div>
-        <p class="note">登録語句と定型文を翻訳します。翻訳できなかった箇所は原文のまま下線で示します。</p>
       </div>
     </section>
 

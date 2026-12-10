@@ -1,12 +1,16 @@
+import { HybridGrammar } from './hybrid.mjs';
+
 const encoder = new TextEncoder();
 const decoder = new TextDecoder('utf-8', { fatal: true });
-export const modes = ['standard', 'casual', 'compact', 'gaming', 'formal'];
+export const modes = ['standard', 'casual', 'compact', 'gaming', 'formal', 'literal'];
+export const clientVersion = '1.1.0';
 const maxInput = 4096;
 const maxAsset = 100 * 1024 * 1024;
+const grammarPath = 'packs/grammar/rules.json';
 const cacheName = 'acnl-translation-verified-v1';
 const slotPattern = /\{([a-z][a-z0-9_]*)(?:\|(article|plural))?\}/g;
 const separatorPattern = /([。！？，、!?;；]+|(?<!\d)[,.](?!\d)|[\r\n]+)/;
-const botanyPattern = /雑草|植物|芝生|草花|草むしり|生え|植え|刈[るりっ]|(?:\b(?:botany|garden|gardening|grass|lawn|plant|plants|weeds)\b)/i;
+const botanyPattern = /雑草|植物|芝生|草花|草むしり|草(?:が生え|を(?:植|刈|抜|取))|(?:庭|村|畑|公園|道端|庭先)(?:に|で|の)草|\b(?:botany|garden|gardening|grass|lawn|plant|plants|weeds)\b/i;
 const workSlots = new Set(['anime', 'manga', 'light_novel', 'work']);
 const slotAliases = {
   item: ['item', 'items', 'furniture', 'clothing', 'tool', 'tools', 'fruit', 'fish', 'insects', 'bugs', 'flowers', 'shells', 'seashells', 'fossils', 'gyroids', 'sea_creatures', 'plants', 'ore', 'food'],
@@ -23,6 +27,15 @@ const slotAliases = {
   manga: ['manga'],
   light_novel: ['light_novel', 'lightnovels'],
   work: ['anime', 'manga', 'light_novel', 'lightnovels', 'work'],
+  game: ['game', 'gaming'],
+  person: ['person', 'people'],
+  song: ['song', 'songs'],
+  artist: ['artist', 'artists'],
+  film: ['film', 'movies'],
+  species: ['species', 'animals', 'plants'],
+  animal: ['animal', 'animals'],
+  team: ['team', 'sports'],
+  brand: ['brand', 'brands'],
 };
 
 function katakanaToHiragana(character) {
@@ -61,10 +74,21 @@ function object(value) {
   return value !== null && typeof value === 'object' && !Array.isArray(value);
 }
 
+function supportsVersion(minimum) {
+  if (!/^(?:0|[1-9][0-9]{0,8})(?:\.(?:0|[1-9][0-9]{0,8})){2}$/.test(minimum)) return false;
+  const installed = clientVersion.split('.').map(Number);
+  const required = minimum.split('.').map(Number);
+  for (const [index, part] of installed.entries()) {
+    if (part !== required[index]) return part > required[index];
+  }
+  return true;
+}
+
 function validateManifest(manifest) {
   if (!object(manifest) || manifest.apiVersion !== 1 || !object(manifest.directions) || !object(manifest.files)) {
     throw new Error('Invalid dictionary manifest');
   }
+  if (!supportsVersion(manifest.minimumClientVersion)) throw new Error('Dictionary requires a newer client');
   for (const [path, metadata] of Object.entries(manifest.files)) {
     if (!safePath(path) || !object(metadata) || !Number.isSafeInteger(metadata.size)
       || metadata.size < 0 || metadata.size > maxAsset || !/^[\da-f]{64}$/.test(metadata.sha256)) {
@@ -194,14 +218,20 @@ function compilePattern(pattern) {
 function compileTemplates(templates) {
   return templates.map(template => ({
     ...template,
+    question: hasQuestion(template.pattern),
     raw: compilePattern(template.pattern),
     normalized: compilePattern(normalize(template.pattern, template.direction.split('-')[0])),
   })).filter(template => template.raw && template.normalized)
     .sort((a, b) => (b.priority ?? 0) - (a.priority ?? 0));
 }
 
+function hasQuestion(text) {
+  return /[?？][!?！？]*\s*$/u.test(text);
+}
+
 function numericSlot(input, type, direction) {
   const value = normalize(input, direction.split('-')[0]);
+  if (type === 'quantity_plural') return /^[0-9]{1,9}$/.test(value) && Number(value) >= 2 ? value : null;
   if (['number', 'quantity', 'money', 'amount', 'duration', 'integer'].includes(type)) {
     if (/^(?:[0-9]{1,12}|[0-9]{1,3}(?:,[0-9]{3}){1,3})(?:\.[0-9]{1,3})?$/.test(value)) return value;
     const units = value.match(/^([0-9]{1,5}(?:\.[0-9]{1,2})?)万$/);
@@ -293,6 +323,7 @@ export class DictionaryClient {
     this.memorySize = 0;
     this.manifestPromise = null;
     this.templatePromise = null;
+    this.grammarPromise = null;
   }
 
   async cache() {
@@ -403,7 +434,7 @@ export class DictionaryClient {
   async saveOffline(progress = () => {}, directions = []) {
     const manifest = await this.manifest();
     const selected = directions.length ? directions : Object.keys(manifest.directions);
-    const paths = new Set(['stats.json', 'templates.json', 'categories/index.json']);
+    const paths = new Set(['stats.json', 'templates.json', 'categories/index.json', grammarPath]);
     for (const direction of selected) {
       if (!Object.hasOwn(manifest.directions, direction)) continue;
       const { shards, rawShards } = manifest.directions[direction];
@@ -466,15 +497,27 @@ export class DictionaryClient {
     if (!pages.length) return { rows: [], page: 0, pages: 0 };
     const selected = Math.max(0, Math.min(Math.trunc(page) || 0, pages.length - 1));
     const payload = await this.read(pages[selected]);
-    const rows = Object.entries(payload).flatMap(([key, values]) => values
-      .filter(row => !seriesId || rowSeries(row).includes(seriesId)).map(row => project(key, row)));
+    const rows = [];
+    for (const [key, values] of Object.entries(payload)) {
+      const compact = typeof values[0] === 'string' && typeof values[1] === 'string';
+      if (compact && !seriesId) {
+        rows.push({ key, source: values[0], text: values[1], category, preview: true });
+        continue;
+      }
+      const entries = compact ? await this.entriesFor(key, direction) : values;
+      for (const row of entries) {
+        if (seriesId && (row.category !== category || !rowSeries(row).includes(seriesId))) continue;
+        rows.push(project(key, row));
+      }
+    }
     return { rows, page: selected, pages: pages.length };
   }
 
   async lookup(input, direction, options) {
     const raw = await this.entriesFor(input, direction, true);
     const exact = choose(raw, input, options);
-    if (exact) return { ...exact, method: 'exact' };
+    if (exact && (options.category || exact.row?.context?.some(tag => options.context.has(tag)) ||
+      raw.some(row => !(row.flags ?? []).includes('community-label')))) return { ...exact, method: 'exact' };
     const rows = await this.entriesFor(input, direction);
     const matched = choose(rows, input, options);
     return matched ? { ...matched, method: matched.row?.source === input ? 'exact' : 'normalized' } : null;
@@ -501,30 +544,68 @@ export class DictionaryClient {
       this.templatePromise = null;
       throw error;
     });
-    const templates = await this.templatePromise;
+    const templates = (await this.templatePromise)
+      .filter(template => template.direction === direction && (!options.category || options.category === template.category));
     const normalized = normalize(input, direction.split('-')[0]);
-    for (const template of templates) {
-      if (template.direction !== direction || (options.category && options.category !== template.category)) continue;
-      const groups = template.raw.exec(input)?.groups ?? template.normalized.exec(normalized)?.groups;
-      if (!groups) continue;
-      const slots = Object.create(null);
-      const slotOrder = Object.entries(groups).sort(([a], [b]) =>
-        Number(workSlots.has(template.slots[b])) - Number(workSlots.has(template.slots[a])));
-      let scope = options;
-      for (const [name, value] of slotOrder) {
-        const type = template.slots[name];
-        slots[name] = type && await this.resolveSlot(value, type, direction, scope);
-        if (!slots[name]) break;
-        if (workSlots.has(type) && slots[name].row) {
-          scope = { ...scope, seriesIds: new Set([...scope.seriesIds, ...rowSeries(slots[name].row)]) };
-        }
+    const question = hasQuestion(input);
+    const passes = [
+      { rule: 'raw', text: input, question },
+      { rule: 'normalized', text: normalized, question },
+    ];
+    for (const pass of passes) {
+      for (const template of templates) {
+        if (template.question !== pass.question) continue;
+        const groups = template[pass.rule].exec(pass.text)?.groups;
+        if (!groups) continue;
+        const slots = await this.templateSlots(template, groups, direction, options);
+        if (!slots) continue;
+        const results = uniqueTranslations(candidateList(template, options.mode).map(pattern => renderTemplate(pattern, slots, direction)));
+        const text = results.find(value => [...value].length <= options.limit);
+        if (text) return { text, source: input, translated: true, id: template.id, method: 'template', alternatives: results.filter(value => value !== text) };
       }
-      if (Object.keys(groups).some(name => !slots[name])) continue;
-      const results = uniqueTranslations(candidateList(template, options.mode).map(pattern => renderTemplate(pattern, slots, direction)));
-      const text = results.find(value => [...value].length <= options.limit);
-      if (text) return { text, source: input, translated: true, id: template.id, method: 'template', alternatives: results.filter(value => value !== text) };
     }
     return null;
+  }
+
+  async templateSlots(template, groups, direction, options) {
+    const slots = Object.create(null);
+    const slotOrder = Object.entries(groups).sort(([a], [b]) =>
+      Number(workSlots.has(template.slots[b])) - Number(workSlots.has(template.slots[a])));
+    let scope = options;
+    for (const [name, value] of slotOrder) {
+      const type = template.slots[name];
+      const matched = type && await this.resolveSlot(value, type, direction, scope);
+      if (!matched) return null;
+      slots[name] = matched;
+      if (workSlots.has(type) && matched.row) {
+        scope = { ...scope, seriesIds: new Set([...scope.seriesIds, ...rowSeries(matched.row)]) };
+      }
+    }
+    return slots;
+  }
+
+  async grammar(input, direction, options) {
+    if (direction !== 'ja-en' || input.length > 256) return null;
+    const manifest = await this.manifest();
+    if (!Object.hasOwn(manifest.files, grammarPath)) return null;
+    this.grammarPromise ??= this.read(grammarPath).then(data => new HybridGrammar(data, normalize)).catch(() => {
+      this.grammarPromise = null;
+      return null;
+    });
+    const grammar = await this.grammarPromise;
+    return grammar?.apply(input, direction, options, this.resolveSlot.bind(this)) ?? null;
+  }
+
+  async whole(input, direction, options) {
+    const matched = await this.lookup(input, direction, options);
+    const manifest = await this.manifest();
+    if (matched?.translated && (matched.row.priority >= 80 || matched.row.verified
+      || !Object.hasOwn(manifest.files, grammarPath))) return matched;
+    const template = await this.templates(input, direction, options).catch(error => {
+      if (!matched) throw error;
+      return null;
+    });
+    return template ?? await this.grammar(input, direction, options) ?? matched;
   }
 
   async split(input, direction, options) {
@@ -538,12 +619,15 @@ export class DictionaryClient {
         continue;
       }
       const trimmed = clause.trim();
+      const next = clauses[index + 1] ?? '';
+      const questionMark = hasQuestion(next) ? next : '';
       const parts = index === 0 && clauses.length === 1 ? null
-        : await this.lookup(trimmed, direction, options) ?? await this.templates(trimmed, direction, options);
+        : await this.whole(trimmed + questionMark, direction, options);
       if (parts) {
         const leading = clause.slice(0, clause.indexOf(trimmed));
         const trailing = clause.slice(leading.length + trimmed.length);
-        result.push({ ...parts, source: clause, text: leading + parts.text + trailing });
+        const text = questionMark ? parts.text.replace(/[?？][!?！？]*\s*$/u, '') : parts.text;
+        result.push({ ...parts, source: clause, text: leading + text + trailing });
         continue;
       }
       const words = clause.split(/([\t \u3000]+)/);
@@ -572,7 +656,7 @@ export class DictionaryClient {
     else if (!validString(input)) segments = [unknown(input, 'unicode')];
     else {
       if (botanyPattern.test(input)) config.context.add('botany');
-      const matched = await this.lookup(input, direction, config) ?? await this.templates(input, direction, config);
+      const matched = await this.whole(input, direction, config);
       segments = matched ? [matched] : await this.split(input, direction, config);
       if ([...segments.map(segment => segment.text).join('')].length > config.limit) segments = [unknown(input, 'length')];
     }

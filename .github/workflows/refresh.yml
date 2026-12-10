@@ -40,7 +40,9 @@ jobs:
           echo "date=$snapshot" >> "$GITHUB_OUTPUT"
       - uses: actions/cache/restore@v4
         with:
-          path: data/external/wikidata-media/${{ steps.snapshot.outputs.date }}
+          path: |
+            data/external/wikidata-media/${{ steps.snapshot.outputs.date }}
+            data/external/wikidata-domains/${{ steps.snapshot.outputs.date }}
           key: wikidata-media-${{ steps.snapshot.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: wikidata-media-${{ steps.snapshot.outputs.date }}-
       - name: Refresh licensed sources
@@ -50,16 +52,20 @@ jobs:
           python scripts/record_refresh.py .build/old-inventory.json
           python scripts/import_datasets.py --refresh-jmdict
           python scripts/import_wikidata_media.py --snapshot "$SNAPSHOT"
+          python scripts/import_wikidata_domains.py --snapshot "$SNAPSHOT"
           python scripts/record_refresh.py .build/old-inventory.json --record "$(date -u +%FT%TZ)"
           python scripts/validate.py
           python scripts/build.py
           python scripts/validate.py --release docs/api/v1
           python -m unittest discover -s tests
           node --test tests/*.test.mjs
+          python scripts/evaluate.py --split holdout --output .build/evaluation.json
       - if: always()
         uses: actions/cache/save@v4
         with:
-          path: data/external/wikidata-media/${{ steps.snapshot.outputs.date }}
+          path: |
+            data/external/wikidata-media/${{ steps.snapshot.outputs.date }}
+            data/external/wikidata-domains/${{ steps.snapshot.outputs.date }}
           key: wikidata-media-${{ steps.snapshot.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Open data update pull request
         env:

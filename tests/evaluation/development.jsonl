@@ -1,0 +1,16 @@
+{"id":"development.001","direction":"ja-en","group":"wsd","input":"スマホの充電が切れた","accepted":["My phone ran out of battery","My phone died","My phone battery died"],"context":["chat"]}
+{"id":"development.002","direction":"en-ja","group":"wsd","input":"I picked up some Spanish while I was there","accepted":["そこにいる間にスペイン語を少し覚えた","滞在中にスペイン語を少し身につけた"],"context":["learning"]}
+{"id":"development.003","direction":"ja-en","group":"grammar","input":"雨なら明日にしよう","accepted":["If it rains, let's do it tomorrow","Let's do it tomorrow if it rains"]}
+{"id":"development.004","direction":"en-ja","group":"grammar","input":"I'll come once I'm done with work","accepted":["仕事が終わったら行くよ","仕事が済んだら行く"]}
+{"id":"development.005","direction":"ja-en","group":"morphology","input":"昨日は忙しくて行けなかった","accepted":["I was too busy to go yesterday","I couldn't go yesterday because I was busy"]}
+{"id":"development.006","direction":"en-ja","group":"morphology","input":"I haven't found it yet","accepted":["まだ見つけてない","まだ見つかってない","まだ見つけられていない"]}
+{"id":"development.007","direction":"ja-en","group":"example","input":"ひとりで行くのはちょっと不安","accepted":["I'm a little nervous about going alone","I'm a bit worried about going by myself"]}
+{"id":"development.008","direction":"en-ja","group":"example","input":"That soup really hit the spot","accepted":["あのスープ、ちょうど欲しかった","あのスープが沁みた","あのスープでホッとした"]}
+{"id":"development.009","direction":"ja-en","group":"mixed","input":"Yuki、22:00までならいるよ","accepted":["Yuki, I'll be here until 22:00","Yuki, I'll be here until 10 PM"]}
+{"id":"development.010","direction":"en-ja","group":"mixed","input":"I'll send Maya the QR code tomorrow","accepted":["明日MayaにQRコードを送るよ","明日MayaにQRコード送る"]}
+{"id":"development.011","direction":"ja-en","group":"context","input":"村に入ったら花の上を走らないでね","accepted":["Please don't run over the flowers when you get into town","Don't run over the flowers when you enter town"],"context":["acnl"]}
+{"id":"development.012","direction":"en-ja","group":"slang","input":"btw did the gate close?","accepted":["ところで改札閉まった？","ちなみに改札は閉まった？"],"context":["chat","acnl"]}
+{"id":"development.013","direction":"ja-en","group":"name","input":"リサにも聞いてみた？","accepted":["Did you ask Reese too?","Did you try asking Reese as well?"],"context":["acnl"]}
+{"id":"development.014","direction":"en-ja","group":"chat","input":"Are you still up for a visit?","accepted":["まだ遊びに来る気ある？","まだ来られそう？","まだ遊びに来られる？"],"context":["acnl"]}
+{"id":"development.015","direction":"ja-en","group":"unknown","input":"ぴょをふ6🧩ぐもへ","accepted":["ぴょをふ6🧩ぐもへ"],"preserve":true}
+{"id":"development.016","direction":"en-ja","group":"typo","input":"I can come tomorow evening","accepted":["明日の夜なら行ける","明日の夜行けるよ"],"corrections":true}

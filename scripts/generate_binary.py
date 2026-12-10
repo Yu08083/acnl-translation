@@ -22,8 +22,9 @@ OFFENSIVE = 1 << 31
 CONTEXT_REQUIRED = 1 << 30
 ALIAS = 1 << 29
 SAFE_SEGMENT = 1 << 28
-SLOTS = tuple("item resident npc player town quantity money time date place color action state name number anime character manga light_novel work".split())
+SLOTS = tuple("item resident npc player town quantity money time date place color action state name number anime character manga light_novel work person game food song artist film species team brand animal quantity_plural".split())
 SLOT_INDEX = {label: index for index, label in enumerate(SLOTS)}
+WORK_SLOTS = sum(1 << SLOT_INDEX[label] for label in ("anime", "manga", "light_novel", "work", "game", "song", "film"))
 VARIABLE = re.compile(r"\{([a-z][a-z0-9_]*)\}")
 
 
@@ -103,7 +104,7 @@ def generate_binary(path, rows, version, *, source_language="ja", templates=()):
             slot_types = sum(1 << SLOT_INDEX[slot] for slot in labels)
             if category.startswith("media."):
                 series = {row.get("seriesId"), *row.get("relatedSeriesIds", ())}
-                if slot_types & sum(1 << SLOT_INDEX[label] for label in ("anime", "manga", "light_novel", "work")):
+                if slot_types & WORK_SLOTS:
                     series.add(row.get("id"))
                 series.discard(None)
                 series.discard("")

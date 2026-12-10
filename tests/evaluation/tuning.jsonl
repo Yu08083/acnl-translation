@@ -1,0 +1,16 @@
+{"id":"tuning.001","direction":"ja-en","group":"wsd","input":"夕方までに窓口で券を取ろう","accepted":["Let's get our tickets at the counter by this evening","Let's get the tickets at the counter before evening"],"context":["booking"]}
+{"id":"tuning.002","direction":"en-ja","group":"wsd","input":"Could you turn the music down a bit?","accepted":["音楽の音量を少し下げてくれる？","音楽をもう少し小さくしてくれる？"],"context":["music"]}
+{"id":"tuning.003","direction":"ja-en","group":"grammar","input":"時間ある人だけ来てね","accepted":["Only come if you have time","Anyone who's free can come","If you have time, come on over"]}
+{"id":"tuning.004","direction":"en-ja","group":"grammar","input":"Can I borrow it until tomorrow morning?","accepted":["明日の朝まで借りていい？","明日の朝まで借りてもいい？"]}
+{"id":"tuning.005","direction":"ja-en","group":"morphology","input":"まだ宿題を終わらせてない","accepted":["I haven't finished my homework yet","I'm not done with my homework yet"]}
+{"id":"tuning.006","direction":"en-ja","group":"morphology","input":"I was hoping to see you again","accepted":["また会えたらいいなと思ってた","また会いたいと思ってた"]}
+{"id":"tuning.007","direction":"ja-en","group":"example","input":"落ち着いたらゆっくり話そう","accepted":["Let's talk when things settle down","Let's have a proper chat once things calm down"]}
+{"id":"tuning.008","direction":"en-ja","group":"example","input":"The roof will be slippery after the rain","accepted":["雨のあと屋根が滑りやすくなる","雨が降った後は屋根が滑りやすい"]}
+{"id":"tuning.009","direction":"ja-en","group":"mixed","input":"Luca、Gate 2の前にいるよ","accepted":["Luca, I'm in front of Gate 2","Luca, I'm right outside Gate 2"]}
+{"id":"tuning.010","direction":"en-ja","group":"mixed","input":"Leave 100 Bells here for Rin","accepted":["Rinに100ベルをここに置いておいて","Rinのために100ベルをここに残して"],"context":["acnl"]}
+{"id":"tuning.011","direction":"ja-en","group":"context","input":"メタのキャラ使わないで勝てた","accepted":["I won without using a meta character","I won without picking a meta character"],"context":["gaming"]}
+{"id":"tuning.012","direction":"en-ja","group":"slang","input":"lol I won't forget that anytime soon","accepted":["草、あれはしばらく忘れない","笑、あれはしばらく忘れられない"],"context":["chat"]}
+{"id":"tuning.013","direction":"ja-en","group":"name","input":"富士山が見える席がいいな","accepted":["I'd like a seat with a view of Mount Fuji","I want a seat where I can see Mt. Fuji"]}
+{"id":"tuning.014","direction":"en-ja","group":"chat","input":"Could you text me after dinner?","accepted":["晩ご飯のあと連絡してくれる？","夕食のあとメッセージくれる？"]}
+{"id":"tuning.015","direction":"en-ja","group":"unknown","input":"flermiq_7-🌀%zx","accepted":["flermiq_7-🌀%zx"],"preserve":true}
+{"id":"tuning.016","direction":"ja-en","group":"typo","input":"こんばわ、今そっち向かうね","accepted":["Good evening, I'm on my way over now","Hey, I'm heading over now"],"corrections":true}

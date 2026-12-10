@@ -1,7 +1,9 @@
 #include "acnl/dictionary.hpp"
 
 #include <cassert>
+#include <chrono>
 #include <string_view>
+#include <thread>
 
 int main(int argc, char** argv) {
     assert(argc == 3);
@@ -28,6 +30,14 @@ int main(int argc, char** argv) {
     assert(base.translate(u8"デスノートのレム", utf8, sizeof(utf8), options) == acnl::Status::Translated);
     assert(std::string_view(utf8) == "Rem the Shinigami from Death Note");
     assert(base.translate(u8"進撃の巨人のレム", utf8, sizeof(utf8), options) == acnl::Status::Unchanged);
+    assert(base.translate(u8"ミカサすきじゃない", utf8, sizeof(utf8), options) == acnl::Status::Translated);
+    assert(std::string_view(utf8) == "I don't like Mikasa");
+    assert(base.translate(u8"ワンピース見てる", utf8, sizeof(utf8), options) == acnl::Status::Translated);
+    assert(std::string_view(utf8) == "I'm watching One Piece");
+    assert(base.translate(u8"ワンピース着てる", utf8, sizeof(utf8), options) == acnl::Status::Translated);
+    assert(std::string_view(utf8) == "I'm wearing a dress");
+    assert(base.translate(u8"まだ進撃みてない", utf8, sizeof(utf8), options) == acnl::Status::Translated);
+    assert(std::string_view(utf8) == "I haven't watched Attack on Titan yet");
     assert(base.translate(u8"進撃の巨人のアリス", utf8, sizeof(utf8), options) == acnl::Status::Unchanged);
     const acnl::Entity players[] = {{u8"アリス", "Alice", acnl::SlotType::Player}};
     options.entities = players;
@@ -39,4 +49,37 @@ int main(int argc, char** argv) {
     assert(base.prime(u8"こん"));
     base.reset_metrics();
     assert(base.translate(u8"こん", utf8, sizeof(utf8)) == acnl::Status::Translated && base.metrics().key_hits == 1);
+
+    acnl::Options limited;
+    limited.limits.max_depth = 0;
+    assert(base.translate(u8"リンゴほしい", utf8, sizeof(utf8), limited) == acnl::Status::Unchanged);
+    assert(std::string_view(utf8) == u8"リンゴほしい");
+    limited.limits.max_input_bytes = 4;
+    assert(base.translate(u8"こん", utf8, sizeof(utf8), limited) == acnl::Status::TooLong);
+    assert(std::string_view(utf8) == u8"こん");
+    limited = {};
+    limited.limits.max_operations = 1;
+    assert(base.translate(u8"こん", utf8, sizeof(utf8), limited) == acnl::Status::BudgetExceeded);
+    assert(std::string_view(utf8) == u8"こん");
+    limited = {};
+    limited.limits.cancel_requested = +[](void*) { return true; };
+    assert(base.translate(u8"こん", utf8, sizeof(utf8), limited) == acnl::Status::Cancelled);
+    assert(std::string_view(utf8) == u8"こん");
+    limited = {};
+    limited.limits.timeout_us = 1;
+    limited.limits.cancel_requested = +[](void*) { std::this_thread::sleep_for(std::chrono::milliseconds(2)); return false; };
+    assert(base.translate(u8"こん", utf8, sizeof(utf8), limited) == acnl::Status::BudgetExceeded);
+    assert(std::string_view(utf8) == u8"こん");
+    base.clear_cache();
+    base.reset_metrics();
+    limited = {};
+    limited.limits.max_file_reads = 0;
+    assert(base.translate(u8"こん", utf8, sizeof(utf8), limited) == acnl::Status::BudgetExceeded);
+    assert(std::string_view(utf8) == u8"こん");
+    assert(base.metrics().reads == 0);
+    limited = {};
+    limited.limits.max_file_bytes = 32;
+    assert(base.translate(u8"こん", utf8, sizeof(utf8), limited) == acnl::Status::BudgetExceeded);
+    assert(base.metrics().bytes == 0);
+    assert(base.translate(u8"こん", utf8, sizeof(utf8)) == acnl::Status::Translated);
 }

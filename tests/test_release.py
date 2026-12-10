@@ -78,7 +78,7 @@ class TranslationTest(unittest.TestCase):
         matches = self.dictionary.search("レム", category="media.character")
         self.assertTrue({"anime.re-zero", "anime.death-note"} <= {row.get("seriesId") for row in matches})
         self.assertEqual(self.dictionary.translate("レム", context=["anime.re-zero"])["text"], "Rem")
-        self.assertEqual(set(self.dictionary.manifest["packs"]), {"base", "entertainment"})
+        self.assertTrue({"base", "entertainment"} <= set(self.dictionary.manifest["packs"]))
 
     def test_normalization(self):
         self.assertEqual(normalize("  ＡＢＣ１２３  ", "en"), "abc123")

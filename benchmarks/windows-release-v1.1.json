@@ -1,0 +1,386 @@
+{
+  "version": "1.1.0",
+  "system": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+  "queryRepetitions": 250,
+  "directions": {
+    "ja-en": {
+      "binaryBytes": 72997404,
+      "gzipBytes": 20275058,
+      "gzipRatio": 0.2777503978086673,
+      "sha256": "3cd3938df36139e0d9c2af9821f80cd2419d0afb85670a41ac0012241207f900",
+      "keys": 635720,
+      "fullVerificationMs": 3755.2404,
+      "simpleJsonBytes": 25189703,
+      "simpleJsonGzipBytes": 8518162,
+      "benchmark": {
+        "status": "ok",
+        "input": "ww",
+        "measurements": {
+          "keys": 635720,
+          "objectBytes": 10408,
+          "initializationUs": 312672.5,
+          "initializationReads": 17824,
+          "exactCold": {
+            "us": 195.7964,
+            "reads": 29,
+            "bytes": 29696,
+            "pageHits": 11250,
+            "keyHits": 0
+          },
+          "normalizedCold": {
+            "us": 190.3204,
+            "reads": 29,
+            "bytes": 29696,
+            "pageHits": 11250,
+            "keyHits": 0
+          },
+          "missCold": {
+            "us": 548.0056,
+            "reads": 71,
+            "bytes": 71736,
+            "pageHits": 289000,
+            "keyHits": 0
+          },
+          "pinnedWarm": {
+            "us": 1.3672,
+            "reads": 0.008,
+            "bytes": 8.192,
+            "pageHits": 4248,
+            "keyHits": 250
+          },
+          "uncached": {
+            "us": 420.1896,
+            "reads": 74,
+            "bytes": 870,
+            "pageHits": 0,
+            "keyHits": 0
+          },
+          "peakWorkingSetKiB": 4196,
+          "sampledMeanWorkingSetKiB": 4153.333333
+        }
+      }
+    },
+    "en-ja": {
+      "binaryBytes": 48546098,
+      "gzipBytes": 13227043,
+      "gzipRatio": 0.2724635664847873,
+      "sha256": "2965a3a663d415ed4d189238da9caa91183753a681a468664c684d021d8a9798",
+      "keys": 389282,
+      "fullVerificationMs": 2783.0713,
+      "simpleJsonBytes": 14377962,
+      "simpleJsonGzipBytes": 5339946,
+      "benchmark": {
+        "status": "ok",
+        "input": "thx",
+        "measurements": {
+          "keys": 389282,
+          "objectBytes": 10408,
+          "initializationUs": 223691.5,
+          "initializationReads": 11855,
+          "exactCold": {
+            "us": 206.5448,
+            "reads": 28,
+            "bytes": 28672,
+            "pageHits": 8500,
+            "keyHits": 0
+          },
+          "normalizedCold": {
+            "us": 227.2812,
+            "reads": 28,
+            "bytes": 28672,
+            "pageHits": 8500,
+            "keyHits": 0
+          },
+          "missCold": {
+            "us": 693.3064,
+            "reads": 67,
+            "bytes": 67172,
+            "pageHits": 235000,
+            "keyHits": 0
+          },
+          "pinnedWarm": {
+            "us": 0.6296,
+            "reads": 0.008,
+            "bytes": 8.192,
+            "pageHits": 1248,
+            "keyHits": 250
+          },
+          "uncached": {
+            "us": 533.8252,
+            "reads": 62,
+            "bytes": 605,
+            "pageHits": 0,
+            "keyHits": 0
+          },
+          "peakWorkingSetKiB": 4204,
+          "sampledMeanWorkingSetKiB": 4161.333333
+        }
+      }
+    }
+  },
+  "requiredExamples": [
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "こん",
+      "expected": "Hey",
+      "actual": "Hey",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "こんにちは",
+      "expected": "Hello",
+      "actual": "Hello",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "あり",
+      "expected": "Thx",
+      "actual": "Thx",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "おか",
+      "expected": "WB",
+      "actual": "WB",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "草",
+      "expected": "LOL",
+      "actual": "LOL",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "りょ",
+      "expected": "Got it",
+      "actual": "Got it",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "フレぼ",
+      "expected": "LF friends",
+      "actual": "LF friends",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "改札あけた",
+      "expected": "Gate's open",
+      "actual": "Gate's open",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "こんぶ",
+      "expected": "Kelp",
+      "actual": "Kelp",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "gaming",
+      "source": "しずえ",
+      "expected": "Isabelle",
+      "actual": "Isabelle",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "ミカサすきじゃない",
+      "expected": "I don't like Mikasa",
+      "actual": "I don't like Mikasa",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "ワンピース見てる",
+      "expected": "Watching One Piece",
+      "actual": "Watching One Piece",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "ワンピース見た？",
+      "expected": "Have you seen One Piece?",
+      "actual": "Have you seen One Piece?",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "ワンピース見た?",
+      "expected": "Have you seen One Piece?",
+      "actual": "Have you seen One Piece?",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "青いバラ3本ほしい",
+      "expected": "I want 3 blue roses",
+      "actual": "I want 3 blue roses",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "青いバラ３本ほしい",
+      "expected": "I want 3 blue roses",
+      "actual": "I want 3 blue roses",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "青いバラ1本ほしい",
+      "expected": "青いバラ1本ほしい",
+      "actual": "青いバラ1本ほしい",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "青いバラ0本ほしい",
+      "expected": "青いバラ0本ほしい",
+      "actual": "青いバラ0本ほしい",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "まだ進撃みてない",
+      "expected": "I haven't watched AOT yet",
+      "actual": "I haven't watched AOT yet",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "5時に集合",
+      "expected": "Meet at 5",
+      "actual": "Meet at 5",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "２１時に集合",
+      "expected": "Meet at 21",
+      "actual": "Meet at 21",
+      "passed": true
+    },
+    {
+      "direction": "ja-en",
+      "mode": "standard",
+      "source": "25時に集合",
+      "expected": "25時に集合",
+      "actual": "25時に集合",
+      "passed": true
+    },
+    {
+      "direction": "en-ja",
+      "mode": "gaming",
+      "source": "THX",
+      "expected": "あり",
+      "actual": "あり",
+      "passed": true
+    },
+    {
+      "direction": "en-ja",
+      "mode": "gaming",
+      "source": "Isabelle",
+      "expected": "しずえ",
+      "actual": "しずえ",
+      "passed": true
+    },
+    {
+      "direction": "en-ja",
+      "mode": "gaming",
+      "source": "Attack on Titan",
+      "expected": "進撃の巨人",
+      "actual": "進撃の巨人",
+      "passed": true
+    }
+  ],
+  "nativeCoverageProbes": [
+    {
+      "input": "ワンピース着てる",
+      "output": "ワンピース着てる"
+    },
+    {
+      "input": "草生えた",
+      "output": "草生えた"
+    },
+    {
+      "input": "庭に草が生えた",
+      "output": "庭に草が生えた"
+    },
+    {
+      "input": "明日あそべる？",
+      "output": "明日あそべる？"
+    },
+    {
+      "input": "進撃の巨人のミカサ",
+      "output": "Mikasa from Attack on Titan"
+    },
+    {
+      "input": "リゼロのレム",
+      "output": "Rem from Re:Zero"
+    },
+    {
+      "input": "デスノートのレム",
+      "output": "Rem from Death Note"
+    },
+    {
+      "input": "マイクラやってる？",
+      "output": "Do you play Minecraft?"
+    },
+    {
+      "input": "東京行きたい",
+      "output": "I want to go to Tokyo"
+    },
+    {
+      "input": "ラーメン食べたい",
+      "output": "I want to eat Ramen"
+    },
+    {
+      "input": "通信落ちた",
+      "output": "通信落ちた"
+    },
+    {
+      "input": "写真とって",
+      "output": "写真とって"
+    }
+  ],
+  "templateBenchmark": {
+    "status": "ok",
+    "direction": "en-ja",
+    "input": "Do you play Minecraft?",
+    "measurements": {
+      "us": 64.048,
+      "reads": 14,
+      "bytes": 14336,
+      "pageHits": 4000,
+      "keyHits": 500
+    }
+  }
+}

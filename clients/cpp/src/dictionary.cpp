@@ -1,4 +1,5 @@
 #include "acnl/dictionary.hpp"
+#include "budget.hpp"
 #include "text.hpp"
 
 #include <algorithm>
@@ -86,8 +87,7 @@ unsigned context_score(std::string_view requested, std::string_view supplied) {
 }
 
 Dictionary::Dictionary(unsigned cached_pages, unsigned cached_keys)
-    : page_count_(std::min<unsigned>(cached_pages, pages_.size())),
-      hot_count_(std::min<unsigned>(cached_keys, hot_.size())) {}
+    : page_count_(std::min(cached_pages, max_cached_pages)), hot_count_(std::min(cached_keys, max_cached_keys)) {}
 
 Dictionary::~Dictionary() { close(); }
 
@@ -180,15 +180,20 @@ bool Dictionary::scan_checksum(std::uint32_t expected) {
 }
 
 bool Dictionary::read_file(std::uint32_t offset, void* output, std::size_t count) {
-    if (offset > file_size_ || count > file_size_ - offset || std::fseek(file_, static_cast<long>(offset), SEEK_SET) != 0) return false;
+    if (offset > file_size_ || count > file_size_ - offset || !spend_budget(count, true) ||
+        std::fseek(file_, static_cast<long>(offset), SEEK_SET) != 0) return false;
     ++metrics_.reads;
     if (std::fread(output, 1, count, file_) != count) return false;
     metrics_.bytes += count;
     return true;
 }
 
+bool Dictionary::spend_budget(std::size_t read_bytes, bool file_read) {
+    return !budget_ || budget_->allow(read_bytes, file_read);
+}
+
 bool Dictionary::read(std::uint32_t offset, void* output, std::size_t count) {
-    if (offset > file_size_ || count > file_size_ - offset) return false;
+    if (offset > file_size_ || count > file_size_ - offset || !spend_budget(0)) return false;
     if (!page_count_) return read_file(offset, output, count);
     auto* destination = static_cast<unsigned char*>(output);
     while (count) {
@@ -234,7 +239,8 @@ bool Dictionary::read_record(std::uint32_t index, Record& value) {
     for (unsigned mode = 0; mode < value.modes.size(); ++mode) value.modes[mode] = little32(bytes.data() + 16 + mode * 4);
     value.alternatives = little32(bytes.data() + 36);
     value.slots = little32(bytes.data() + 40);
-    return value.raw != 0 && value.modes[0] != 0 && (value.category & category_mask) < categories_ && (value.slots & ~0xFFFFFU) == 0;
+    const auto valid_slots = (1U << (1 + static_cast<unsigned>(SlotType::QuantityPlural))) - 1;
+    return value.raw != 0 && value.modes[0] != 0 && (value.category & category_mask) < categories_ && (value.slots & ~valid_slots) == 0;
 }
 
 bool Dictionary::read_template(std::uint32_t index, Template& value) {
@@ -247,7 +253,7 @@ bool Dictionary::read_template(std::uint32_t index, Template& value) {
     for (unsigned mode = 0; mode < value.modes.size(); ++mode) value.modes[mode] = little32(bytes.data() + 16 + mode * 4);
     if (!value.raw || !value.normalized || !value.category || !value.modes[0] || !value.slots) return false;
     for (auto slots = value.slots; slots; slots >>= 8) {
-        if (!(slots & 0xFF) || (slots & 0xFF) > 1 + static_cast<unsigned>(SlotType::Work)) return false;
+        if (!(slots & 0xFF) || (slots & 0xFF) > 1 + static_cast<unsigned>(SlotType::QuantityPlural)) return false;
     }
     return true;
 }
@@ -433,7 +439,8 @@ Status Dictionary::lookup(std::string_view input, char* output, std::size_t capa
         }
         if (!context && !options.slot_types && (record.category & context_required)) continue;
         if (!read_text(record.raw, buffer.data(), buffer.size(), candidate)) return Status::InvalidDictionary;
-        const auto score = std::make_tuple(candidate == input, context, record.priority, !(record.category & alias));
+        const bool exact = candidate == input && (record.priority > 4 || context || !options.category.empty() || options.slot_types);
+        const auto score = std::make_tuple(exact, context, record.priority, !(record.category & alias));
         if (found && score < best_score) continue;
         const auto& order = text::mode_sequence[preferred];
         const auto* first_mode = std::find_if(std::begin(order), std::end(order), [&record](unsigned mode) {

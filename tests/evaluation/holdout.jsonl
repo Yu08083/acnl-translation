@@ -1,0 +1,69 @@
+{"id":"holdout.001","direction":"ja-en","group":"wsd","input":"出かける前に母へ電話をかけた","accepted":["I called my mom before heading out","I called my mother before I went out"]}
+{"id":"holdout.002","direction":"ja-en","group":"wsd","input":"うっかりノートに水をかけちゃった","accepted":["I accidentally spilled water on my notebook","I spilled water on my notebook by accident"]}
+{"id":"holdout.003","direction":"ja-en","group":"wsd","input":"ライブの前に整理券を取ってきた","accepted":["I picked up a numbered ticket before the show","I got a queue ticket before the concert"]}
+{"id":"holdout.004","direction":"ja-en","group":"wsd","input":"色が落ちるから濡らさないで","accepted":["Don't get it wet or the color will run","Keep it dry or the dye will run"]}
+{"id":"holdout.005","direction":"ja-en","group":"wsd","input":"雨が上がったら公園で会おう","accepted":["Let's meet at the park when it stops raining","Let's meet in the park after the rain stops"]}
+{"id":"holdout.006","direction":"ja-en","group":"wsd","input":"前列で見られるとかやばい、楽しみ","accepted":["It's amazing that we'll get to watch from the front row. I can't wait","We get to watch from the front row? That's wild. I'm so excited"],"context":["positive"]}
+{"id":"holdout.007","direction":"ja-en","group":"wsd","input":"鍵がどこにもない、やばい","accepted":["My keys are nowhere to be found. This is bad","I can't find my keys anywhere. I'm in trouble"],"context":["negative"]}
+{"id":"holdout.008","direction":"en-ja","group":"wsd","input":"Could you pick up Sora after practice?","accepted":["練習のあとSoraを迎えに行ってくれる？","練習が終わったらSoraを迎えに行ってくれる？"],"context":["transport"]}
+{"id":"holdout.009","direction":"en-ja","group":"wsd","input":"I can pick up the package Friday morning","accepted":["金曜日の午前中なら荷物を受け取れるよ","金曜の朝に荷物を取りに行けるよ"],"context":["collection"]}
+{"id":"holdout.010","direction":"en-ja","group":"wsd","input":"I'll pass on the extra ticket","accepted":["余分なチケットは遠慮しておくよ","余ってるチケットは私はいらないかな"]}
+{"id":"holdout.011","direction":"en-ja","group":"wsd","input":"Would you pass it on to Kai before lunch?","accepted":["昼ごはんの前にKaiに伝えてくれる？","昼食前にKaiに渡してくれる？"]}
+{"id":"holdout.012","direction":"en-ja","group":"wsd","input":"The flight took off just before noon","accepted":["飛行機は正午の直前に離陸した","飛行機は昼前ぎりぎりに飛び立った"],"context":["aircraft"]}
+{"id":"holdout.013","direction":"en-ja","group":"wsd","input":"Did you turn down the invite to the party?","accepted":["パーティーの誘いを断ったの？","パーティーへの招待を断った？"]}
+{"id":"holdout.014","direction":"en-ja","group":"wsd","input":"The old batteries died halfway through the tour","accepted":["ツアーの途中で古い電池が切れた","ツアーの途中で古いバッテリーが切れた"]}
+{"id":"holdout.015","direction":"ja-en","group":"grammar","input":"駅に着いたら連絡するね","accepted":["I'll text you when I get to the station","I'll let you know when I get to the station"]}
+{"id":"holdout.016","direction":"ja-en","group":"grammar","input":"知らない番号には出ないよ","accepted":["I don't answer calls from numbers I don't know","I don't pick up when I don't recognize the number"]}
+{"id":"holdout.017","direction":"ja-en","group":"grammar","input":"来られる人だけで始めよう","accepted":["Let's start with whoever can make it","Let's start with those who can come"]}
+{"id":"holdout.018","direction":"ja-en","group":"grammar","input":"ここでは走っても大丈夫？","accepted":["Is it okay if I run here?","Can I run here?"]}
+{"id":"holdout.019","direction":"ja-en","group":"grammar","input":"海が見えるところまで歩こう","accepted":["Let's walk until we can see the sea","Let's walk somewhere we can see the ocean"]}
+{"id":"holdout.020","direction":"en-ja","group":"grammar","input":"I would've gone if it hadn't rained","accepted":["雨が降らなければ行ったのに","雨が降っていなければ行っていた"]}
+{"id":"holdout.021","direction":"en-ja","group":"grammar","input":"Please tell me when the gate opens","accepted":["改札が開いたら教えてください","改札が開いたら教えてね"],"context":["acnl"]}
+{"id":"holdout.022","direction":"en-ja","group":"grammar","input":"Would you mind keeping the gate open?","accepted":["改札を開けたままにしてもらえますか？","改札を開けたままにしてくれる？"],"context":["acnl"]}
+{"id":"holdout.023","direction":"en-ja","group":"grammar","input":"If you're still online, I'll send it now","accepted":["まだオンラインなら今送るね","まだオンラインだったら今送るよ"]}
+{"id":"holdout.024","direction":"ja-en","group":"morphology","input":"にんじん、まだ食べられない","accepted":["I still can't eat carrots","I can't eat carrots yet"]}
+{"id":"holdout.025","direction":"ja-en","group":"morphology","input":"あの魚、一度も釣れなかった","accepted":["I never caught that fish","I wasn't able to catch that fish even once"]}
+{"id":"holdout.026","direction":"ja-en","group":"morphology","input":"新しくできた店を見に行ってた","accepted":["I went to check out the new shop","I was out checking out the new store"]}
+{"id":"holdout.027","direction":"ja-en","group":"morphology","input":"今週はぜんぜん眠れてない","accepted":["I haven't been sleeping at all this week","I haven't gotten any sleep this week","I haven't been able to sleep well this week"]}
+{"id":"holdout.028","direction":"en-ja","group":"morphology","input":"I didn't realize you'd already left","accepted":["もう帰ったとは知らなかった","もう出たって気づかなかった","もう行ったことに気づかなかった"]}
+{"id":"holdout.029","direction":"en-ja","group":"morphology","input":"I'd already put both items away","accepted":["その時にはもう両方のアイテムを片づけてた","もうアイテムを二つとも片づけてあった"]}
+{"id":"holdout.030","direction":"en-ja","group":"morphology","input":"The flowers haven't grown back yet","accepted":["花はまだ生え直していない","花はまだ生えてきていない"]}
+{"id":"holdout.031","direction":"en-ja","group":"morphology","input":"When I checked, the shop was closing","accepted":["見に行った時には店が閉まるところだった","確認したとき、店は閉店するところだった"]}
+{"id":"holdout.032","direction":"ja-en","group":"example","input":"帰り道にコンビニ寄ってきた","accepted":["I stopped by a convenience store on my way home","I dropped by a convenience store on the way back"]}
+{"id":"holdout.033","direction":"ja-en","group":"example","input":"ベルは玄関の横に置いといたよ","accepted":["I left the Bells next to the front door","I put the Bells beside the entrance"],"context":["acnl"]}
+{"id":"holdout.034","direction":"en-ja","group":"example","input":"I was just about to make some tea","accepted":["ちょうどお茶をいれるところだった","ちょうどお茶をいれようとしてた"]}
+{"id":"holdout.035","direction":"en-ja","group":"example","input":"I only meant it as a compliment","accepted":["ただ褒めたつもりだった","褒めるつもりで言っただけだよ"]}
+{"id":"holdout.036","direction":"ja-en","group":"mixed","input":"Kai、19:30に博物館で集合ね","accepted":["Kai, meet me at the museum at 19:30","Kai, let's meet at the museum at 7:30 PM"],"context":["acnl"]}
+{"id":"holdout.037","direction":"ja-en","group":"mixed","input":"そのURLあとでDiscordに投げとくね","accepted":["I'll drop the link in Discord later","I'll send that URL on Discord later"]}
+{"id":"holdout.038","direction":"ja-en","group":"mixed","input":"Mina、バッテリーあと10%だよ","accepted":["Mina, the battery is down to 10%","Mina, there's only 10% battery left"]}
+{"id":"holdout.039","direction":"en-ja","group":"mixed","input":"Maya, are you coming to みどり村 at 8?","accepted":["Maya、8時にみどり村に来る？","Maya、みどり村に8時に来る？"],"context":["acnl"]}
+{"id":"holdout.040","direction":"en-ja","group":"mixed","input":"I left the きんのオノ by the station","accepted":["駅のそばにきんのオノを置いてきた","駅の近くにきんのオノを置いといた"],"context":["acnl"]}
+{"id":"holdout.041","direction":"en-ja","group":"mixed","input":"Can we play マイクラ again next week?","accepted":["来週またマイクラやろうか？","来週またマイクラできる？"],"context":["gaming"]}
+{"id":"holdout.042","direction":"ja-en","group":"context","input":"スプラのバイトに行こう","accepted":["Let's play Salmon Run","Let's go do Salmon Run"],"context":["gaming","game.splatoon"]}
+{"id":"holdout.043","direction":"ja-en","group":"context","input":"暁のメンバーって誰だった？","accepted":["Who was in the Akatsuki again?","Who were the members of Akatsuki?"],"context":["anime.naruto"]}
+{"id":"holdout.044","direction":"ja-en","group":"context","input":"この村のカブ価、夕方まで変わらないよ","accepted":["This town's turnip price won't change until evening","Turnip prices here won't change until this evening"],"context":["acnl"]}
+{"id":"holdout.045","direction":"en-ja","group":"context","input":"I finally ran into a shiny on Route 3","accepted":["3番道路でやっと色違いに出会った","やっと3番道路で色違いを見つけた"],"context":["game.pokemon"]}
+{"id":"holdout.046","direction":"en-ja","group":"context","input":"Can I come over to catalog that lamp?","accepted":["そのランプをおさわりしに行ってもいい？","そのランプをカタログ登録しに行っていい？"],"context":["acnl"]}
+{"id":"holdout.047","direction":"ja-en","group":"slang","input":"ほんまに今来れるん？","accepted":["Can you really come now?","Are you really able to come right now?"],"context":["dialect","kansai"]}
+{"id":"holdout.048","direction":"ja-en","group":"slang","input":"あの映画しぬほどおもろかった","accepted":["That movie was hilarious","That movie was so funny I almost died laughing"],"context":["meme","chat"]}
+{"id":"holdout.049","direction":"en-ja","group":"slang","input":"brb my cat stole my seat","accepted":["すぐ戻る、猫に席取られた","ちょっと離席、猫に席取られた"],"context":["chat"]}
+{"id":"holdout.050","direction":"en-ja","group":"slang","input":"NGL that was kind of a mess","accepted":["ぶっちゃけあれはちょっとグダグダだった","正直あれはちょっとひどかった"],"context":["chat"]}
+{"id":"holdout.051","direction":"en-ja","group":"slang","input":"wyd after dinner?","accepted":["夕飯のあと何してる？","晩ご飯のあと何するの？"],"context":["chat"]}
+{"id":"holdout.052","direction":"ja-en","group":"name","input":"しずえにお礼を言いに行こ","accepted":["Let's go thank Isabelle","Let's go say thanks to Isabelle"],"context":["acnl"]}
+{"id":"holdout.053","direction":"ja-en","group":"name","input":"ルイージで先に遊んでて","accepted":["Start playing as Luigi without me","Go ahead and play as Luigi first"],"context":["gaming","game.mario"]}
+{"id":"holdout.054","direction":"ja-en","group":"name","input":"ヨルシカのライブに初めて行く","accepted":["I'm going to see Yorushika live for the first time","It'll be my first time going to a Yorushika concert"],"context":["music"]}
+{"id":"holdout.055","direction":"en-ja","group":"name","input":"Find Whitney near the bridge","accepted":["橋の近くでビアンカを探して","橋のそばのビアンカを見つけて"],"context":["acnl"]}
+{"id":"holdout.056","direction":"en-ja","group":"name","input":"Wisp didn't show up this time","accepted":["今回はゆうたろうが現れなかった","今回はゆうたろうが出てこなかった"],"context":["acnl"]}
+{"id":"holdout.057","direction":"ja-en","group":"chat","input":"帰ったら写真送るね","accepted":["I'll send you the photo when I get home","I'll send the picture when I'm home"]}
+{"id":"holdout.058","direction":"ja-en","group":"chat","input":"明日は午後からなら空いてる","accepted":["I'm free tomorrow afternoon onwards","I'm free starting tomorrow afternoon"]}
+{"id":"holdout.059","direction":"en-ja","group":"chat","input":"Let me know if you need a ride","accepted":["迎えが必要なら教えてね","送ってほしかったら言ってね","車が必要なら連絡して"]}
+{"id":"holdout.060","direction":"en-ja","group":"chat","input":"Do you feel like grabbing a bite later?","accepted":["あとで何か食べに行かない？","あとで軽く食べに行かない？"]}
+{"id":"holdout.061","direction":"ja-en","group":"unknown","input":"ぬこぽふ×∴ゼラ9ℵ","accepted":["ぬこぽふ×∴ゼラ9ℵ"],"preserve":true}
+{"id":"holdout.062","direction":"ja-en","group":"unknown","input":"ぽぇのず⟦9ぱほぺ⟧","accepted":["ぽぇのず⟦9ぱほぺ⟧"],"preserve":true}
+{"id":"holdout.063","direction":"en-ja","group":"unknown","input":"zorbif-9🪼v6","accepted":["zorbif-9🪼v6"],"preserve":true}
+{"id":"holdout.064","direction":"en-ja","group":"unknown","input":"https://example.org/v/?x=q9z&v=漢字","accepted":["https://example.org/v/?x=q9z&v=漢字"],"preserve":true}
+{"id":"holdout.065","direction":"ja-en","group":"typo","input":"あしたあそべるぅ？","accepted":["Can you hang out tomorrow?","Can we play tomorrow?"],"corrections":true}
+{"id":"holdout.066","direction":"ja-en","group":"typo","input":"りがと、ほんと助かった","accepted":["Thanks, that really helped","Thank you, you really helped me"],"corrections":true}
+{"id":"holdout.067","direction":"ja-en","group":"typo","input":"ｵｹ！あと５ふんで行く","accepted":["OK! I'll be there in five minutes","Okay, I'll be there in 5 min"],"corrections":true}
+{"id":"holdout.068","direction":"en-ja","group":"typo","input":"thnaks for the invite","accepted":["招待ありがとう","誘ってくれてありがとう"],"corrections":true}
+{"id":"holdout.069","direction":"en-ja","group":"typo","input":"whre's the train station?","accepted":["駅はどこですか？","駅どこ？","駅はどこ？"],"corrections":true}

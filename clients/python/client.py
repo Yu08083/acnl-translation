@@ -22,10 +22,13 @@ SLOT_CATEGORIES = {
     "item": ("acnl.items", "acnl.furniture", "acnl.clothing", "acnl.tools", "acnl.flowers", "acnl.fruit", "acnl.fish",
              "acnl.insects", "acnl.sea_creatures", "acnl.fossils", "acnl.gyroids", "acnl.plants", "acnl.ore", "acnl.shells", "acnl.food"),
     "resident": ("acnl.villagers",), "npc": ("acnl.npcs",),
-    "place": ("acnl.facilities", "acnl.island", "places", "location"),
+    "place": ("acnl.facilities", "acnl.island", "places", "location", "domain.geography"),
     "color": ("colors", "color"), "action": ("actions", "action"), "state": ("states", "state"),
     "anime": ("media.anime",), "character": ("media.character",), "manga": ("media.manga",),
     "light_novel": ("media.light_novel",), "work": ("media.anime", "media.manga", "media.light_novel"),
+    "game": ("domain.gaming.titles",), "food": ("domain.food", "acnl.food", "acnl.fruit"), "person": ("domain.names", "domain.people", "media.character"),
+    "song": ("domain.music.songs",), "artist": ("domain.music.artists",), "film": ("domain.movies",),
+    "species": ("domain.animals", "domain.plants"), "animal": ("domain.animals",), "team": ("domain.sports",), "brand": ("domain.brands",),
 }
 GARDENING = re.compile(r"(?:雑草|草むしり|草を(?:抜|刈)|草が(?:生|伸)|草の(?:種|苗)|庭の草|村の草|草を(?:植|取))")
 SEPARATORS = re.compile(r"([\r\n]+|[。！？!?;；]+[ \t]*|\s+[|/]\s+)")
@@ -165,6 +168,8 @@ class Dictionary:
     def slot(self, text, slot_type, direction, names, context):
         source, _ = language_pair(direction)
         normalized = normalize(text, source)
+        if slot_type == "quantity_plural":
+            return normalized if re.fullmatch(r"[0-9]{1,6}", normalized) and int(normalized) >= 2 else None
         if slot_type in SLOT_NUMBER:
             return normalized if re.fullmatch(SLOT_NUMBER[slot_type], normalized) else None
         if slot_type in NAMED_TYPES:
@@ -189,14 +194,19 @@ class Dictionary:
         def resolve(value, slot_type):
             return self.slot(value, slot_type, direction, names, context)
 
-        for template, exact_rule, normalized_rule in self.templates(direction):
-            values = capture_slots(exact_rule, text, template["slots"], resolve)
-            if values is None and not has_names:
-                values = capture_slots(normalized_rule, normalized, template["slots"], resolve)
-            if values is None:
-                continue
-            candidates = [VARIABLE.sub(lambda match: values[match[1]], value) for value in output_candidates(template, mode)]
-            return candidates, template["id"]
+        question = text.rstrip().endswith(("?", "？"))
+        for exact in (True, False):
+            if not exact and has_names:
+                break
+            for template, exact_rule, normalized_rule in self.templates(direction):
+                if question != template["pattern"].endswith(("?", "？")):
+                    continue
+                parts, value = (exact_rule, text) if exact else (normalized_rule, normalized)
+                values = capture_slots(parts, value, template["slots"], resolve)
+                if values is None:
+                    continue
+                candidates = [VARIABLE.sub(lambda match: values[match[1]], value) for value in output_candidates(template, mode)]
+                return candidates, template["id"]
         return [], None
 
     def translate(self, text, direction="ja-en", mode="gaming", *, context=(), category=None,
@@ -222,6 +232,10 @@ class Dictionary:
                 expected = [row for row in raw if not phrases_only or row["kind"] == "phrase"]
                 rows, ambiguous = choose(expected, mode, tags, category, allow_offensive)
                 if not rows:
+                    continue
+                if exact and not category and all("community-label" in row.get("flags", ()) for row in rows) and not any(
+                    tags.intersection(row.get("context", ())) for row in rows
+                ):
                     continue
                 if ambiguous:
                     options = list(dict.fromkeys(fallback_mode(row, mode) for row in rows[:64]))

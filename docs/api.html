@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f7f3">
+  <meta name="theme-color" content="#ffffff">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'">
   <title>API・ダウンロード | ACNL Translation</title>
   <link rel="stylesheet" href="./assets/style.css">
@@ -11,10 +11,7 @@
 <body>
   <header class="masthead">
     <div class="frame masthead-inner">
-      <div class="title-group">
-        <h1>ACNL Translation</h1>
-        <p>API・ダウンロード</p>
-      </div>
+      <h1>API・ダウンロード</h1>
       <nav aria-label="関連情報"><a href="./">翻訳・辞書検索</a></nav>
     </div>
   </header>
@@ -28,19 +25,23 @@
       </tbody>
     </table>
     <p>3DS向けの分割パックは、基本辞書（<a href="./api/v1/packs/base/ja-en.bin" download>日英</a>・<a href="./api/v1/packs/base/en-ja.bin" download>英日</a>）と作品追加辞書（<a href="./api/v1/packs/entertainment/ja-en.bin" download>日英</a>・<a href="./api/v1/packs/entertainment/en-ja.bin" download>英日</a>）を利用できます。</p>
+    <p>パック別のファイルと依存関係は <code>packDetails</code> に記載しています。<a href="./api/v1/manifest.json" download>パック一覧をダウンロード</a></p>
     <h2>API v1</h2>
     <p>データの基点は <code>api/v1/</code> です。JSON は UTF-8 で、検索と翻訳はクライアントで行います。Web ページは辞書ファイルを取得し、チャットの原文を端末内で処理します。</p>
+    <p>登録された語句、定型文、文脈ルールの範囲で翻訳します。意味を決められない箇所は原文を保ちます。</p>
     <ul>
       <li><a href="./api/v1/manifest.json">manifest.json</a>　辞書バージョン、ファイルパス、サイズ、SHA-256</li>
       <li><a href="./api/v1/version.json">version.json</a>　バージョン情報</li>
       <li><a href="./api/v1/stats.json">stats.json</a>　辞書の集計</li>
       <li><a href="./api/v1/templates.json">templates.json</a>　可変テンプレート</li>
+      <li><a href="./api/v1/packs/grammar/rules.json">packs/grammar/rules.json</a>　文脈と語義のルール</li>
       <li><a href="./api/v1/categories/index.json">categories/index.json</a>　カテゴリと件数</li>
       <li><a href="./api/v1/deltas/index.json">deltas/index.json</a>　差分更新情報</li>
       <li><a href="./api/v1/sources.json">sources.json</a>　収録データの来歴</li>
       <li><a href="./third-party-notices.txt">データの出典・ライセンス</a></li>
     </ul>
     <p>作品のカテゴリ索引は <a href="./api/v1/categories/anime/index.json">アニメ</a>、<a href="./api/v1/categories/manga/index.json">漫画</a>、<a href="./api/v1/categories/lightnovels/index.json">ライトノベル</a>、<a href="./api/v1/categories/characters/index.json">登場人物</a>、<a href="./api/v1/categories/fandom/index.json">ファン用語</a>です。</p>
+    <p>カテゴリページは <code>キー → [原語, Gaming訳]</code> の一覧です。モード別の訳は詳細辞書で参照できます。</p>
     <h3>詳細辞書の参照</h3>
     <ol>
       <li><code>manifest.json</code> を取得して、翻訳方向の <code>directions</code> を参照します。</li>

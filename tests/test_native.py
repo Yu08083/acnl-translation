@@ -64,21 +64,35 @@ class NativeTests(unittest.TestCase):
             row("草", "grass", context=["botany"], flags=["context-required"]),
             row("オケ", "OK"), row("おk", "OK"), row("OK", "OK"), row("ww", "LOL"), row("wwwww", "LMAO"),
             row("が", "Dakuten"), row("カフェ", "Café"), row("リンゴ", "apple", slotTypes=["item"], kind="name"),
+            row("こんぶ", "Kelp", slotTypes=["food"]), row("青いバラ", "blue roses", slotTypes=["item"]),
+            row("草生えた", "LOL", kind="phrase"), row("庭に草が生えた", "Grass grew in the garden", kind="phrase"),
+            row("明日あそべる？", "Can you play tomorrow?", kind="phrase"),
+            row("ワンピース", "a dress", category="clothing", slotTypes=["item"]),
             row("しずえ", "Isabelle", category="acnl.npcs", kind="name"),
             row("ありがとう", "Thank you", modes={"compact": "Thx"}),
             row("こうしょう", "negotiation", priority=1), row("こうしょう", "injury", priority=1),
         ], [template("item", "{item}ほしい", {"item": "item"}, "I want {item}"),
             template("player", "{person}どこ？", {"person": "player"}, "Where's {person}?"),
-            template("number", "{number}分まって", {"number": "number"}, "Wait {number} min")])
+            template("number", "{number}分まって", {"number": "number"}, "Wait {number} min"),
+            template("item.quantity", "{item}{number}本ほしい", {"item": "item", "number": "quantity_plural"}, "I want {number} {item}"),
+            template("minutes.declare", "{number}分", {"number": "quantity"}, "{number} min"),
+            template("minutes.question", "{number}分？", {"number": "quantity"}, "Wait {number} min?"),
+            template("time.meet", "{number}時に集合", {"number": "time"}, "Meet at {number}"),
+            template("wear", "{item}着てる", {"item": "item"}, "I'm wearing {item}")])
         write(cls.english, [row("thx", "あり"), row("Isabelle", "しずえ"), row("café", "カフェ")], language="en")
         write(cls.entertainment, [
             row("進撃の巨人", "Attack on Titan", category="media.anime", slotTypes=["anime"], id="aot"),
+            row("進撃", "Attack on Titan", category="media.anime", slotTypes=["anime"], id="aot"),
             row("ミカサ", "Mikasa", category="media.character", slotTypes=["character"], seriesId="aot"),
             row("リゼロ", "Re:ZERO", category="media.anime", slotTypes=["anime"], id="rezero"),
             row("デスノート", "Death Note", category="media.anime", slotTypes=["anime"], id="death-note"),
+            row("ワンピース", "One Piece", category="media.anime", slotTypes=["anime"], id="op"),
             row("レム", "Rem", category="media.character", slotTypes=["character"], seriesId="rezero"),
             row("レム", "Rem the Shinigami", category="media.character", slotTypes=["character"], seriesId="death-note"),
-        ], [template("related", "{anime}の{character}", {"anime": "anime", "character": "character"}, "{character} from {anime}")])
+        ], [template("related", "{anime}の{character}", {"anime": "anime", "character": "character"}, "{character} from {anime}"),
+            template("not.like", "{character}すきじゃない", {"character": "character"}, "I don't like {character}"),
+            template("watch", "{anime}見てる", {"anime": "anime"}, "I'm watching {anime}"),
+            template("not.yet", "まだ{anime}みてない", {"anime": "anime"}, "I haven't watched {anime} yet")])
 
     def run_cli(self, path, arguments, source=None, expected=0):
         process = subprocess.run([self.cli, path, *arguments], input=source, capture_output=True)
@@ -88,8 +102,13 @@ class NativeTests(unittest.TestCase):
     def test_bidirectional_and_safe_fallback(self):
         cases = {
             "こん": "Hey", "こんにちは": "Hello", "あり": "Thx", "おか": "WB", "草": "LOL", "りょ": "Got it",
-            "フレぼ": "LF friends", "改札あけた": "Gate's open", "こんぶ": "こんぶ", "草が生えてる": "草が生えてる",
+            "フレぼ": "LF friends", "改札あけた": "Gate's open", "こんぶ": "Kelp", "こんぶがある": "こんぶがある", "草が生えてる": "草が生えてる",
             "知らない文です": "知らない文です", "リンゴほしい": "I want apple", "しずえ": "Isabelle", "２分まって": "Wait 2 min",
+            "庭に草が生えた": "Grass grew in the garden", "草生えた": "LOL", "明日あそべる？": "Can you play tomorrow?",
+            "青いバラ3本ほしい": "I want 3 blue roses", "青いバラ３本ほしい": "I want 3 blue roses",
+            "青いバラ1本ほしい": "青いバラ1本ほしい", "青いバラ０１本ほしい": "青いバラ０１本ほしい", "青いバラ0本ほしい": "青いバラ0本ほしい",
+            "2分": "2 min", "2分？": "Wait 2 min?", "2分?": "Wait 2 min?",
+            "5時に集合": "Meet at 5", "２１時に集合": "Meet at 21", "25時に集合": "25時に集合",
             "おｋ": "OK", "おk": "OK", "おけ": "OK", "オケ": "OK", "ＯＫ": "OK", "wwwwww": "LMAO", "ｶﾞ": "Dakuten",
             "か\u3099": "Dakuten", "ｶﾌｪ": "Café", "こうしょう": "こうしょう", "": "",
         }

@@ -10,7 +10,7 @@ from model import ROOT, editor_rows, source_catalog
 def inventory():
     return {
         record["id"]: [record["source"], hashlib.sha256(json.dumps(record, sort_keys=True, ensure_ascii=False).encode()).hexdigest()]
-        for _, _, record in editor_rows(ROOT) if record["source"] in {"jmdict", "wikidata"}
+        for _, _, record in editor_rows(ROOT) if record["source"] in {"jmdict", "wikidata", "wikidata-domains"}
     }
 
 

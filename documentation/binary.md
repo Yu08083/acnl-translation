@@ -37,7 +37,7 @@
 - **関連作品表**。翻訳レコード番号と作品 ID の文字列参照を 2 つの `u32` でテンプレート表の直後に格納します。レコード番号順で、作品 ID の区切りは `0x1F` です。関連データがない辞書は 0 件です。
 - **候補**。モードのフィールド順は Standard、Casual、Compact、Gaming、Formal です。Standard の参照は必須です。残りは `0` を設定できます。
 
-スロット型番号は `item`、`resident`、`npc`、`player`、`town`、`quantity`、`money`、`time`、`date`、`place`、`color`、`action`、`state`、`name`、`number`、`anime`、`character`、`manga`、`light_novel`、`work` の順です。翻訳レコードのビット番号は 0 始まりです。
+スロット型番号は `item`、`resident`、`npc`、`player`、`town`、`quantity`、`money`、`time`、`date`、`place`、`color`、`action`、`state`、`name`、`number`、`anime`、`character`、`manga`、`light_novel`、`work`、`person`、`game`、`food`、`song`、`artist`、`film`、`species`、`team`、`brand`、`animal`、`quantity_plural` の順です。翻訳レコードのビット番号は 0 始まりです。`quantity_plural` は 1〜6 桁で値が 2 以上の整数です。
 
 ## 検索と更新
 

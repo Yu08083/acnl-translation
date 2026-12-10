@@ -1,0 +1,39 @@
+{
+  "verbs": [
+    {"ja":"食べる","class":"ichidan","en":["eat","ate","eaten","eating","eats"]},
+    {"ja":"見る","class":"ichidan","en":["watch","watched","watched","watching","watches"]},
+    {"ja":"寝る","class":"ichidan","en":["sleep","slept","slept","sleeping","sleeps"]},
+    {"ja":"起きる","class":"ichidan","en":["wake up","woke up","woken up","waking up","wakes up"]},
+    {"ja":"あげる","class":"ichidan","en":["give","gave","given","giving","gives"]},
+    {"ja":"待つ","class":"godan","en":["wait","waited","waited","waiting","waits"]},
+    {"ja":"遊ぶ","class":"godan","en":["play","played","played","playing","plays"]},
+    {"ja":"行く","class":"godan","te":"行って","ta":"行った","en":["go","went","gone","going","goes"]},
+    {"ja":"帰る","class":"godan","en":["go home","went home","gone home","going home","goes home"]},
+    {"ja":"読む","class":"godan","en":["read","read","read","reading","reads"]},
+    {"ja":"買う","class":"godan","en":["buy","bought","bought","buying","buys"]},
+    {"ja":"売る","class":"godan","en":["sell","sold","sold","selling","sells"]},
+    {"ja":"飲む","class":"godan","en":["drink","drank","drunk","drinking","drinks"]},
+    {"ja":"聞く","class":"godan","en":["listen","listened","listened","listening","listens"]},
+    {"ja":"話す","class":"godan","en":["talk","talked","talked","talking","talks"]},
+    {"ja":"走る","class":"godan","en":["run","ran","run","running","runs"]},
+    {"ja":"抜く","class":"godan","en":["pull out","pulled out","pulled out","pulling out","pulls out"]},
+    {"ja":"来る","class":"irregular","stems":["来","来","来られ","来られ","来させ","来い","来よう","来れば","来て","来た"],"en":["come","came","come","coming","comes"]},
+    {"ja":"する","class":"irregular","stems":["し","し","でき","され","させ","しろ","しよう","すれば","して","した"],"en":["do","did","done","doing","does"]}
+  ],
+  "adjectives": [
+    {"ja":"かわいい","en":"cute","class":"i"}, {"ja":"楽しい","en":"fun","class":"i"},
+    {"ja":"高い","en":"expensive","class":"i"}, {"ja":"怖い","en":"scary","class":"i"},
+    {"ja":"静か","en":"quiet","class":"na"}, {"ja":"眠い","en":"sleepy","class":"i"}
+  ],
+  "words": [
+    ["私は","私","pronoun"],["わたし","私","pronoun"],["私","私","pronoun"],
+    ["ぼく","僕","pronoun"],["僕","僕","pronoun"],["あした","明日","time"],["明日","明日","time"],
+    ["あさって","明後日","time"],["今日","今日","time"],["きょう","今日","time"],["今夜","今夜","time"],
+    ["いま","今","time"],["今","今","time"],["まだ","まだ","adverb"],["もう","もう","adverb"],
+    ["友達","友達","noun"],["フレンド","フレンド","noun"],["好き","好き","adjective"],["すき","好き","adjective"],
+    ["一番","一番","adverb"],["たい","たい","auxiliary"],["じゃない","じゃない","auxiliary"],
+    ["は","は","topic"],["が","が","subject"],["を","を","object"],["に","に","indirect"],
+    ["へ","へ","direction"],["で","で","oblique"],["と","と","comitative"],["も","も","additive"],
+    ["の","の","genitive"],["から","から","cause_or_origin"],["まで","まで","endpoint"],["けど","けど","contrast"]
+  ]
+}

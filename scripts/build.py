@@ -5,9 +5,10 @@ import sqlite3
 import tempfile
 from collections import Counter, defaultdict
 from contextlib import closing
-from itertools import groupby
+from itertools import chain, groupby
 from pathlib import Path
 
+from compile_resources import binary_pack_categories, compile_resources
 from generate_binary import generate_binary
 from generate_delta import generate_delta
 from generate_manifest import digest, generate_manifest, validate_manifest
@@ -38,6 +39,9 @@ def collect(records, source, target):
                 row[field] = record[field]
         if output.get("alternatives"):
             row["alternatives"] = output["alternatives"]
+        directional_flags = record.get("directionFlags", {}).get(source, ())
+        if directional_flags:
+            row["flags"] = sorted(set(row.get("flags", ())) | set(directional_flags))
         keys = language_keys(languages[source])
         for index, raw in enumerate(keys):
             key = normalize(raw, source)
@@ -119,6 +123,8 @@ def export_direction(root, direction, source, database, version, category_index,
                 simple[key] = preferred
             for raw, raw_rows in raw_groups.items():
                 choice = preferred_value(raw_rows)
+                if raw == key and preferred is not None and all("community-label" in row.get("flags", ()) for row in raw_rows):
+                    continue
                 if choice is not None and choice != preferred:
                     simple[raw] = choice
         path = f"shards/{direction}/{shard_id}.json"
@@ -135,7 +141,8 @@ def export_direction(root, direction, source, database, version, category_index,
         paths = []
         page = {}
         for key, rows in group_records((key, data) for _, key, data in terms):
-            page[key] = rows
+            first = rows[0]
+            page[key] = [first["source"], fallback_mode(first)]
             if len(page) == PAGE_SIZE:
                 category_page(category, paths, page)
                 page = {}
@@ -149,13 +156,21 @@ def export_direction(root, direction, source, database, version, category_index,
     generate_binary(root / paths["binary"], group_records(ordered), version, source_language=source, templates=templates)
     binaries = {}
     if any(category.startswith("media.") for category in category_index):
-        for pack, predicate in (("base", "NOT LIKE"), ("entertainment", "LIKE")):
-            ordered = database.execute(f"SELECT key,data FROM rows WHERE category {predicate} 'media.%' ORDER BY key,{ORDER}")
+        for pack, categories in binary_pack_categories(category_index).items():
+            marks = ",".join("?" for _ in categories)
+            ordered = database.execute(f"SELECT key,data FROM rows WHERE category IN ({marks}) ORDER BY key,{ORDER}", categories)
+            rows = group_records(ordered)
+            initial = next(rows, None)
+            if initial is None:
+                continue
             relative = f"packs/{pack}/{direction}.bin"
             (root / relative).parent.mkdir(parents=True, exist_ok=True)
-            selected = [template for template in templates if template["category"].startswith("media.") == (pack == "entertainment")]
-            generate_binary(root / relative, group_records(ordered), version, source_language=source, templates=selected)
+            selected = [template for template in templates if template["category"] in categories
+                        or pack == "entertainment" and template["category"].startswith("media.")
+                        or pack == "base" and template["category"].split(".")[0] not in {"media", "domain", "hybrid"}]
+            generate_binary(root / relative, chain((initial,), rows), version, source_language=source, templates=selected)
             binaries[pack] = relative
+        binaries["core"] = binaries["base"]
     if binaries:
         paths["packs"] = binaries
     return paths, count, len(simple), dict(collisions)
@@ -164,7 +179,8 @@ def export_direction(root, direction, source, database, version, category_index,
 def data_stats(records, templates):
     counts, sources = Counter(), Counter()
     aliases = candidates = entries = verified = fixed = names = 0
-    media = Counter()
+    media, domains = Counter(), Counter()
+    proper_names = 0
     for record in records:
         entries += 1
         counts[record["category"]] += 1
@@ -172,6 +188,9 @@ def data_stats(records, templates):
         verified += record["verified"]
         fixed += record["kind"] == "phrase"
         names += record["kind"] == "name" and record["category"].startswith("acnl.")
+        proper_names += record["kind"] == "name"
+        if record["category"].startswith("domain."):
+            domains[record["category"].split(".")[1]] += 1
         entertainment = record["category"].startswith("media.")
         if entertainment:
             media["entries"] += 1
@@ -194,6 +213,7 @@ def data_stats(records, templates):
                 media["translationCandidates"] += output_count
     return dict(entries=entries, aliases=aliases, translationCandidates=candidates, fixedPhrases=fixed, templates=len(templates),
                 acnlNames=names, verified=verified, unverified=entries - verified, categories=dict(counts), sources=dict(sources),
+                properNames=proper_names, domains=dict(domains),
                 searchKeys={}, simpleKeys={}, collisions={}, entertainment={**media, "templates": sum(
                     template["category"].startswith("media.") for template in templates
                 )})
@@ -281,6 +301,9 @@ def build(root, output, previous=None):
     write_json(output / "sources.json", sources)
     write_json(output / "templates.json", templates)
     write_json(output / "categories/index.json", category_index)
+    if (root / "data/hybrid/grammar.json").is_file():
+        stats["usage"] = compile_resources(root, output, sources, (record for _, _, record in editor_rows(root)))
+        write_json(output / "stats.json", stats)
     group_prefixes = {
         "anime": ("media.anime", "media.ability", "media.terminology", "media.setting"),
         "manga": ("media.manga",), "lightnovels": ("media.light_novel",),
@@ -326,6 +349,7 @@ def main():
         assets = ROOT / "docs/assets"
         assets.mkdir(exist_ok=True)
         shutil.copyfile(ROOT / "clients/javascript/client.mjs", assets / "client.mjs")
+        shutil.copyfile(ROOT / "clients/javascript/hybrid.mjs", assets / "hybrid.mjs")
         shutil.copyfile(ROOT / "THIRD_PARTY_NOTICES.md", ROOT / "docs/third-party-notices.txt")
     print(json.dumps({"version": manifest["version"], "stats": manifest["stats"], "files": len(manifest["files"])}, ensure_ascii=False))
 

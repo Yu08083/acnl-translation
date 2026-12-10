@@ -1,0 +1,17 @@
+{"id":"memory.favorite","direction":"ja-en","ja":"エレンが一番好き","en":"Eren is my favorite","slot":{"type":"character","ja":"エレン","en":"Eren"},"role":"preference"}
+{"id":"memory.captain-add","direction":"ja-en","ja":"ミカサもすき","en":"I like Mikasa too","slot":{"type":"character","ja":"ミカサ","en":"Mikasa"},"role":"additive_preference"}
+{"id":"memory.bookmark","direction":"ja-en","ja":"フリーレンをあとで見るリストに入れた","en":"I added Frieren to my watchlist","slot":{"type":"anime","ja":"フリーレン","en":"Frieren"},"role":"planned_viewing"}
+{"id":"memory.shop","direction":"ja-en","ja":"東京で買ってきた","en":"I bought it in Tokyo","slot":{"type":"place","ja":"東京","en":"Tokyo"},"role":"past_purchase"}
+{"id":"memory.film-rental","direction":"ja-en","ja":"映画のゴジラをレンタルした","en":"I rented the movie Godzilla","slot":{"type":"film","ja":"ゴジラ","en":"Godzilla"},"role":"rental"}
+{"id":"memory.eat-first","direction":"ja-en","ja":"先にたこ焼き食べていい？","en":"Can I have some takoyaki first?","slot":{"type":"food","ja":"たこ焼き","en":"takoyaki"},"role":"permission"}
+{"id":"memory.buy-game","direction":"ja-en","ja":"今度のセールでマイクラ買うつもり","en":"I'm planning to buy Minecraft in the next sale","slot":{"type":"game","ja":"マイクラ","en":"Minecraft"},"role":"purchase_intention"}
+{"id":"memory.game-introduction","direction":"ja-en","ja":"妹にスプラのやり方を教えてる","en":"I'm teaching my sister how to play Splatoon","slot":{"type":"game","ja":"スプラ","en":"Splatoon"},"role":"teaching"}
+{"id":"memory.volume-finish","direction":"ja-en","ja":"今夜で第5巻まで読み切れそう","en":"I think I can finish volume 5 tonight","slot":{"type":"number","ja":"5","en":"5"},"role":"estimated_completion"}
+{"id":"memory.singer-intro","direction":"ja-en","ja":"ヨルシカを最近よく聴くようになった","en":"I've been listening to Yorushika a lot lately","slot":{"type":"artist","ja":"ヨルシカ","en":"Yorushika"},"role":"recent_habit"}
+{"id":"memory.song-repeat","direction":"ja-en","ja":"夜に駆けるをずっとリピートしてた","en":"I had Yoru ni Kakeru on repeat","slot":{"type":"song","ja":"夜に駆ける","en":"Yoru ni Kakeru"},"role":"past_habit"}
+{"id":"memory.game-save","direction":"ja-en","ja":"マイクラは保存してから閉じてね","en":"Save Minecraft before closing it","slot":{"type":"game","ja":"マイクラ","en":"Minecraft"},"role":"instruction"}
+{"id":"memory.check-item","direction":"ja-en","ja":"りんごなら倉庫にあったと思う","en":"I think there was an apple in storage","slot":{"type":"item","ja":"りんご","en":"apple"},"role":"uncertain_location"}
+{"id":"memory.no-spoilers","direction":"en-ja","ja":"ミカサのことはネタバレしないで","en":"Please don't spoil anything about Mikasa","slot":{"type":"character","ja":"ミカサ","en":"Mikasa"},"role":"prohibition"}
+{"id":"memory.film-later","direction":"en-ja","ja":"新しいゴジラは週末までおあずけ","en":"I'm saving the new Godzilla for the weekend","slot":{"type":"film","ja":"ゴジラ","en":"Godzilla"},"role":"postponement"}
+{"id":"memory.go-to-city","direction":"en-ja","ja":"前は京都によく行ってた","en":"I used to go to Kyoto a lot","slot":{"type":"place","ja":"京都","en":"Kyoto"},"role":"past_habit"}
+{"id":"memory.pick-up","direction":"en-ja","ja":"鍵を拾ってね","en":"Pick the key up, please","slot":{"type":"item","ja":"鍵","en":"key"},"role":"separable_phrasal_verb"}

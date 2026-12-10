@@ -1,0 +1,15 @@
+{"id":"hybrid.like-negative","direction":"ja-en","pattern":"{character}すきじゃない","slots":{"character":"character"},"modes":{"standard":"I don't like {character}"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.watch-ongoing","direction":"ja-en","pattern":"{anime}見てる","slots":{"anime":"anime"},"modes":{"standard":"Watching {anime}"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.watch-ongoing-kana","direction":"ja-en","pattern":"{anime}みてる","slots":{"anime":"anime"},"modes":{"standard":"Watching {anime}"},"category":"hybrid.grammar","priority":124}
+{"id":"hybrid.watch-seen","direction":"ja-en","pattern":"{anime}見た？","slots":{"anime":"anime"},"modes":{"standard":"Have you seen {anime}?","gaming":"Seen {anime}?"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.watch-yet","direction":"ja-en","pattern":"まだ{anime}みてない","slots":{"anime":"anime"},"modes":{"standard":"I haven't watched {anime} yet","gaming":"Haven't watched {anime} yet"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.like-subject","direction":"ja-en","pattern":"私は{character}が好き","slots":{"character":"character"},"modes":{"standard":"I like {character}"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.request-flowers","direction":"ja-en","pattern":"青いバラ{number}本ほしい","slots":{"number":"quantity_plural"},"modes":{"standard":"I want {number} blue roses"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.game-play","direction":"ja-en","pattern":"{game}やってる？","slots":{"game":"game"},"modes":{"standard":"Do you play {game}?","gaming":"Do u play {game}?"},"category":"domain.gaming","priority":125}
+{"id":"hybrid.game-experience","direction":"ja-en","pattern":"{game}やったことある？","slots":{"game":"game"},"modes":{"standard":"Have you played {game}?","gaming":"Have u played {game}?"},"category":"domain.gaming","priority":125}
+{"id":"hybrid.place-want","direction":"ja-en","pattern":"{place}行きたい","slots":{"place":"place"},"modes":{"standard":"I want to go to {place}","gaming":"I wanna go to {place}"},"category":"domain.geography","priority":125}
+{"id":"hybrid.food-want","direction":"ja-en","pattern":"{food}食べたい","slots":{"food":"food"},"modes":{"standard":"I want to eat {food}","gaming":"I wanna eat {food}"},"category":"domain.food","priority":125}
+{"id":"hybrid.play-person","direction":"ja-en","pattern":"{person}と{game}したい","slots":{"person":"person","game":"game"},"modes":{"standard":"I want to play {game} with {person}","gaming":"I wanna play {game} with {person}"},"category":"domain.gaming","priority":125}
+{"id":"hybrid.meet-at","direction":"ja-en","pattern":"{number}時に集合","slots":{"number":"time"},"modes":{"standard":"Meet at {number}"},"category":"hybrid.grammar","priority":125}
+{"id":"hybrid.reverse-game","direction":"en-ja","pattern":"Do you play {game}?","slots":{"game":"game"},"modes":{"standard":"{game}やってる？"},"category":"domain.gaming","priority":125}
+{"id":"hybrid.reverse-food","direction":"en-ja","pattern":"I wanna eat {food}","slots":{"food":"food"},"modes":{"standard":"{food}食べたい"},"category":"domain.food","priority":125}

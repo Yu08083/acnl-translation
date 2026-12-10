@@ -9,10 +9,10 @@
 namespace acnl {
 
 enum class Mode : unsigned { Standard, Casual, Compact, Gaming, Formal };
-enum class Status { Translated, Unchanged, InvalidText, TooLong, BufferTooSmall, InvalidDictionary };
+enum class Status { Translated, Unchanged, InvalidText, TooLong, BufferTooSmall, InvalidDictionary, BudgetExceeded, Cancelled };
 enum class Verification { Header, Checksum, Full };
 enum class SlotType : unsigned { Item, Resident, Npc, Player, Town, Quantity, Money, Time, Date, Place, Color, Action, State, Name, Number,
-                                Anime, Character, Manga, LightNovel, Work };
+                                Anime, Character, Manga, LightNovel, Work, Person, Game, Food, Song, Artist, Film, Species, Team, Brand, Animal, QuantityPlural };
 
 class Dictionary;
 
@@ -21,6 +21,17 @@ struct Entity {
     std::string_view target;
     SlotType type;
     std::string_view series{};
+};
+
+struct ResourceLimits {
+    std::size_t max_input_bytes = 4096;
+    std::uint32_t max_operations = 32768;
+    std::uint32_t max_file_reads = 512;
+    std::uint32_t max_file_bytes = 524288;
+    std::uint32_t timeout_us = 0;
+    unsigned max_depth = 3;
+    bool (*cancel_requested)(void*) = nullptr;
+    void* user_data = nullptr;
 };
 
 struct Options {
@@ -35,6 +46,7 @@ struct Options {
     std::size_t entity_count = 0;
     bool safe_only = false;
     Dictionary* fallback = nullptr;
+    ResourceLimits limits;
 };
 
 struct Metrics {
@@ -76,6 +88,8 @@ public:
 private:
     static constexpr std::size_t page_size = 1024;
     static constexpr std::size_t hot_key_bytes = 95;
+    static constexpr unsigned max_cached_pages = 8;
+    static constexpr unsigned max_cached_keys = 16;
 
     struct Index {
         std::uint32_t key;
@@ -115,9 +129,12 @@ private:
         bool pinned = false;
     };
 
+    struct Budget;
+
     bool scan_checksum(std::uint32_t expected);
     bool verify_structure();
     bool read_file(std::uint32_t offset, void* output, std::size_t count);
+    bool spend_budget(std::size_t read_bytes, bool file_read = false);
     bool read(std::uint32_t offset, void* output, std::size_t count);
     bool read_index(std::uint32_t index, Index& value);
     bool read_record(std::uint32_t index, Record& value);
@@ -128,8 +145,9 @@ private:
     bool find(std::string_view key, Index& value, bool pin = false);
     Status lookup(std::string_view input, char* output, std::size_t capacity, const Options& options,
                   char* series_output = nullptr, std::size_t series_capacity = 0);
-    Status templates(std::string_view input, char* output, std::size_t capacity, const Options& options);
+    Status templates(std::string_view input, char* output, std::size_t capacity, const Options& options, unsigned depth);
     Status split(std::string_view input, char* output, std::size_t capacity, const Options& options);
+    Status translate_impl(std::string_view input, char* output, std::size_t capacity, const Options& options);
 
     std::FILE* file_ = nullptr;
     std::uint32_t file_size_ = 0;
@@ -147,8 +165,9 @@ private:
     unsigned hot_count_;
     std::uint64_t clock_ = 0;
     Metrics metrics_{};
-    std::array<Page, 8> pages_;
-    std::array<Key, 16> hot_;
+    std::array<Page, max_cached_pages> pages_;
+    std::array<Key, max_cached_keys> hot_;
+    Budget* budget_ = nullptr;
 };
 
 }

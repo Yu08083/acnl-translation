@@ -77,6 +77,16 @@ const categoryLabels = {
   'media.setting': '舞台・地名',
   'media.terminology': '作品用語',
   'media.fandom': 'ファン用語',
+  'domain.gaming': 'ゲーム作品',
+  'domain.movies': '映画・テレビ',
+  'domain.music': '音楽',
+  'domain.geography': '地理',
+  'domain.animals': '動物',
+  'domain.plants': '植物',
+  'domain.people': '人物',
+  'domain.sports': 'スポーツ',
+  'domain.brands': 'ブランド',
+  'domain.food': '食べ物',
 };
 const languages = { ja: '日本語', en: 'English' };
 let translateVersion = 0;
@@ -137,7 +147,10 @@ function translate() {
   timer = setTimeout(async () => {
     try {
       const result = await request('translate', { text, direction: direction.value, mode: mode.value });
-      if (version === translateVersion) showTranslation(result);
+      if (version === translateVersion) {
+        showTranslation(result);
+        setStatus('translation-status', result.complete ? '' : '下線は未翻訳箇所です。');
+      }
     } catch {
       if (version !== translateVersion) return;
       showTranslation({ text, alternatives: [], complete: false, segments: [{ text, translated: false }] });
@@ -218,6 +231,7 @@ async function initialize() {
     const result = await request('initialize');
     const version = result.manifest.version ?? '不明';
     element('dictionary-status').textContent = '辞書 ' + version + '・' + numberFormat.format(result.stats.entries) + ' 件';
+    if (Object.hasOwn(result.manifest.files, 'packs/grammar/rules.json')) mode.add(new Option('Literal', 'literal'));
     for (const [name, metadata] of Object.entries(result.categories).sort(([a], [b]) => categoryName(a).localeCompare(categoryName(b), 'ja'))) {
       const label = categoryName(name) + ' (' + numberFormat.format(metadata.count) + ')';
       category.add(new Option(label, name));

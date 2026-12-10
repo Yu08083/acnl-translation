@@ -54,16 +54,23 @@ def generate_manifest(root, metadata, directions, stats, deltas):
             metadata_entry = {"size": path.stat().st_size, "sha256": digest(path)}
             if path.parent.parent.name == "categories" and path.name != "index.json":
                 metadata_entry.update(category=path.parent.name, direction=path.name.split(".", 1)[0])
-            if path.parent.parent.name == "packs":
+            if path.parent.parent.name == "packs" and path.suffix == ".bin":
                 metadata_entry.update(pack=path.parent.name, direction=path.stem)
             files[name] = metadata_entry
+    packs = {
+        pack: {direction: detail["packs"][pack] for direction, detail in directions.items() if pack in detail.get("packs", {})}
+        for pack in sorted({pack for detail in directions.values() for pack in detail.get("packs", {})})
+    }
+    pack_details = {pack: {"version": metadata["version"], "format": "acnl-bin-v1", "dependsOn": [] if pack in {"base", "core"} else ["core"],
+                          "files": sorted(paths.values())} for pack, paths in packs.items()}
+    for pack in ("grammar", "morphology", "usage", "translation_memory"):
+        resources = sorted(path for path in files if path.startswith(f"packs/{pack}/"))
+        if resources:
+            pack_details[pack] = {"version": metadata["version"], "format": "json-v1", "dependsOn": ["core"], "files": resources}
     manifest = validate_manifest({
         "apiVersion": 1, **metadata, "directions": directions, "languages": sorted({
             language for direction in directions for language in direction.split("-")
-        }), "stats": stats, "files": files, "deltas": deltas, "packs": {
-            pack: {direction: detail["packs"][pack] for direction, detail in directions.items() if pack in detail.get("packs", {})}
-            for pack in sorted({pack for detail in directions.values() for pack in detail.get("packs", {})})
-        },
+        }), "stats": stats, "files": files, "deltas": deltas, "packs": packs, "packDetails": pack_details,
     })
     write_json(root / "manifest.json", manifest)
     return manifest

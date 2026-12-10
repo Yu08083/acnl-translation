@@ -7,8 +7,8 @@ from normalize import language_pair, valid_unicode
 
 
 ROOT = Path(__file__).resolve().parents[1]
-MODES = ("standard", "casual", "compact", "gaming", "formal")
-SLOTS = frozenset("item resident npc player town quantity money time date place color action state name number anime character manga light_novel work".split())
+MODES = ("standard", "casual", "compact", "gaming", "formal", "literal")
+SLOTS = frozenset("item resident npc player town quantity money time date place color action state name number anime character manga light_novel work person game food song artist film species team brand animal quantity_plural".split())
 KINDS = frozenset(("term", "phrase", "name"))
 MODES_SET = frozenset(MODES)
 ID = re.compile(r"[a-zA-Z0-9][a-zA-Z0-9._:-]{0,149}\Z")
@@ -58,7 +58,7 @@ def fallback_mode(row, mode="gaming"):
     modes = row["modes"]
     policy = {
         "standard": (), "casual": (), "compact": ("gaming", "casual"),
-        "gaming": ("compact", "casual"), "formal": (),
+        "gaming": ("compact", "casual"), "formal": (), "literal": (),
     }
     return next(modes[choice] for choice in (mode, *policy[mode], "standard") if choice in modes)
 
@@ -78,14 +78,15 @@ def read_entries(path):
 def editor_rows(root=ROOT):
     data = root / "data"
     for path in sorted(data.rglob("*.jsonl*")):
-        if (not set(path.relative_to(data).parts[:-1]) & {"sources", "templates", "normalization", "external"}
+        if (not set(path.relative_to(data).parts[:-1]) & {"sources", "templates", "normalization", "external", "hybrid"}
                 and path.name.endswith((".jsonl", ".jsonl.gz"))):
             yield from read_entries(path)
 
 
 def source_catalog(root=ROOT):
     sources = json.loads((root / "data/sources/catalog.json").read_text(encoding="utf-8"))
-    for path in sorted((root / "data/entertainment/sources").glob("*.catalog.json")):
+    paths = [*(root / "data/entertainment/sources").glob("*.catalog.json"), *(root / "data/domains/sources").glob("*.catalog.json")]
+    for path in sorted(paths):
         for source, detail in json.loads(path.read_text(encoding="utf-8")).items():
             fail_unless(source not in sources, f"Repeated source {source}")
             sources[source] = detail
@@ -125,6 +126,9 @@ def check_record(record, sources):
         for key, modes in overrides.items():
             fail_unless(key in known_keys, "Override has no corresponding search key")
             mode_map(modes, required=False)
+    for language, flags in record.get("directionFlags", {}).items():
+        fail_unless(language in languages, "Invalid flags language")
+        strings(flags, "directionFlags")
 
 
 def variables(text):
@@ -137,7 +141,8 @@ def variables(text):
 def read_templates(root=ROOT):
     result = []
     used_ids = set()
-    paths = [*(root / "data/templates").glob("*.jsonl"), *(root / "data/entertainment/templates").glob("*.jsonl")]
+    paths = [*(root / "data/templates").glob("*.jsonl"), *(root / "data/entertainment/templates").glob("*.jsonl"),
+             *(root / "data/hybrid/templates").glob("*.jsonl")]
     for path in sorted(paths):
         for _, line, template in read_entries(path):
             try:

@@ -22,6 +22,8 @@ PanchamBro による翻訳シートを使用しています。シートの「Rea
 
 Wikidataの構造化データから日本語・英語ラベルと作品間・キャラクター間の関連を取得し、検索用の分類を付けました。構造化データと作品関連の追加パックはCC0 1.0です。取得先、クエリと応答のハッシュ、出力件数は `data/entertainment/sources/wikidata.catalog.json` に記録しています。 [Wikidataのライセンス](https://www.wikidata.org/wiki/Wikidata:Licensing) · [Query Serviceの著作権](https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/Copyright)
 
+ゲーム、音楽、映画、地名、動植物などの名称も同じ条件の構造化データです。取得記録は `data/domains/sources/wikidata-domains.catalog.json` に記載しています。独自の文法・用法・対訳用例はCC0 1.0です。
+
 ## Unicode
 
 C++の正規化テーブルはUnicode Character Database 15.0由来です。ライセンス全文は `documentation/unicode-license.txt` に同梱しています。 [Unicode 15.0](https://www.unicode.org/versions/Unicode15.0.0/)
