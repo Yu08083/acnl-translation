@@ -11,6 +11,8 @@
 
 固定した期待訳との文字列一致で集計しています。「ぺりこに手紙2通を送った」と「ぺりこに手紙を2通送った」のような語順の差も不一致です。構文の組み替えに含まれる語義判定は10件中8件で期待訳と一致しました。広い短文では未対応が56件あり、対象外の構文に対する精度は測れていません。
 
+構成別の内訳は [構文の組み替え](../benchmarks/composition-probes-v1.2.json) と [広い短文](../benchmarks/transfer-v1.2.json) にあります。
+
 ```sh
 python scripts/evaluate.py --split composition-probes-v1.2 --output .build/composition-evaluation.json
 python scripts/evaluate.py --split transfer-v1.2 --output .build/transfer-evaluation.json

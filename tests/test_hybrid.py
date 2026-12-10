@@ -57,7 +57,8 @@ class HybridTest(unittest.TestCase):
         self.assertEqual(dictionary.translate("兵長もすき", conversation="room", speaker="b")["text"], "兵長もすき")
         url = "ありがとう https://example.org/1234-5678-9012 @my_name"
         self.assertEqual(dictionary.translate(url)["text"], url)
-        self.assertEqual(dictionary.translate("草生えた", context=["botany"])["text"], "草生えた")
+        plant_result = "Grass grew" if "packs/grammar/composition.json" in dictionary.manifest["files"] else "草生えた"
+        self.assertEqual(dictionary.translate("草生えた", context=["botany"])["text"], plant_result)
 
     def test_custom_dictionary_and_learning(self):
         with tempfile.TemporaryDirectory() as directory:

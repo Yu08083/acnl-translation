@@ -1,0 +1,2933 @@
+{
+  "dataset": "transfer-v1.2",
+  "cases": 68,
+  "method": "accepted-rendering match",
+  "profiles": {
+    "exact": {
+      "counts": {
+        "untranslated": 60,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 16,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 6
+        },
+        "name": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 6
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 60
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 68
+      },
+      "medianMs": 32.688,
+      "maxMs": 83.94,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "unchanged",
+          "text": "貝を拾ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "unchanged",
+          "text": "フータに化石を渡した",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "unchanged",
+          "text": "Let's visit Tortimer Island.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "unchanged",
+          "text": "I haven't caught that bug.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "normalized": {
+      "counts": {
+        "untranslated": 60,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 16,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 6
+        },
+        "name": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 6
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 60
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 68
+      },
+      "medianMs": 35.219,
+      "maxMs": 116.303,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "unchanged",
+          "text": "貝を拾ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "unchanged",
+          "text": "フータに化石を渡した",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "unchanged",
+          "text": "Let's visit Tortimer Island.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "unchanged",
+          "text": "I haven't caught that bug.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "morphology": {
+      "counts": {
+        "untranslated": 60,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 16,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 6
+        },
+        "name": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 6
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 60
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 68
+      },
+      "medianMs": 39.144,
+      "maxMs": 234.813,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "unchanged",
+          "text": "貝を拾ってきた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "unchanged",
+          "text": "フータに化石を渡した",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "unchanged",
+          "text": "Let's visit Tortimer Island.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "unchanged",
+          "text": "I haven't caught that bug.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "grammar": {
+      "counts": {
+        "untranslated": 56,
+        "mistranslated": 4,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 15,
+          "mistranslated": 1,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "name": {
+          "untranslated": 3,
+          "mistranslated": 1
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 56,
+          "mistranslated": 4
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 64,
+        "composition": 4
+      },
+      "medianMs": 45.94,
+      "maxMs": 260.462,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "composition",
+          "text": "I picked up a shell and brought it back",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "composition",
+          "text": "I handed a fossil to Blathers",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "composition",
+          "text": "南の島に遊びに行こう",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "composition",
+          "text": "まだその虫を捕まえてない",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "examples": {
+      "counts": {
+        "untranslated": 56,
+        "mistranslated": 4,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 15,
+          "mistranslated": 1,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "name": {
+          "untranslated": 3,
+          "mistranslated": 1
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 56,
+          "mistranslated": 4
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 64,
+        "composition": 4
+      },
+      "medianMs": 91.693,
+      "maxMs": 1140.276,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "composition",
+          "text": "I picked up a shell and brought it back",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "composition",
+          "text": "I handed a fossil to Blathers",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "composition",
+          "text": "南の島に遊びに行こう",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "composition",
+          "text": "まだその虫を捕まえてない",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "context": {
+      "counts": {
+        "untranslated": 56,
+        "mistranslated": 4,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 15,
+          "mistranslated": 1,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "name": {
+          "untranslated": 3,
+          "mistranslated": 1
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 56,
+          "mistranslated": 4
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 64,
+        "composition": 4
+      },
+      "medianMs": 57.01,
+      "maxMs": 419.31,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "composition",
+          "text": "I picked up a shell and brought it back",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "composition",
+          "text": "I handed a fossil to Blathers",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "composition",
+          "text": "南の島に遊びに行こう",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "composition",
+          "text": "まだその虫を捕まえてない",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "hybrid": {
+      "counts": {
+        "untranslated": 56,
+        "mistranslated": 4,
+        "correct": 8
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 15,
+          "mistranslated": 1,
+          "correct": 4
+        },
+        "grammar": {
+          "untranslated": 8
+        },
+        "mixed": {
+          "untranslated": 6
+        },
+        "context": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "name": {
+          "untranslated": 3,
+          "mistranslated": 1
+        },
+        "slang": {
+          "untranslated": 4
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "chat": {
+          "untranslated": 6
+        },
+        "morphology": {
+          "untranslated": 5,
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 4
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 56,
+          "mistranslated": 4
+        },
+        "preserve": {
+          "correct": 8
+        }
+      },
+      "methods": {
+        "unchanged": 64,
+        "composition": 4
+      },
+      "medianMs": 37.371,
+      "maxMs": 185.995,
+      "mismatches": [
+        {
+          "id": "transfer-v1.2.001",
+          "method": "unchanged",
+          "text": "川沿いは風が強い",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.002",
+          "method": "unchanged",
+          "text": "風邪なら無理しないで",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.003",
+          "method": "composition",
+          "text": "I picked up a shell and brought it back",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.004",
+          "method": "unchanged",
+          "text": "マイクが雑音を拾ってる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.005",
+          "method": "unchanged",
+          "text": "花に水をやったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.006",
+          "method": "unchanged",
+          "text": "通信を切らずに待って",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.007",
+          "method": "unchanged",
+          "text": "牛乳を切らしちゃった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.008",
+          "method": "unchanged",
+          "text": "傘を貸してくれた",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.009",
+          "method": "unchanged",
+          "text": "君が着いたら迎えに行く",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.010",
+          "method": "unchanged",
+          "text": "どっちも買わない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.011",
+          "method": "unchanged",
+          "text": "バラを3本だけちょうだい",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.012",
+          "method": "unchanged",
+          "text": "まだ8時前だから待とう",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.013",
+          "method": "unchanged",
+          "text": "Léa、橋で待ってるよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.014",
+          "method": "unchanged",
+          "text": "Lei、2つとも倉庫だよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.015",
+          "method": "unchanged",
+          "text": "うちの村にNok81が来た",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.016",
+          "method": "unchanged",
+          "text": "マイデザ貼ってもいい？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.017",
+          "method": "unchanged",
+          "text": "おいしいリンゴは売れた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.018",
+          "method": "unchanged",
+          "text": "ローンあと4000ベル",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.019",
+          "method": "unchanged",
+          "text": "カイゾーに頼んでみる",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.020",
+          "method": "composition",
+          "text": "I handed a fossil to Blathers",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.021",
+          "method": "unchanged",
+          "text": "今のめっちゃ惜しかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.022",
+          "method": "unchanged",
+          "text": "ログインできなくて詰んだ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.023",
+          "method": "unchanged",
+          "text": "リンゴをふたつほしぃ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.024",
+          "method": "unchanged",
+          "text": "きょおはもう帰る",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.025",
+          "method": "unchanged",
+          "text": "雨だから傘持っていくね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.026",
+          "method": "unchanged",
+          "text": "好きなほうを選んでいいよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.027",
+          "method": "unchanged",
+          "text": "写真はあとで見せるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.028",
+          "method": "unchanged",
+          "text": "昨日の夜は会えなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.029",
+          "method": "unchanged",
+          "text": "その家具は持ってなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.030",
+          "method": "unchanged",
+          "text": "まだ魚を一匹も釣ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.031",
+          "method": "unchanged",
+          "text": "I'll drop by before noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.032",
+          "method": "unchanged",
+          "text": "Can you drop it by the gate?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.033",
+          "method": "unchanged",
+          "text": "I ran out of pocket space.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.034",
+          "method": "unchanged",
+          "text": "Hold on to my shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.035",
+          "method": "unchanged",
+          "text": "He looked up the code.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.036",
+          "method": "unchanged",
+          "text": "Look up at the ceiling.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.037",
+          "method": "unchanged",
+          "text": "She checked out at noon.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.038",
+          "method": "unchanged",
+          "text": "Check out this rare fish.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.039",
+          "method": "unchanged",
+          "text": "Tell me if you see him.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.040",
+          "method": "unchanged",
+          "text": "I only need two more.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.041",
+          "method": "unchanged",
+          "text": "Keep the gate open until 9.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.042",
+          "method": "unchanged",
+          "text": "Don't trade either basket.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.043",
+          "method": "unchanged",
+          "text": "Sven, meet me at ハトの巣.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.044",
+          "method": "unchanged",
+          "text": "Émilie, 50 Bells are here.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.045",
+          "method": "unchanged",
+          "text": "Put the QZ-78 in my locker.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.046",
+          "method": "unchanged",
+          "text": "My turnips went bad.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.047",
+          "method": "composition",
+          "text": "南の島に遊びに行こう",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.048",
+          "method": "unchanged",
+          "text": "Put the gyroid by the door.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.049",
+          "method": "unchanged",
+          "text": "Have you seen Kicks today?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.050",
+          "method": "unchanged",
+          "text": "Rosie just walked by.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.051",
+          "method": "unchanged",
+          "text": "OMW, don't start yet",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.052",
+          "method": "unchanged",
+          "text": "ty, that fixed it",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.053",
+          "method": "unchanged",
+          "text": "I frogot to save.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.054",
+          "method": "unchanged",
+          "text": "dont dig up the flwers",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.055",
+          "method": "unchanged",
+          "text": "Can I stay a little longer?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.056",
+          "method": "unchanged",
+          "text": "Which one should I bring?",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.057",
+          "method": "unchanged",
+          "text": "I've got some spare flowers.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.058",
+          "method": "composition",
+          "text": "まだその虫を捕まえてない",
+          "status": "mistranslated"
+        },
+        {
+          "id": "transfer-v1.2.059",
+          "method": "unchanged",
+          "text": "We'd already opened the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "transfer-v1.2.060",
+          "method": "unchanged",
+          "text": "I couldn't mail the gift.",
+          "status": "untranslated"
+        }
+      ]
+    }
+  }
+}
