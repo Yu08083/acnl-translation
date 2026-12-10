@@ -1,0 +1,15 @@
+cmake_minimum_required(VERSION 3.16)
+project(acnl_dictionary LANGUAGES CXX)
+
+add_library(acnl_dictionary STATIC src/dictionary.cpp src/text.cpp src/cache.cpp src/templates.cpp)
+target_compile_features(acnl_dictionary PUBLIC cxx_std_17)
+target_include_directories(acnl_dictionary PUBLIC include)
+
+option(ACNL_BUILD_CLI "Build the reference command-line client" ON)
+if(ACNL_BUILD_CLI)
+    add_executable(acnl-dict src/main.cpp)
+    target_link_libraries(acnl-dict PRIVATE acnl_dictionary)
+    if(WIN32)
+        target_link_libraries(acnl-dict PRIVATE psapi)
+    endif()
+endif()

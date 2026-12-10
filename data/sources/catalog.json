@@ -1,0 +1,26 @@
+{
+  "original": {
+    "license": "CC0-1.0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "version": "1",
+    "sha256": null
+  },
+  "jmdict": {
+    "license": "CC-BY-SA-4.0",
+    "url": "https://www.edrdg.org/pub/Nihongo/JMdict_e.gz",
+    "version": "2026-12-10",
+    "sha256": "05747fa4efd95091c52950b9eedd5e5bace4e119b993129ebff7f040d62be432"
+  },
+  "acnl-sheet": {
+    "license": "CC-BY-4.0",
+    "url": "https://docs.google.com/spreadsheets/d/1ENPBD60Qaojcl0yyPSQWHL7vbsI2SqDcPpVrGtQ2xOk/edit",
+    "version": "xlsx-2026-12-11",
+    "sha256": "fa2f523d62cf510b7c871a090d2fb26c90419e9898dde48b09ef93ba447ec0b3"
+  },
+  "nookipedia": {
+    "license": "CC-BY-SA-4.0",
+    "url": "https://nookipedia.com/wiki/Animal_Crossing:_New_Leaf/Characters",
+    "version": "localization-checks-2026-12-11",
+    "sha256": "6be04bbb74c94e4703c24b7f5935cbc3d2cf7c968862f164dd0f2812c093a98d"
+  }
+}

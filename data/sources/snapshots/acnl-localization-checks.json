@@ -1,0 +1,51 @@
+{
+  "corrections": {
+    "brm_pgn14": {
+      "ja": "フラッペ",
+      "en": "Sprinkle",
+      "url": "https://nookipedia.com/wiki/Sprinkle"
+    },
+    "brm_wol11": {
+      "ja": "ウルフリンク",
+      "en": "W. Link",
+      "aliases": ["Wolf Link"],
+      "url": "https://nookipedia.com/wiki/W._Link"
+    },
+    "int_bromide_tkk": {
+      "ja": "とたけけ",
+      "en": "K.K. Slider",
+      "aliases": ["K.K."],
+      "url": "https://nookipedia.com/wiki/K.K._Slider"
+    },
+    "int_bromide_upa": {
+      "ja": "ししょー",
+      "en": "Dr. Shrunk",
+      "aliases": ["Shrunk"],
+      "url": "https://nookipedia.com/wiki/Dr._Shrunk"
+    },
+    "int_bromide_mol": {
+      "ja": "リセットさん",
+      "en": "Mr. Resetti",
+      "aliases": ["Resetti"],
+      "url": "https://nookipedia.com/wiki/Mr._Resetti"
+    },
+    "int_bromide_pyn": {
+      "ja": "ぴょんたろう",
+      "en": "Zipper T. Bunny",
+      "aliases": ["Zipper"],
+      "url": "https://nookipedia.com/wiki/Zipper_T._Bunny"
+    }
+  },
+  "additional": [
+    {"id":"person.brm_hrs14","ja":"7ごう","en":"Filly","type":"resident","url":"https://nookipedia.com/wiki/Filly"},
+    {"id":"person.brm_ham08","ja":"のりぼう","en":"Holden","type":"resident","url":"https://nookipedia.com/wiki/Holden"},
+    {"id":"person.npc_harvey","ja":"パニエル","en":"Harvey","type":"npc","url":"https://nookipedia.com/wiki/Harvey","aliases":["Harv"]},
+    {"id":"person.npc_wisp","ja":"ゆうたろう","en":"Wisp","type":"npc","url":"https://nookipedia.com/wiki/Wisp"},
+    {"id":"person.npc_lloid","ja":"ハニワくん","en":"Lloid","type":"npc","url":"https://nookipedia.com/wiki/Lloid"},
+    {"id":"person.npc_cornimer","ja":"ドンどんぐり","en":"Cornimer","type":"npc","url":"https://nookipedia.com/wiki/Cornimer"},
+    {"id":"person.npc_snowtyke","ja":"ゆきんこ","en":"Snowtyke","type":"npc","url":"https://nookipedia.com/wiki/Snowtyke"},
+    {"id":"person.npc_snowboy","ja":"ゆきだるま","en":"Snowboy","type":"npc","url":"https://nookipedia.com/wiki/Snowboy"},
+    {"id":"person.npc_snowmam","ja":"ゆきだるママ","en":"Snowmam","type":"npc","url":"https://nookipedia.com/wiki/Snowmam"},
+    {"id":"person.npc_snowman","ja":"ゆきだるマン","en":"Snowman","type":"npc","url":"https://nookipedia.com/wiki/Snowman_(New_Leaf)"}
+  ]
+}

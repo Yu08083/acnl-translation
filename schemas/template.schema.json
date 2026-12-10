@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["id", "direction", "pattern", "slots", "modes", "category", "priority"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._:-]{0,149}$"},
+    "direction": {"type": "string", "pattern": "^[a-z]{2,3}(_[a-z0-9]+)?-[a-z]{2,3}(_[a-z0-9]+)?$"},
+    "pattern": {"type": "string", "minLength": 1, "maxLength": 4096},
+    "slots": {"type": "object", "minProperties": 1, "maxProperties": 4, "propertyNames": {"pattern": "^[a-z][a-z0-9_]*$"}, "additionalProperties": {"enum": ["item", "resident", "npc", "player", "town", "quantity", "money", "time", "date", "place", "color", "action", "state", "name", "number"]}},
+    "modes": {"type": "object", "required": ["standard"], "propertyNames": {"enum": ["standard", "casual", "compact", "gaming", "formal"]}, "additionalProperties": {"type": "string", "maxLength": 4096, "minLength": 1}},
+    "category": {"type": "string", "pattern": "^[a-z0-9_]+([-.][a-z0-9_]+)*$"},
+    "priority": {"type": "integer"}
+  }
+}

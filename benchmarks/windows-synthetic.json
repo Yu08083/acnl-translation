@@ -1,0 +1,400 @@
+{
+  "dataset": "synthetic-sequential",
+  "system": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+  "queryRepetitions": 250,
+  "samples": [
+    {
+      "binaryBytes": 82197,
+      "gzipBytes": 15727,
+      "generationMs": 12.0799,
+      "updateBytes": 10090,
+      "deltaGenerationMs": 18.0891,
+      "deltaApplicationMs": 9.3292,
+      "keys": 1000,
+      "objectBytes": 10392,
+      "initializationUs": 6895.3,
+      "initializationReads": 23,
+      "exactCold": {
+        "us": 44.2592,
+        "reads": 10,
+        "bytes": 10240,
+        "pageHits": 6250,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 46.2312,
+        "reads": 10,
+        "bytes": 10240,
+        "pageHits": 6250,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 50.9544,
+        "reads": 11,
+        "bytes": 10517,
+        "pageHits": 5250,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.4712,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 0.6172,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1250,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 190.6548,
+        "reads": 35,
+        "bytes": 320,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4204,
+      "sampledMeanWorkingSetKiB": 4162.666667
+    },
+    {
+      "binaryBytes": 820197,
+      "gzipBytes": 135200,
+      "generationMs": 114.3806,
+      "updateBytes": 11270,
+      "deltaGenerationMs": 24.15,
+      "deltaApplicationMs": 13.0883,
+      "keys": 10000,
+      "objectBytes": 10392,
+      "initializationUs": 12537.9,
+      "initializationReads": 203,
+      "exactCold": {
+        "us": 94.7888,
+        "reads": 16,
+        "bytes": 16384,
+        "pageHits": 6250,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 76.1428,
+        "reads": 16,
+        "bytes": 16384,
+        "pageHits": 6250,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 85.5984,
+        "reads": 19,
+        "bytes": 19429,
+        "pageHits": 6500,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.4432,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 0.612,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1500,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 211.008,
+        "reads": 41,
+        "bytes": 370,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4192,
+      "sampledMeanWorkingSetKiB": 4150.666667
+    },
+    {
+      "binaryBytes": 4100197,
+      "gzipBytes": 655690,
+      "generationMs": 488.3907,
+      "updateBytes": 12338,
+      "deltaGenerationMs": 66.3104,
+      "deltaApplicationMs": 61.2293,
+      "keys": 50000,
+      "objectBytes": 10392,
+      "initializationUs": 22231.8,
+      "initializationReads": 1004,
+      "exactCold": {
+        "us": 88.7692,
+        "reads": 21,
+        "bytes": 21504,
+        "pageHits": 8500,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 88.5284,
+        "reads": 21,
+        "bytes": 21504,
+        "pageHits": 8500,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 109.5632,
+        "reads": 24,
+        "bytes": 23653,
+        "pageHits": 6750,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.4444,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 0.618,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1250,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 269.7124,
+        "reads": 53,
+        "bytes": 470,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4192,
+      "sampledMeanWorkingSetKiB": 4150.666667
+    },
+    {
+      "binaryBytes": 8200197,
+      "gzipBytes": 1309902,
+      "generationMs": 1077.5744,
+      "updateBytes": 14780,
+      "deltaGenerationMs": 115.6048,
+      "deltaApplicationMs": 65.2913,
+      "keys": 100000,
+      "objectBytes": 10392,
+      "initializationUs": 37852.3,
+      "initializationReads": 2005,
+      "exactCold": {
+        "us": 95.7572,
+        "reads": 22,
+        "bytes": 22528,
+        "pageHits": 8500,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 105.1688,
+        "reads": 22,
+        "bytes": 22528,
+        "pageHits": 8500,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 130.3524,
+        "reads": 24,
+        "bytes": 24576,
+        "pageHits": 7250,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.5236,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 0.6824,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1500,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 290.1592,
+        "reads": 56,
+        "bytes": 495,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4192,
+      "sampledMeanWorkingSetKiB": 4150.666667
+    },
+    {
+      "binaryBytes": 24600197,
+      "gzipBytes": 3926604,
+      "generationMs": 3069.4385,
+      "updateBytes": 24222,
+      "deltaGenerationMs": 366.0875,
+      "deltaApplicationMs": 263.6548,
+      "keys": 300000,
+      "objectBytes": 10392,
+      "initializationUs": 107252.3,
+      "initializationReads": 6008,
+      "exactCold": {
+        "us": 135.504,
+        "reads": 26,
+        "bytes": 26624,
+        "pageHits": 8500,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 130.2436,
+        "reads": 26,
+        "bytes": 26624,
+        "pageHits": 8500,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 146.2296,
+        "reads": 29,
+        "bytes": 29317,
+        "pageHits": 8000,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.6376,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 0.6236,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1250,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 340.56,
+        "reads": 59,
+        "bytes": 520,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4188,
+      "sampledMeanWorkingSetKiB": 4146.666667
+    },
+    {
+      "binaryBytes": 41000197,
+      "gzipBytes": 6542530,
+      "generationMs": 5473.8706,
+      "updateBytes": 32443,
+      "deltaGenerationMs": 522.7972,
+      "deltaApplicationMs": 327.6234,
+      "keys": 500000,
+      "objectBytes": 10392,
+      "initializationUs": 190143.3,
+      "initializationReads": 10012,
+      "exactCold": {
+        "us": 186.6984,
+        "reads": 28,
+        "bytes": 28672,
+        "pageHits": 6500,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 157.9352,
+        "reads": 28,
+        "bytes": 28672,
+        "pageHits": 6500,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 187.664,
+        "reads": 29,
+        "bytes": 28933,
+        "pageHits": 7500,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.4292,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 0.6108,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1250,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 341.7032,
+        "reads": 53,
+        "bytes": 470,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4196,
+      "sampledMeanWorkingSetKiB": 4154.666667
+    },
+    {
+      "binaryBytes": 82000197,
+      "gzipBytes": 13075226,
+      "generationMs": 17117.7093,
+      "updateBytes": 54998,
+      "deltaGenerationMs": 1031.5118,
+      "deltaApplicationMs": 644.6641,
+      "keys": 1000000,
+      "objectBytes": 10392,
+      "initializationUs": 366042.3,
+      "initializationReads": 20022,
+      "exactCold": {
+        "us": 197.2564,
+        "reads": 28,
+        "bytes": 28672,
+        "pageHits": 9250,
+        "keyHits": 0
+      },
+      "normalizedCold": {
+        "us": 203.2612,
+        "reads": 28,
+        "bytes": 28672,
+        "pageHits": 9250,
+        "keyHits": 0
+      },
+      "missCold": {
+        "us": 241.9692,
+        "reads": 31,
+        "bytes": 31045,
+        "pageHits": 7750,
+        "keyHits": 0
+      },
+      "pinnedWarm": {
+        "us": 0.9432,
+        "reads": 0.004,
+        "bytes": 4.096,
+        "pageHits": 1249,
+        "keyHits": 250
+      },
+      "templateWarm": {
+        "us": 1.2648,
+        "reads": 0,
+        "bytes": 0,
+        "pageHits": 1250,
+        "keyHits": 250
+      },
+      "uncached": {
+        "us": 465.5396,
+        "reads": 65,
+        "bytes": 570,
+        "pageHits": 0,
+        "keyHits": 0
+      },
+      "peakWorkingSetKiB": 4200,
+      "sampledMeanWorkingSetKiB": 4158.666667
+    }
+  ]
+}

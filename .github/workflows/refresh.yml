@@ -1,0 +1,76 @@
+name: Refresh source snapshots
+on:
+  schedule:
+    - cron: '11 3 2 * *'
+  workflow_dispatch:
+    inputs:
+      snapshot:
+        description: Wikidata checkpoint date (YYYY-MM-DD)
+        required: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: source-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Select snapshot
+        id: snapshot
+        env:
+          REQUESTED_SNAPSHOT: ${{ inputs.snapshot }}
+        run: |
+          snapshot=${REQUESTED_SNAPSHOT:-$(date -u +%F)}
+          python -c 'from datetime import date; import sys; assert date.fromisoformat(sys.argv[1]).isoformat() == sys.argv[1]' "$snapshot"
+          echo "date=$snapshot" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/external/wikidata-media/${{ steps.snapshot.outputs.date }}
+          key: wikidata-media-${{ steps.snapshot.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: wikidata-media-${{ steps.snapshot.outputs.date }}-
+      - name: Refresh licensed sources
+        env:
+          SNAPSHOT: ${{ steps.snapshot.outputs.date }}
+        run: |
+          python scripts/record_refresh.py .build/old-inventory.json
+          python scripts/import_datasets.py --refresh-jmdict
+          python scripts/import_wikidata_media.py --snapshot "$SNAPSHOT"
+          python scripts/record_refresh.py .build/old-inventory.json --record "$(date -u +%FT%TZ)"
+          python scripts/validate.py
+          python scripts/build.py
+          python scripts/validate.py --release docs/api/v1
+          python -m unittest discover -s tests
+          node --test tests/*.test.mjs
+      - if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: data/external/wikidata-media/${{ steps.snapshot.outputs.date }}
+          key: wikidata-media-${{ steps.snapshot.outputs.date }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Open data update pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAPSHOT: ${{ steps.snapshot.outputs.date }}
+        run: |
+          git add dictionary.json data
+          if git diff --cached --quiet; then exit 0; fi
+          branch="data-refresh/$SNAPSHOT-${GITHUB_RUN_ID}"
+          git switch -c "$branch"
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh dictionary sources for $SNAPSHOT"
+          git push -u origin "$branch"
+          printf '%s\n' 'JMdictとWikidataの取得結果を更新しました。版と変更件数は data/sources/history/ に記録しています。' > .build/pr-body.md
+          gh pr create --base main --head "$branch" --title "辞書データ更新 $SNAPSHOT" --body-file .build/pr-body.md

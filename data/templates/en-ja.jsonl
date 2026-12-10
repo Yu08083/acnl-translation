@@ -1,0 +1,77 @@
+{"id":"template.en-ja.want","direction":"en-ja","pattern":"I want {item}","slots":{"item":"item"},"modes":{"standard":"{item}がほしい","compact":"{item}ほしい","gaming":"{item}ほしい"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.looking_for","direction":"en-ja","pattern":"LF {item}","slots":{"item":"item"},"modes":{"standard":"{item}を探してる","compact":"{item}募集","gaming":"{item}募集"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.have","direction":"en-ja","pattern":"Do you have {item}?","slots":{"item":"item"},"modes":{"standard":"{item}持ってる？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.ask","direction":"en-ja","pattern":"Can I have {item}?","slots":{"item":"item"},"modes":{"standard":"{item}をもらってもいい？","compact":"{item}ちょうだい","gaming":"{item}ちょうだい"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.offer","direction":"en-ja","pattern":"You can keep {item}","slots":{"item":"item"},"modes":{"standard":"{item}はそのままもらっていいよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.give","direction":"en-ja","pattern":"I'll give you {item}","slots":{"item":"item"},"modes":{"standard":"{item}あげるよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.trade","direction":"en-ja","pattern":"Wanna trade {item}?","slots":{"item":"item"},"modes":{"standard":"{item}交換しない？","compact":"{item}交換しよ","gaming":"{item}交換しよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.trade_pair","direction":"en-ja","pattern":"Trade {item} for {other}?","slots":{"item":"item","other":"item"},"modes":{"standard":"{item}と{other}交換しない？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.catalog","direction":"en-ja","pattern":"Can I catalog {item}?","slots":{"item":"item"},"modes":{"standard":"{item}をおさわりしてもいい？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.need","direction":"en-ja","pattern":"I need {item}","slots":{"item":"item"},"modes":{"standard":"{item}が必要だよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.wts","direction":"en-ja","pattern":"WTS {item}","slots":{"item":"item"},"modes":{"standard":"{item}売ります"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.wtb","direction":"en-ja","pattern":"WTB {item}","slots":{"item":"item"},"modes":{"standard":"{item}買います"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.can_sell","direction":"en-ja","pattern":"I can sell you {item}","slots":{"item":"item"},"modes":{"standard":"{item}なら売れるよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.found","direction":"en-ja","pattern":"I found {item}","slots":{"item":"item"},"modes":{"standard":"{item}見つけた"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.no_stock","direction":"en-ja","pattern":"I'm out of {item}","slots":{"item":"item"},"modes":{"standard":"{item}はもうないよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.price","direction":"en-ja","pattern":"How much for {item}?","slots":{"item":"item"},"modes":{"standard":"{item}いくら？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.pay","direction":"en-ja","pattern":"I'll pay {money} Bells for {item}","slots":{"money":"money","item":"item"},"modes":{"standard":"{item}を{money}ベルで買うよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.price_bells","direction":"en-ja","pattern":"{item} is {money} Bells","slots":{"item":"item","money":"money"},"modes":{"standard":"{item}は{money}ベルだよ"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.drop","direction":"en-ja","pattern":"Drop {item} here","slots":{"item":"item"},"modes":{"standard":"{item}はここに置いて"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.take","direction":"en-ja","pattern":"Please take {item}","slots":{"item":"item"},"modes":{"standard":"{item}持ってって"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.bring","direction":"en-ja","pattern":"Can you bring {item}?","slots":{"item":"item"},"modes":{"standard":"{item}持ってきてくれる？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.forgot","direction":"en-ja","pattern":"I forgot {item}","slots":{"item":"item"},"modes":{"standard":"{item}持ってくるの忘れた"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.save_item","direction":"en-ja","pattern":"Can you hold {item} for me?","slots":{"item":"item"},"modes":{"standard":"{item}を取り置きしてくれる？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.put_away","direction":"en-ja","pattern":"Put {item} away","slots":{"item":"item"},"modes":{"standard":"{item}を片づけて"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.return","direction":"en-ja","pattern":"Could you return {item}?","slots":{"item":"item"},"modes":{"standard":"{item}を返してくれる？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.give_name","direction":"en-ja","pattern":"Give {item} to {name}","slots":{"item":"item","name":"name"},"modes":{"standard":"{name}に{item}あげて"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.got_from","direction":"en-ja","pattern":"{name} gave me {item}","slots":{"name":"name","item":"item"},"modes":{"standard":"{name}から{item}もらった"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.number_request","direction":"en-ja","pattern":"Can I get {number}?","slots":{"number":"quantity"},"modes":{"standard":"{number}個もらってもいい？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.number_limit","direction":"en-ja","pattern":"Max {number}","slots":{"number":"quantity"},"modes":{"standard":"最大{number}個まで"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.number_extra","direction":"en-ja","pattern":"I need {number} more","slots":{"number":"quantity"},"modes":{"standard":"あと{number}個必要"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.number_left","direction":"en-ja","pattern":"I have {number} left","slots":{"number":"quantity"},"modes":{"standard":"あと{number}個ある"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.money_offer","direction":"en-ja","pattern":"How about {money} Bells?","slots":{"money":"money"},"modes":{"standard":"{money}ベルでどう？"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.turnips","direction":"en-ja","pattern":"Turnips are {money} Bells","slots":{"money":"money"},"modes":{"standard":"カブ価は{money}ベル"},"category":"acnl.trading","priority":100}
+{"id":"template.en-ja.visit_name","direction":"en-ja","pattern":"Let's visit {name}'s town","slots":{"name":"name"},"modes":{"standard":"{name}の村に行こう"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.ready_name","direction":"en-ja","pattern":"Is {name} ready?","slots":{"name":"name"},"modes":{"standard":"{name}の準備できた？"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.where_name","direction":"en-ja","pattern":"Where's {name}?","slots":{"name":"name"},"modes":{"standard":"{name}どこ？"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.name_here","direction":"en-ja","pattern":"{name} is here","slots":{"name":"name"},"modes":{"standard":"{name}が来たよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.name_dc","direction":"en-ja","pattern":"{name} disconnected","slots":{"name":"name"},"modes":{"standard":"{name}が回線落ちした"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.name_home","direction":"en-ja","pattern":"{name} went home","slots":{"name":"name"},"modes":{"standard":"{name}が村に帰った"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.name_turn","direction":"en-ja","pattern":"It's {name}'s turn","slots":{"name":"name"},"modes":{"standard":"{name}の番だよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.waiting_name","direction":"en-ja","pattern":"Waiting for {name}","slots":{"name":"name"},"modes":{"standard":"{name}待ち"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.npc_town","direction":"en-ja","pattern":"{npc} is in town","slots":{"npc":"npc"},"modes":{"standard":"{npc}が来てるよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.npc_meet","direction":"en-ja","pattern":"Can I meet {npc}?","slots":{"npc":"npc"},"modes":{"standard":"{npc}に会ってもいい？"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.resident_leave","direction":"en-ja","pattern":"{resident} is moving out","slots":{"resident":"resident"},"modes":{"standard":"{resident}が引っ越す"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.resident_adopt","direction":"en-ja","pattern":"I want to adopt {resident}","slots":{"resident":"resident"},"modes":{"standard":"{resident}を引き取りたい"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.resident_boxes","direction":"en-ja","pattern":"{resident} is in boxes","slots":{"resident":"resident"},"modes":{"standard":"{resident}がダンボ状態だよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.town_welcome","direction":"en-ja","pattern":"Welcome to {town}","slots":{"town":"town"},"modes":{"standard":"{town}へようこそ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.town_from","direction":"en-ja","pattern":"I'm from {town}","slots":{"town":"town"},"modes":{"standard":"{town}から来たよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.town_visit","direction":"en-ja","pattern":"Can we visit {town}?","slots":{"town":"town"},"modes":{"standard":"{town}に遊びに行っていい？"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.town_arrive","direction":"en-ja","pattern":"I arrived in {town}","slots":{"town":"town"},"modes":{"standard":"{town}に着いたよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.player_add","direction":"en-ja","pattern":"I added {player}","slots":{"player":"player"},"modes":{"standard":"{player}をフレンド登録したよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.player_wait","direction":"en-ja","pattern":"Wait for {player}","slots":{"player":"player"},"modes":{"standard":"{player}を待って"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.meet_place","direction":"en-ja","pattern":"Meet at {place}","slots":{"place":"place"},"modes":{"standard":"{place}に集合"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.at_place","direction":"en-ja","pattern":"I'm at {place}","slots":{"place":"place"},"modes":{"standard":"{place}にいるよ"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.go_place","direction":"en-ja","pattern":"Come to {place}","slots":{"place":"place"},"modes":{"standard":"{place}に来て"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.head_place","direction":"en-ja","pattern":"OMW to {place}","slots":{"place":"place"},"modes":{"standard":"{place}に向かってる"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.closed_place","direction":"en-ja","pattern":"{place} is closed","slots":{"place":"place"},"modes":{"standard":"{place}は閉まってる"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.open_place","direction":"en-ja","pattern":"{place} is open","slots":{"place":"place"},"modes":{"standard":"{place}は開いてる"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.drop_place","direction":"en-ja","pattern":"Leave it at {place}","slots":{"place":"place"},"modes":{"standard":"{place}に置いといて"},"category":"acnl.multiplayer","priority":100}
+{"id":"template.en-ja.minutes_wait","direction":"en-ja","pattern":"Wait {number} min","slots":{"number":"quantity"},"modes":{"standard":"{number}分待って"},"category":"conversation","priority":90}
+{"id":"template.en-ja.minutes_back","direction":"en-ja","pattern":"BRB in {number} min","slots":{"number":"quantity"},"modes":{"standard":"{number}分で戻る"},"category":"conversation","priority":90}
+{"id":"template.en-ja.minutes_late","direction":"en-ja","pattern":"I'll be {number} min late","slots":{"number":"quantity"},"modes":{"standard":"{number}分遅れる"},"category":"conversation","priority":90}
+{"id":"template.en-ja.time_meet","direction":"en-ja","pattern":"Meet at {time}","slots":{"time":"time"},"modes":{"standard":"{time}に集合"},"category":"conversation","priority":90}
+{"id":"template.en-ja.time_free","direction":"en-ja","pattern":"I'm free at {time}","slots":{"time":"time"},"modes":{"standard":"{time}なら空いてる"},"category":"conversation","priority":90}
+{"id":"template.en-ja.time_online","direction":"en-ja","pattern":"I'll be online at {time}","slots":{"time":"time"},"modes":{"standard":"{time}にオンラインになる"},"category":"conversation","priority":90}
+{"id":"template.en-ja.time_until","direction":"en-ja","pattern":"I'll be here until {time}","slots":{"time":"time"},"modes":{"standard":"{time}までいるよ"},"category":"conversation","priority":90}
+{"id":"template.en-ja.time_start","direction":"en-ja","pattern":"Starts at {time}","slots":{"time":"time"},"modes":{"standard":"{time}から始まる"},"category":"conversation","priority":90}
+{"id":"template.en-ja.date_meet","direction":"en-ja","pattern":"See you on {date}","slots":{"date":"date"},"modes":{"standard":"{date}にまたね"},"category":"conversation","priority":90}
+{"id":"template.en-ja.date_free","direction":"en-ja","pattern":"Are you free on {date}?","slots":{"date":"date"},"modes":{"standard":"{date}は空いてる？"},"category":"conversation","priority":90}
+{"id":"template.en-ja.date_move","direction":"en-ja","pattern":"Let's move it to {date}","slots":{"date":"date"},"modes":{"standard":"{date}に変更しよう"},"category":"conversation","priority":90}
+{"id":"template.en-ja.color_prefer","direction":"en-ja","pattern":"I prefer {color}","slots":{"color":"color"},"modes":{"standard":"{color}のほうが好き"},"category":"conversation","priority":90}
+{"id":"template.en-ja.color_change","direction":"en-ja","pattern":"Can you change it to {color}?","slots":{"color":"color"},"modes":{"standard":"{color}に変えられる？"},"category":"conversation","priority":90}
+{"id":"template.en-ja.color_is","direction":"en-ja","pattern":"Make it {color}","slots":{"color":"color"},"modes":{"standard":"色は{color}にして"},"category":"conversation","priority":90}
+{"id":"template.en-ja.action_do","direction":"en-ja","pattern":"Let's {action} now","slots":{"action":"action"},"modes":{"standard":"今から{action}しよう"},"category":"conversation","priority":90}
+{"id":"template.en-ja.action_dont","direction":"en-ja","pattern":"Please don't {action}","slots":{"action":"action"},"modes":{"standard":"{action}しないで"},"category":"conversation","priority":90}
+{"id":"template.en-ja.state_now","direction":"en-ja","pattern":"I'm {state} right now","slots":{"state":"state"},"modes":{"standard":"今は{state}だよ"},"category":"conversation","priority":90}
+{"id":"template.en-ja.state_still","direction":"en-ja","pattern":"I'm still {state}","slots":{"state":"state"},"modes":{"standard":"まだ{state}だよ"},"category":"conversation","priority":90}

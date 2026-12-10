@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f3">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>ACNL Translation</title>
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./assets/app.mjs"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame masthead-inner">
+      <div class="title-group">
+        <h1>ACNL Translation</h1>
+        <p>とびだせ どうぶつの森のチャット辞書</p>
+      </div>
+      <nav aria-label="関連情報">
+        <a href="#dictionary">辞書検索</a>
+        <a href="./api.html">API・ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+  <main class="frame workspace">
+    <section class="translator" aria-labelledby="translation-label">
+      <div class="toolbar">
+        <h2 id="translation-label">翻訳</h2>
+        <div class="controls">
+          <label class="control">方向
+            <select id="direction">
+              <option value="ja-en">日本語 → English</option>
+              <option value="en-ja">English → 日本語</option>
+            </select>
+          </label>
+          <button id="swap" class="swap" type="button" aria-label="翻訳の方向を入れ替える" title="翻訳の方向を入れ替える">⇄</button>
+          <label class="control mode-control">モード
+            <select id="mode">
+              <option value="gaming">Gaming</option>
+              <option value="compact">Compact</option>
+              <option value="casual">Casual</option>
+              <option value="standard">Standard</option>
+              <option value="formal">Formal</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="editor">
+        <div class="editor-column">
+          <label class="editor-label" for="source">原文 <span id="source-language">日本語</span></label>
+          <textarea id="source" rows="5" maxlength="2048" spellcheck="false" placeholder="チャットを入力" lang="ja"></textarea>
+          <div class="editor-footer">
+            <span id="source-count" class="count">0 文字</span>
+            <button type="button" id="clear" class="text-button" disabled>クリア</button>
+          </div>
+        </div>
+        <div class="editor-column output-column">
+          <div class="editor-label" id="output-label">翻訳 <span id="target-language">English</span></div>
+          <div id="output" class="output empty" aria-labelledby="output-label" aria-live="polite" lang="en">翻訳結果</div>
+          <div class="editor-footer">
+            <span id="output-count" class="count">0 文字</span>
+            <button type="button" id="copy" class="text-button" disabled>コピー</button>
+          </div>
+        </div>
+      </div>
+      <div class="translation-details">
+        <p id="translation-status" class="status" role="status" hidden></p>
+        <div id="alternatives-section" class="alternatives" hidden>
+          <h3>翻訳候補</h3>
+          <ul id="alternatives"></ul>
+        </div>
+        <p class="note">登録語句と定型文を翻訳します。翻訳できなかった箇所は原文のまま下線で示します。</p>
+      </div>
+    </section>
+
+    <section id="dictionary" class="dictionary" aria-labelledby="dictionary-label">
+      <h2 id="dictionary-label">辞書検索</h2>
+      <form id="search-form" class="search-form" role="search">
+        <label>検索語
+          <input id="search-query" type="search" placeholder="語句を入力" maxlength="128" spellcheck="false">
+        </label>
+        <label>カテゴリ
+          <select id="search-category"><option value="">すべて</option></select>
+        </label>
+        <button type="submit" class="primary">検索</button>
+      </form>
+      <p id="search-status" class="status" role="status" hidden></p>
+      <div id="search-results" class="search-results" hidden></div>
+      <div id="search-pages" class="search-pages" hidden>
+        <button id="previous-page" type="button" class="text-button">前へ</button>
+        <span id="page-count"></span>
+        <button id="next-page" type="button" class="text-button">次へ</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="frame page-footer">
+    <div>
+      <span id="dictionary-status" role="status">辞書を読み込み中…</span>
+      <span id="offline-status" role="status"></span>
+    </div>
+    <button id="offline" type="button" class="text-button" hidden>オフライン用に保存</button>
+  </footer>
+</body>
+</html>

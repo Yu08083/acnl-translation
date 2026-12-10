@@ -1,0 +1,7 @@
+__pycache__/
+.build/
+docs/api/
+docs/assets/client.mjs
+docs/third-party-notices.txt
+data/external/
+*.exe
