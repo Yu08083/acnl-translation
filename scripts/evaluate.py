@@ -49,7 +49,7 @@ def run(dictionary_path, cases):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dictionary", type=Path, default=ROOT / "docs/api/v1")
-    parser.add_argument("--split", choices=("development", "tuning", "holdout"), default="holdout")
+    parser.add_argument("--split", choices=("development", "tuning", "holdout", "short-chat"), default="holdout")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     path = ROOT / "tests/evaluation" / f"{args.split}.jsonl"

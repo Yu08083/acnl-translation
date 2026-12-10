@@ -1,0 +1,1918 @@
+{
+  "dataset": "short-chat",
+  "cases": 40,
+  "method": "accepted-rendering match",
+  "profiles": {
+    "exact": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 34.697,
+      "maxMs": 96.336,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "normalized": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 23.426,
+      "maxMs": 82.028,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "morphology": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 23.923,
+      "maxMs": 76.973,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "grammar": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 23.295,
+      "maxMs": 265.783,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "examples": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 23.113,
+      "maxMs": 75.988,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "context": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 23.601,
+      "maxMs": 243.309,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "hybrid": {
+      "counts": {
+        "untranslated": 38,
+        "correct": 2
+      },
+      "groups": {
+        "wsd": {
+          "untranslated": 14
+        },
+        "grammar": {
+          "untranslated": 2
+        },
+        "morphology": {
+          "untranslated": 3
+        },
+        "mixed": {
+          "untranslated": 4
+        },
+        "context": {
+          "untranslated": 4
+        },
+        "slang": {
+          "untranslated": 2
+        },
+        "name": {
+          "untranslated": 2
+        },
+        "chat": {
+          "untranslated": 2
+        },
+        "unknown": {
+          "correct": 2
+        },
+        "typo": {
+          "untranslated": 4
+        },
+        "example": {
+          "untranslated": 1
+        }
+      },
+      "medianMs": 23.482,
+      "maxMs": 58.096,
+      "mismatches": [
+        {
+          "id": "short-chat.001",
+          "method": "unchanged",
+          "text": "ソフトがまた落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.002",
+          "method": "unchanged",
+          "text": "次の面接も落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.003",
+          "method": "unchanged",
+          "text": "崖から石が落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.004",
+          "method": "unchanged",
+          "text": "窓側の席取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.005",
+          "method": "unchanged",
+          "text": "髪のリボン取って",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.006",
+          "method": "unchanged",
+          "text": "ドアに鍵をかけた",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.007",
+          "method": "unchanged",
+          "text": "予算を超えそうでやばい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.008",
+          "method": "unchanged",
+          "text": "来ないなら閉めるね",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.009",
+          "method": "unchanged",
+          "text": "もう手紙送った？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.010",
+          "method": "unchanged",
+          "text": "何も聞こえなかったよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.011",
+          "method": "unchanged",
+          "text": "Devin、島に着いたよ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.012",
+          "method": "unchanged",
+          "text": "Lina、19時に来て",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.013",
+          "method": "unchanged",
+          "text": "金の網、売ってる？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.014",
+          "method": "unchanged",
+          "text": "まめつぶの店ってどこ？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.015",
+          "method": "unchanged",
+          "text": "それ地味にうれしい",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.016",
+          "method": "unchanged",
+          "text": "ケント見かけた？",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.017",
+          "method": "unchanged",
+          "text": "また次回やろ",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.019",
+          "method": "unchanged",
+          "text": "ｲﾏから ｴｷいく",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.020",
+          "method": "unchanged",
+          "text": "あっちむいいて",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.021",
+          "method": "unchanged",
+          "text": "Pick me up at the bridge.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.022",
+          "method": "unchanged",
+          "text": "Pick up the blue bag.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.023",
+          "method": "unchanged",
+          "text": "I turned down the job.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.024",
+          "method": "unchanged",
+          "text": "Turn the sound down.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.025",
+          "method": "unchanged",
+          "text": "He took his hat off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.026",
+          "method": "unchanged",
+          "text": "The plane took off.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.027",
+          "method": "unchanged",
+          "text": "I can't make it tonight.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.028",
+          "method": "unchanged",
+          "text": "Wait till I get there.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.029",
+          "method": "unchanged",
+          "text": "I've sent both letters.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.030",
+          "method": "unchanged",
+          "text": "Can you see the river?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.031",
+          "method": "unchanged",
+          "text": "Meet at Re-Tail at 8.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.032",
+          "method": "unchanged",
+          "text": "Jo, 500 Bells is enough.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.033",
+          "method": "unchanged",
+          "text": "Caught a coelacanth!",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.034",
+          "method": "unchanged",
+          "text": "Can I sell turnips here?",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.035",
+          "method": "unchanged",
+          "text": "dw I can wait",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.036",
+          "method": "unchanged",
+          "text": "Luna is in the Dream Suite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.037",
+          "method": "unchanged",
+          "text": "I'll bring my own net.",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.039",
+          "method": "unchanged",
+          "text": "plese open the gate",
+          "status": "untranslated"
+        },
+        {
+          "id": "short-chat.040",
+          "method": "unchanged",
+          "text": "I cant finnd my rod",
+          "status": "untranslated"
+        }
+      ]
+    }
+  }
+}

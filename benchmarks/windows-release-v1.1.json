@@ -10,54 +10,54 @@
       "gzipRatio": 0.2777503978086673,
       "sha256": "3cd3938df36139e0d9c2af9821f80cd2419d0afb85670a41ac0012241207f900",
       "keys": 635720,
-      "fullVerificationMs": 3755.2404,
-      "simpleJsonBytes": 25189703,
-      "simpleJsonGzipBytes": 8518162,
+      "fullVerificationMs": 3895.232,
+      "simpleJsonBytes": 25190117,
+      "simpleJsonGzipBytes": 8518280,
       "benchmark": {
         "status": "ok",
         "input": "ww",
         "measurements": {
           "keys": 635720,
           "objectBytes": 10408,
-          "initializationUs": 312672.5,
+          "initializationUs": 281260.5,
           "initializationReads": 17824,
           "exactCold": {
-            "us": 195.7964,
+            "us": 146.43,
             "reads": 29,
             "bytes": 29696,
             "pageHits": 11250,
             "keyHits": 0
           },
           "normalizedCold": {
-            "us": 190.3204,
+            "us": 151.1516,
             "reads": 29,
             "bytes": 29696,
             "pageHits": 11250,
             "keyHits": 0
           },
           "missCold": {
-            "us": 548.0056,
+            "us": 423.164,
             "reads": 71,
             "bytes": 71736,
             "pageHits": 289000,
             "keyHits": 0
           },
           "pinnedWarm": {
-            "us": 1.3672,
+            "us": 0.6856,
             "reads": 0.008,
             "bytes": 8.192,
             "pageHits": 4248,
             "keyHits": 250
           },
           "uncached": {
-            "us": 420.1896,
+            "us": 362.3784,
             "reads": 74,
             "bytes": 870,
             "pageHits": 0,
             "keyHits": 0
           },
-          "peakWorkingSetKiB": 4196,
-          "sampledMeanWorkingSetKiB": 4153.333333
+          "peakWorkingSetKiB": 4192,
+          "sampledMeanWorkingSetKiB": 4150.666667
         }
       }
     },
@@ -67,54 +67,54 @@
       "gzipRatio": 0.2724635664847873,
       "sha256": "2965a3a663d415ed4d189238da9caa91183753a681a468664c684d021d8a9798",
       "keys": 389282,
-      "fullVerificationMs": 2783.0713,
-      "simpleJsonBytes": 14377962,
-      "simpleJsonGzipBytes": 5339946,
+      "fullVerificationMs": 2263.9593,
+      "simpleJsonBytes": 14377998,
+      "simpleJsonGzipBytes": 5339978,
       "benchmark": {
         "status": "ok",
         "input": "thx",
         "measurements": {
           "keys": 389282,
           "objectBytes": 10408,
-          "initializationUs": 223691.5,
+          "initializationUs": 188417.9,
           "initializationReads": 11855,
           "exactCold": {
-            "us": 206.5448,
+            "us": 137.9024,
             "reads": 28,
             "bytes": 28672,
             "pageHits": 8500,
             "keyHits": 0
           },
           "normalizedCold": {
-            "us": 227.2812,
+            "us": 135.7696,
             "reads": 28,
             "bytes": 28672,
             "pageHits": 8500,
             "keyHits": 0
           },
           "missCold": {
-            "us": 693.3064,
+            "us": 403.6836,
             "reads": 67,
             "bytes": 67172,
             "pageHits": 235000,
             "keyHits": 0
           },
           "pinnedWarm": {
-            "us": 0.6296,
+            "us": 0.3412,
             "reads": 0.008,
             "bytes": 8.192,
             "pageHits": 1248,
             "keyHits": 250
           },
           "uncached": {
-            "us": 533.8252,
+            "us": 297.8772,
             "reads": 62,
             "bytes": 605,
             "pageHits": 0,
             "keyHits": 0
           },
-          "peakWorkingSetKiB": 4204,
-          "sampledMeanWorkingSetKiB": 4161.333333
+          "peakWorkingSetKiB": 4192,
+          "sampledMeanWorkingSetKiB": 4150.666667
         }
       }
     }
@@ -376,7 +376,7 @@
     "direction": "en-ja",
     "input": "Do you play Minecraft?",
     "measurements": {
-      "us": 64.048,
+      "us": 61.0632,
       "reads": 14,
       "bytes": 14336,
       "pageHits": 4000,
