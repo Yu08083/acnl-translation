@@ -1,0 +1,28 @@
+{"id":"composition-probes-v1.2.001","direction":"ja-en","group":"grammar","input":"明日オレンジを3個買う","accepted":["I'll buy three oranges tomorrow","I'll buy 3 oranges tomorrow","I will buy three oranges tomorrow","I will buy 3 oranges tomorrow"]}
+{"id":"composition-probes-v1.2.002","direction":"ja-en","group":"morphology","input":"昨日はふつうのオノを売った","accepted":["I sold a regular axe yesterday","I sold the regular axe yesterday","I sold a normal axe yesterday"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.003","direction":"ja-en","group":"morphology","input":"昨日は窓を開けなかった","accepted":["I didn't open the window yesterday","I did not open the window yesterday"]}
+{"id":"composition-probes-v1.2.004","direction":"ja-en","group":"name","input":"しずえに手紙を2通送った","accepted":["I sent two letters to Isabelle","I sent 2 letters to Isabelle","I sent Isabelle two letters","I sent Isabelle 2 letters"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.005","direction":"ja-en","group":"name","input":"公園でリサに会った","accepted":["I met Reese at the park","I met Reese in the park","I saw Reese at the park"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.006","direction":"ja-en","group":"grammar","input":"明日駅に着く？","accepted":["Will you arrive at the station tomorrow?","Are you getting to the station tomorrow?","Will you get to the station tomorrow?"]}
+{"id":"composition-probes-v1.2.007","direction":"ja-en","group":"wsd","input":"昨日アプリが落ちた","accepted":["The app crashed yesterday","My app crashed yesterday"],"context":["software"]}
+{"id":"composition-probes-v1.2.008","direction":"ja-en","group":"wsd","input":"りんごが棚から落ちた","accepted":["An apple fell from the shelf","An apple fell off the shelf"]}
+{"id":"composition-probes-v1.2.009","direction":"ja-en","group":"wsd","input":"彼女は入試に落ちた","accepted":["She failed the entrance exam","She didn't pass the entrance exam"]}
+{"id":"composition-probes-v1.2.010","direction":"ja-en","group":"grammar","input":"明日はドアを開ける？","accepted":["Will you open the door tomorrow?","Are you opening the door tomorrow?"]}
+{"id":"composition-probes-v1.2.011","direction":"ja-en","group":"morphology","input":"まだジョニーにプレゼントを送ってない","accepted":["I haven't sent a gift to Gulliver yet","I haven't sent Gulliver a gift yet","I haven't sent a present to Gulliver yet"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.012","direction":"en-ja","group":"grammar","input":"I bought three yellow roses.","accepted":["黄色いバラを3本買った","黄色のバラを3本買った","黄色いバラを三本買った"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.013","direction":"en-ja","group":"morphology","input":"I'll sell two fossils later.","accepted":["あとで化石を2個売るよ","後で化石を2つ売る","化石を2つあとで売るね","あとで化石を2個売る"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.014","direction":"en-ja","group":"grammar","input":"Did you visit the campsite?","accepted":["キャンプ場に行った？","キャンプ場に遊びに行った？","キャンプ場を訪ねた？"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.015","direction":"en-ja","group":"context","input":"Bring your watering can.","accepted":["じょうろを持ってきて","自分のじょうろを持ってきて","じょうろ持ってきて"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.016","direction":"en-ja","group":"name","input":"I sent two letters to Pelly.","accepted":["ぺりこに手紙を2通送った","ぺりこに手紙2通送った","ペリコに手紙を2通送った"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.017","direction":"en-ja","group":"wsd","input":"Pick up Cyrus at the gate.","accepted":["改札でカイゾーを迎えて","改札までカイゾーを迎えに行って","改札でカイゾーを迎えに来て","改札にカイゾーを迎えに行って"],"context":["acnl","transport"]}
+{"id":"composition-probes-v1.2.018","direction":"en-ja","group":"wsd","input":"Pick up the golden shovel.","accepted":["きんのスコップを拾って","金のスコップを拾って","金のスコップを取って"],"context":["acnl","collection"]}
+{"id":"composition-probes-v1.2.019","direction":"en-ja","group":"wsd","input":"I turned down their invite.","accepted":["あの人たちの誘いを断った","その誘いを断った","彼らの招待を断った"],"context":["refusal"]}
+{"id":"composition-probes-v1.2.020","direction":"en-ja","group":"wsd","input":"Turn down the radio, please.","accepted":["ラジオの音を小さくして","ラジオの音量を下げてください","ラジオの音量を下げて"],"context":["audio"]}
+{"id":"composition-probes-v1.2.021","direction":"en-ja","group":"grammar","input":"Will the gate open at 8?","accepted":["8時に改札が開く？","改札は8時に開く？","改札は8時に開きますか？"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.022","direction":"en-ja","group":"morphology","input":"I haven't opened the gate.","accepted":["改札はまだ開けてない","まだ改札を開けていない","改札は開けてないよ"],"context":["acnl"]}
+{"id":"composition-probes-v1.2.023","direction":"ja-en","group":"unknown","input":"Qうぬ5を2個買った","accepted":["Qうぬ5を2個買った"],"preserve":true}
+{"id":"composition-probes-v1.2.024","direction":"ja-en","group":"grammar","input":"今夜店に行かない？","accepted":["今夜店に行かない？"],"preserve":true}
+{"id":"composition-probes-v1.2.025","direction":"ja-en","group":"wsd","input":"かみが気になるんだ","accepted":["かみが気になるんだ"],"preserve":true}
+{"id":"composition-probes-v1.2.026","direction":"en-ja","group":"unknown","input":"Send ZRX-77 to 3E00-019A.","accepted":["Send ZRX-77 to 3E00-019A."],"preserve":true}
+{"id":"composition-probes-v1.2.027","direction":"en-ja","group":"wsd","input":"Can I pick it up?","accepted":["Can I pick it up?"],"preserve":true}
+{"id":"composition-probes-v1.2.028","direction":"en-ja","group":"wsd","input":"Turn it down.","accepted":["Turn it down."],"preserve":true}

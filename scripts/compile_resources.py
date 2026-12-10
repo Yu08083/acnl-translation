@@ -1,6 +1,7 @@
 import json
 from collections import Counter, defaultdict
 
+from compile_composition import compile_composition
 from model import SLOTS, fail_unless, language_keys, read_entries, strings, variables, write_json
 from normalize import bucket, normalize
 
@@ -105,4 +106,14 @@ def compile_resources(root, output, sources, records):
     write_json(output / "packs/morphology/rules.json", morphology)
     write_json(output / "packs/usage/senses.json", {"counts": stats, "shards": paths})
     write_json(output / "packs/translation_memory/examples.json", memory)
+    composition = data / "composition.json"
+    if composition.is_file():
+        compiled = compile_composition(composition)
+        stats["compositionFrames"] = len(compiled["predicates"])
+        write_json(output / "packs/grammar/composition.json", compiled)
+    english = data / "english-frames.json"
+    if english.is_file():
+        frames = json.loads(english.read_text(encoding="utf-8"))
+        stats["englishCompositionFrames"] = len(frames["frames"])
+        write_json(output / "packs/grammar/english-frames.json", frames)
     return stats

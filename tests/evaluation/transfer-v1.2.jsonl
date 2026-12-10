@@ -1,0 +1,68 @@
+{"id":"transfer-v1.2.001","direction":"ja-en","group":"wsd","input":"川沿いは風が強い","accepted":["It's windy by the river","The wind is strong along the river"]}
+{"id":"transfer-v1.2.002","direction":"ja-en","group":"wsd","input":"風邪なら無理しないで","accepted":["Take it easy if you have a cold","Don't push yourself if you've got a cold"]}
+{"id":"transfer-v1.2.003","direction":"ja-en","group":"wsd","input":"貝を拾ってきた","accepted":["I picked up some shells","I brought back some seashells"],"context":["acnl"]}
+{"id":"transfer-v1.2.004","direction":"ja-en","group":"wsd","input":"マイクが雑音を拾ってる","accepted":["The mic's picking up background noise","The microphone is picking up noise"],"context":["audio"]}
+{"id":"transfer-v1.2.005","direction":"ja-en","group":"wsd","input":"花に水をやったよ","accepted":["I watered the flowers","I gave the flowers some water"],"context":["acnl"]}
+{"id":"transfer-v1.2.006","direction":"ja-en","group":"wsd","input":"通信を切らずに待って","accepted":["Wait without disconnecting","Stay connected and wait"],"context":["network","acnl"]}
+{"id":"transfer-v1.2.007","direction":"ja-en","group":"wsd","input":"牛乳を切らしちゃった","accepted":["I've run out of milk","I'm out of milk"]}
+{"id":"transfer-v1.2.008","direction":"ja-en","group":"wsd","input":"傘を貸してくれた","accepted":["Someone lent me an umbrella","They let me borrow an umbrella","They lent me an umbrella"]}
+{"id":"transfer-v1.2.009","direction":"ja-en","group":"grammar","input":"君が着いたら迎えに行く","accepted":["I'll come meet you when you arrive","I'll come pick you up when you get there"]}
+{"id":"transfer-v1.2.010","direction":"ja-en","group":"grammar","input":"どっちも買わない","accepted":["I'm not buying either one","I won't buy either of them"]}
+{"id":"transfer-v1.2.011","direction":"ja-en","group":"grammar","input":"バラを3本だけちょうだい","accepted":["Can I have just three roses?","Just three roses, please","Can I have only 3 roses?"],"context":["acnl"]}
+{"id":"transfer-v1.2.012","direction":"ja-en","group":"grammar","input":"まだ8時前だから待とう","accepted":["It's still before eight, so let's wait","Let's wait. It's not eight yet"]}
+{"id":"transfer-v1.2.013","direction":"ja-en","group":"mixed","input":"Léa、橋で待ってるよ","accepted":["Léa, I'm waiting at the bridge","Léa, I'll wait at the bridge"]}
+{"id":"transfer-v1.2.014","direction":"ja-en","group":"mixed","input":"Lei、2つとも倉庫だよ","accepted":["Lei, they're both in storage","Lei, both of them are in storage"]}
+{"id":"transfer-v1.2.015","direction":"ja-en","group":"mixed","input":"うちの村にNok81が来た","accepted":["Nok81 came to my town","Nok81 visited my town"],"context":["acnl"]}
+{"id":"transfer-v1.2.016","direction":"ja-en","group":"context","input":"マイデザ貼ってもいい？","accepted":["Can I place a custom design?","Is it okay if I put down a custom design?"],"context":["acnl"]}
+{"id":"transfer-v1.2.017","direction":"ja-en","group":"context","input":"おいしいリンゴは売れた？","accepted":["Did the perfect apple sell?","Did you sell the perfect apple?"],"context":["acnl"]}
+{"id":"transfer-v1.2.018","direction":"ja-en","group":"context","input":"ローンあと4000ベル","accepted":["I still owe 4,000 Bells on my loan","4,000 Bells left on my loan"],"context":["acnl"]}
+{"id":"transfer-v1.2.019","direction":"ja-en","group":"name","input":"カイゾーに頼んでみる","accepted":["I'll try asking Cyrus","I'll ask Cyrus and see"],"context":["acnl"]}
+{"id":"transfer-v1.2.020","direction":"ja-en","group":"name","input":"フータに化石を渡した","accepted":["I gave the fossil to Blathers","I handed Blathers a fossil"],"context":["acnl"]}
+{"id":"transfer-v1.2.021","direction":"ja-en","group":"slang","input":"今のめっちゃ惜しかった","accepted":["That was so close!","That was super close just now!"],"context":["chat"]}
+{"id":"transfer-v1.2.022","direction":"ja-en","group":"slang","input":"ログインできなくて詰んだ","accepted":["I can't log in. I'm stuck","I can't log in. I'm screwed"],"context":["chat","gaming"]}
+{"id":"transfer-v1.2.023","direction":"ja-en","group":"typo","input":"リンゴをふたつほしぃ","accepted":["I want two apples","I'd like two apples"],"corrections":true}
+{"id":"transfer-v1.2.024","direction":"ja-en","group":"typo","input":"きょおはもう帰る","accepted":["I'm heading home for today","I'm going home now"],"corrections":true}
+{"id":"transfer-v1.2.025","direction":"ja-en","group":"chat","input":"雨だから傘持っていくね","accepted":["It's raining, so I'll bring an umbrella","I'll bring an umbrella since it's raining"]}
+{"id":"transfer-v1.2.026","direction":"ja-en","group":"chat","input":"好きなほうを選んでいいよ","accepted":["You can pick whichever one you like","Choose whichever you prefer"]}
+{"id":"transfer-v1.2.027","direction":"ja-en","group":"chat","input":"写真はあとで見せるね","accepted":["I'll show you the photo later","I'll show you the pictures later"]}
+{"id":"transfer-v1.2.028","direction":"ja-en","group":"morphology","input":"昨日の夜は会えなかった","accepted":["We couldn't meet last night","I couldn't see you last night"]}
+{"id":"transfer-v1.2.029","direction":"ja-en","group":"morphology","input":"その家具は持ってなかった","accepted":["I didn't have that piece of furniture","I didn't have that furniture"],"context":["acnl"]}
+{"id":"transfer-v1.2.030","direction":"ja-en","group":"morphology","input":"まだ魚を一匹も釣ってない","accepted":["I haven't caught any fish yet","I haven't caught a single fish yet"],"context":["acnl"]}
+{"id":"transfer-v1.2.031","direction":"en-ja","group":"wsd","input":"I'll drop by before noon.","accepted":["昼前に寄るね","正午までにちょっと寄るよ"]}
+{"id":"transfer-v1.2.032","direction":"en-ja","group":"wsd","input":"Can you drop it by the gate?","accepted":["改札のそばに置いてくれる？","改札の横に置いといてくれる？"],"context":["acnl"]}
+{"id":"transfer-v1.2.033","direction":"en-ja","group":"wsd","input":"I ran out of pocket space.","accepted":["持ち物に空きがなくなった","ポケットがいっぱいになった"],"context":["acnl"]}
+{"id":"transfer-v1.2.034","direction":"en-ja","group":"wsd","input":"Hold on to my shovel.","accepted":["私のスコップ持っといて","スコップを預かってて"],"context":["acnl"]}
+{"id":"transfer-v1.2.035","direction":"en-ja","group":"wsd","input":"He looked up the code.","accepted":["彼はコードを調べた","彼がコードを検索した"]}
+{"id":"transfer-v1.2.036","direction":"en-ja","group":"wsd","input":"Look up at the ceiling.","accepted":["天井を見上げて","上の天井を見て"]}
+{"id":"transfer-v1.2.037","direction":"en-ja","group":"wsd","input":"She checked out at noon.","accepted":["彼女は正午にチェックアウトした","彼女は昼に宿を出た"],"context":["hotel"]}
+{"id":"transfer-v1.2.038","direction":"en-ja","group":"wsd","input":"Check out this rare fish.","accepted":["この珍しい魚を見て","このレアな魚見て"],"context":["acnl"]}
+{"id":"transfer-v1.2.039","direction":"en-ja","group":"grammar","input":"Tell me if you see him.","accepted":["彼を見かけたら教えて","彼を見たら教えてね"]}
+{"id":"transfer-v1.2.040","direction":"en-ja","group":"grammar","input":"I only need two more.","accepted":["あと2つだけ必要","あと2つでいいよ"]}
+{"id":"transfer-v1.2.041","direction":"en-ja","group":"grammar","input":"Keep the gate open until 9.","accepted":["9時まで改札を開けておいて","9時まで改札を開けたままにして"],"context":["acnl"]}
+{"id":"transfer-v1.2.042","direction":"en-ja","group":"grammar","input":"Don't trade either basket.","accepted":["どっちのかごも交換しないで","どちらのかごも取引しないで"]}
+{"id":"transfer-v1.2.043","direction":"en-ja","group":"mixed","input":"Sven, meet me at ハトの巣.","accepted":["Sven、ハトの巣で会おう","Sven、ハトの巣に来て"],"context":["acnl"]}
+{"id":"transfer-v1.2.044","direction":"en-ja","group":"mixed","input":"Émilie, 50 Bells are here.","accepted":["Émilie、ここに50ベルあるよ","Émilie、50ベルはここだよ"],"context":["acnl"]}
+{"id":"transfer-v1.2.045","direction":"en-ja","group":"mixed","input":"Put the QZ-78 in my locker.","accepted":["QZ-78を私のロッカーに入れて","QZ-78をロッカーに入れといて"]}
+{"id":"transfer-v1.2.046","direction":"en-ja","group":"context","input":"My turnips went bad.","accepted":["カブが腐った","私のカブが傷んだ"],"context":["acnl"]}
+{"id":"transfer-v1.2.047","direction":"en-ja","group":"context","input":"Let's visit Tortimer Island.","accepted":["南の島に行こう","みんなで南の島に遊びに行こう"],"context":["acnl"]}
+{"id":"transfer-v1.2.048","direction":"en-ja","group":"context","input":"Put the gyroid by the door.","accepted":["はにわをドアのそばに置いて","入口の横にはにわを置いて"],"context":["acnl"]}
+{"id":"transfer-v1.2.049","direction":"en-ja","group":"name","input":"Have you seen Kicks today?","accepted":["今日シャンクを見かけた？","今日はシャンク見た？"],"context":["acnl"]}
+{"id":"transfer-v1.2.050","direction":"en-ja","group":"name","input":"Rosie just walked by.","accepted":["さっきブーケが通りかかった","今ブーケが通ったよ"],"context":["acnl"]}
+{"id":"transfer-v1.2.051","direction":"en-ja","group":"slang","input":"OMW, don't start yet","accepted":["今向かってる、まだ始めないで","もうすぐ着くからまだ始めないで"],"context":["chat"]}
+{"id":"transfer-v1.2.052","direction":"en-ja","group":"slang","input":"ty, that fixed it","accepted":["ありがとう、それで直ったよ","あり、それで直った"],"context":["chat"]}
+{"id":"transfer-v1.2.053","direction":"en-ja","group":"typo","input":"I frogot to save.","accepted":["セーブするの忘れた","保存し忘れた"],"context":["gaming"],"corrections":true}
+{"id":"transfer-v1.2.054","direction":"en-ja","group":"typo","input":"dont dig up the flwers","accepted":["花を掘り起こさないで","花を抜かないで"],"context":["acnl"],"corrections":true}
+{"id":"transfer-v1.2.055","direction":"en-ja","group":"chat","input":"Can I stay a little longer?","accepted":["もう少しいてもいい？","あとちょっといていい？"]}
+{"id":"transfer-v1.2.056","direction":"en-ja","group":"chat","input":"Which one should I bring?","accepted":["どれを持っていけばいい？","どれ持っていこうか？"]}
+{"id":"transfer-v1.2.057","direction":"en-ja","group":"chat","input":"I've got some spare flowers.","accepted":["花がいくつか余ってるよ","余ってる花があるよ"],"context":["acnl"]}
+{"id":"transfer-v1.2.058","direction":"en-ja","group":"morphology","input":"I haven't caught that bug.","accepted":["あの虫はまだ捕まえてない","その虫はまだ取ってない"],"context":["acnl"]}
+{"id":"transfer-v1.2.059","direction":"en-ja","group":"morphology","input":"We'd already opened the gate.","accepted":["もう改札を開けてあった","その時にはもう改札が開いてた"],"context":["acnl"]}
+{"id":"transfer-v1.2.060","direction":"en-ja","group":"morphology","input":"I couldn't mail the gift.","accepted":["プレゼントを郵送できなかった","プレゼントを手紙で送れなかった"]}
+{"id":"transfer-v1.2.061","direction":"ja-en","group":"unknown","input":"︻ぽるϰミョ5︼","accepted":["︻ぽるϰミョ5︼"],"preserve":true}
+{"id":"transfer-v1.2.062","direction":"ja-en","group":"unknown","input":"3F00-01A9-7D40","accepted":["3F00-01A9-7D40"],"preserve":true}
+{"id":"transfer-v1.2.063","direction":"ja-en","group":"wsd","input":"かみをきった","accepted":["かみをきった"],"preserve":true}
+{"id":"transfer-v1.2.064","direction":"ja-en","group":"wsd","input":"はしのしたにある","accepted":["はしのしたにある"],"preserve":true}
+{"id":"transfer-v1.2.065","direction":"en-ja","group":"unknown","input":"qrivvo_6◇us","accepted":["qrivvo_6◇us"],"preserve":true}
+{"id":"transfer-v1.2.066","direction":"en-ja","group":"unknown","input":"3472-6180-9054","accepted":["3472-6180-9054"],"preserve":true}
+{"id":"transfer-v1.2.067","direction":"en-ja","group":"wsd","input":"You should book it.","accepted":["You should book it."],"preserve":true}
+{"id":"transfer-v1.2.068","direction":"en-ja","group":"wsd","input":"The bass is back.","accepted":["The bass is back."],"preserve":true}

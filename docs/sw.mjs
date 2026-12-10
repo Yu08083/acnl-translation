@@ -1,6 +1,6 @@
 const scope = new URL(self.registration.scope);
 const prefix = 'acnl-translation-app:' + scope.pathname + ':';
-const cacheKey = prefix + '2';
+const cacheKey = prefix + '3';
 const paths = ['', 'index.html', 'api.html', 'assets/style.css', 'assets/app.mjs', 'assets/worker.mjs', 'assets/client.mjs', 'assets/hybrid.mjs'];
 const shell = new Set(paths.map(path => new URL(path, scope).href));
 

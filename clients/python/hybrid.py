@@ -4,6 +4,8 @@ import time
 from collections import OrderedDict, deque
 
 from client import Dictionary, choose, output_candidates, utf16_length
+from english_chat import EnglishChat
+from japanese_chat import JapaneseChat
 from model import MODES
 from morphology import Morphology
 from normalize import normalize, valid_unicode
@@ -13,7 +15,7 @@ from usage import Usage
 
 SCORES = {"custom": 100, "exact": 90, "normalized": 82, "template": 86, "grammar": 85, "usage": 87,
           "morphology": 72, "example": 74, "session": 68, "corrected": 64, "segments": 53, "unchanged": 0,
-          "ambiguous": 0, "over-budget": 0, "cancelled": 0}
+          "composition": 80, "ambiguous": 0, "over-budget": 0, "cancelled": 0}
 DEPTHS = {name: index for index, name in enumerate(("exact", "normalized", "morphology", "grammar", "examples", "context", "hybrid"))}
 PRIVATE = re.compile(r"https?://[^\s]+|www\.[^\s]+|\b\d{4}[- ]\d{4}[- ]\d{4}\b|@[A-Za-z0-9_]{2,}\b")
 JAPANESE = re.compile(r"[ぁ-ゖァ-ヺ㐀-鿿々ー]")
@@ -82,6 +84,7 @@ class HybridDictionary(Dictionary):
         self.result_limit = max(0, min(512, result_cache))
         self.resources = resources
         self.analyzers = None
+        self.compositors = {}
 
     def analyzers_for(self):
         if self.analyzers is None:
@@ -95,6 +98,17 @@ class HybridDictionary(Dictionary):
                 }
             self.analyzers = (Morphology(self.resources["morphology"]), Usage(self.resources["grammar"], self.resources["senses"], self.resources["memory"], self.get))
         return self.analyzers
+
+    def composer(self, direction):
+        if direction not in self.compositors:
+            names = {"ja-en": ("composition", JapaneseChat), "en-ja": ("english-frames", EnglishChat)}
+            name, constructor = names[direction]
+            path = f"packs/grammar/{name}.json"
+            data = self.resources.get(name)
+            if data is None and path in self.manifest["files"]:
+                data = self.get(path)
+            self.compositors[direction] = constructor(data) if data is not None else None
+        return self.compositors[direction]
 
     def entities(self, text, direction, topics):
         language, _ = direction.split("-")
@@ -223,6 +237,17 @@ class HybridDictionary(Dictionary):
             output = result(text, "ambiguous", options_for_senses, detail)
         if output is None and depth >= DEPTHS["grammar"] and method == "template" and not expired():
             output = result(baseline["text"], "template", baseline["candidates"], detail)
+        if output is None and depth >= DEPTHS["grammar"] and direction in {"ja-en", "en-ja"} and not expired():
+            composer = self.composer(direction)
+            composed = None
+            if composer is not None:
+                if direction == "ja-en":
+                    composed = composer.translate(text, mode, tags, resolve, expired)
+                else:
+                    composed = composer.translate(text, mode, context=tags, resolve=resolve)
+            if composed is not None:
+                value, explanation = composed
+                output = result(value, "composition", (value,), {**detail, **explanation})
         if output is None and not expired():
             morphological = morphology.resolve(text, source)
             if morphological:

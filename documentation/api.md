@@ -16,6 +16,7 @@ GitHub PagesのプロジェクトURLに `api/v1/` を付けた場所が起点で
 | `sources.json` | データソース、版、ハッシュ、ライセンス |
 | `categories/{anime,manga,lightnovels,characters,fandom}/index.json` | 作品、キャラクター、ファン用語のカテゴリ索引 |
 | `packs/{base,entertainment}/{ja-en,en-ja}.bin` | 基本辞書と作品関連の追加パック |
+| `packs/grammar/composition.json`, `packs/grammar/english-frames.json` | 短文の活用、助詞、句動詞を扱う型付き構文データ |
 
 ## 詳細検索
 

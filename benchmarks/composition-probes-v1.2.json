@@ -1,0 +1,1004 @@
+{
+  "dataset": "composition-probes-v1.2",
+  "cases": 28,
+  "method": "accepted-rendering match",
+  "profiles": {
+    "exact": {
+      "counts": {
+        "untranslated": 22,
+        "correct": 6
+      },
+      "groups": {
+        "grammar": {
+          "untranslated": 6,
+          "correct": 1
+        },
+        "morphology": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 3
+        },
+        "wsd": {
+          "untranslated": 7,
+          "correct": 3
+        },
+        "context": {
+          "untranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 22
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "unchanged": 28
+      },
+      "medianMs": 55.231,
+      "maxMs": 144.681,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.001",
+          "method": "unchanged",
+          "text": "明日オレンジを3個買う",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.003",
+          "method": "unchanged",
+          "text": "昨日は窓を開けなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.004",
+          "method": "unchanged",
+          "text": "しずえに手紙を2通送った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.005",
+          "method": "unchanged",
+          "text": "公園でリサに会った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.006",
+          "method": "unchanged",
+          "text": "明日駅に着く？",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.007",
+          "method": "unchanged",
+          "text": "昨日アプリが落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.009",
+          "method": "unchanged",
+          "text": "彼女は入試に落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.010",
+          "method": "unchanged",
+          "text": "明日はドアを開ける？",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "unchanged",
+          "text": "I'll sell two fossils later.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "unchanged",
+          "text": "Did you visit the campsite?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "unchanged",
+          "text": "Bring your watering can.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "unchanged",
+          "text": "I sent two letters to Pelly.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "unchanged",
+          "text": "Pick up Cyrus at the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.018",
+          "method": "unchanged",
+          "text": "Pick up the golden shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.019",
+          "method": "unchanged",
+          "text": "I turned down their invite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.020",
+          "method": "unchanged",
+          "text": "Turn down the radio, please.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "unchanged",
+          "text": "I haven't opened the gate.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "normalized": {
+      "counts": {
+        "untranslated": 22,
+        "correct": 6
+      },
+      "groups": {
+        "grammar": {
+          "untranslated": 6,
+          "correct": 1
+        },
+        "morphology": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 3
+        },
+        "wsd": {
+          "untranslated": 7,
+          "correct": 3
+        },
+        "context": {
+          "untranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 22
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "unchanged": 28
+      },
+      "medianMs": 122.727,
+      "maxMs": 1498.112,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.001",
+          "method": "unchanged",
+          "text": "明日オレンジを3個買う",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.003",
+          "method": "unchanged",
+          "text": "昨日は窓を開けなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.004",
+          "method": "unchanged",
+          "text": "しずえに手紙を2通送った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.005",
+          "method": "unchanged",
+          "text": "公園でリサに会った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.006",
+          "method": "unchanged",
+          "text": "明日駅に着く？",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.007",
+          "method": "unchanged",
+          "text": "昨日アプリが落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.009",
+          "method": "unchanged",
+          "text": "彼女は入試に落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.010",
+          "method": "unchanged",
+          "text": "明日はドアを開ける？",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "unchanged",
+          "text": "I'll sell two fossils later.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "unchanged",
+          "text": "Did you visit the campsite?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "unchanged",
+          "text": "Bring your watering can.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "unchanged",
+          "text": "I sent two letters to Pelly.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "unchanged",
+          "text": "Pick up Cyrus at the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.018",
+          "method": "unchanged",
+          "text": "Pick up the golden shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.019",
+          "method": "unchanged",
+          "text": "I turned down their invite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.020",
+          "method": "unchanged",
+          "text": "Turn down the radio, please.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "unchanged",
+          "text": "I haven't opened the gate.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "morphology": {
+      "counts": {
+        "untranslated": 22,
+        "correct": 6
+      },
+      "groups": {
+        "grammar": {
+          "untranslated": 6,
+          "correct": 1
+        },
+        "morphology": {
+          "untranslated": 5
+        },
+        "name": {
+          "untranslated": 3
+        },
+        "wsd": {
+          "untranslated": 7,
+          "correct": 3
+        },
+        "context": {
+          "untranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "untranslated": 22
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "unchanged": 28
+      },
+      "medianMs": 55.73,
+      "maxMs": 264.568,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.001",
+          "method": "unchanged",
+          "text": "明日オレンジを3個買う",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.003",
+          "method": "unchanged",
+          "text": "昨日は窓を開けなかった",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.004",
+          "method": "unchanged",
+          "text": "しずえに手紙を2通送った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.005",
+          "method": "unchanged",
+          "text": "公園でリサに会った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.006",
+          "method": "unchanged",
+          "text": "明日駅に着く？",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.007",
+          "method": "unchanged",
+          "text": "昨日アプリが落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.009",
+          "method": "unchanged",
+          "text": "彼女は入試に落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.010",
+          "method": "unchanged",
+          "text": "明日はドアを開ける？",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "unchanged",
+          "text": "I'll sell two fossils later.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "unchanged",
+          "text": "Did you visit the campsite?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "unchanged",
+          "text": "Bring your watering can.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "unchanged",
+          "text": "I sent two letters to Pelly.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "unchanged",
+          "text": "Pick up Cyrus at the gate.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.018",
+          "method": "unchanged",
+          "text": "Pick up the golden shovel.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.019",
+          "method": "unchanged",
+          "text": "I turned down their invite.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.020",
+          "method": "unchanged",
+          "text": "Turn down the radio, please.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "unchanged",
+          "text": "I haven't opened the gate.",
+          "status": "untranslated"
+        }
+      ]
+    },
+    "grammar": {
+      "counts": {
+        "correct": 17,
+        "untranslated": 5,
+        "mistranslated": 6
+      },
+      "groups": {
+        "grammar": {
+          "correct": 4,
+          "untranslated": 2,
+          "mistranslated": 1
+        },
+        "morphology": {
+          "untranslated": 2,
+          "correct": 1,
+          "mistranslated": 2
+        },
+        "name": {
+          "correct": 2,
+          "mistranslated": 1
+        },
+        "wsd": {
+          "correct": 8,
+          "untranslated": 1,
+          "mistranslated": 1
+        },
+        "context": {
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "correct": 11,
+          "untranslated": 5,
+          "mistranslated": 6
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "composition": 17,
+        "unchanged": 11
+      },
+      "medianMs": 77.848,
+      "maxMs": 496.314,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "composition",
+          "text": "あとで化石2個を売るね",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "composition",
+          "text": "そっちはキャンプ場に遊びに行った？",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "composition",
+          "text": "あなたのジョウロを持ってきて",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "composition",
+          "text": "ぺりこに手紙2通を送った",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "composition",
+          "text": "改札でカイゾーを迎えに行って",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "composition",
+          "text": "まだ改札を開けてない",
+          "status": "mistranslated"
+        }
+      ]
+    },
+    "examples": {
+      "counts": {
+        "correct": 17,
+        "untranslated": 5,
+        "mistranslated": 6
+      },
+      "groups": {
+        "grammar": {
+          "correct": 4,
+          "untranslated": 2,
+          "mistranslated": 1
+        },
+        "morphology": {
+          "untranslated": 2,
+          "correct": 1,
+          "mistranslated": 2
+        },
+        "name": {
+          "correct": 2,
+          "mistranslated": 1
+        },
+        "wsd": {
+          "correct": 8,
+          "untranslated": 1,
+          "mistranslated": 1
+        },
+        "context": {
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "correct": 11,
+          "untranslated": 5,
+          "mistranslated": 6
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "composition": 17,
+        "unchanged": 11
+      },
+      "medianMs": 60.304,
+      "maxMs": 275.769,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "composition",
+          "text": "あとで化石2個を売るね",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "composition",
+          "text": "そっちはキャンプ場に遊びに行った？",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "composition",
+          "text": "あなたのジョウロを持ってきて",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "composition",
+          "text": "ぺりこに手紙2通を送った",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "composition",
+          "text": "改札でカイゾーを迎えに行って",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "composition",
+          "text": "まだ改札を開けてない",
+          "status": "mistranslated"
+        }
+      ]
+    },
+    "context": {
+      "counts": {
+        "correct": 17,
+        "untranslated": 5,
+        "mistranslated": 6
+      },
+      "groups": {
+        "grammar": {
+          "correct": 4,
+          "untranslated": 2,
+          "mistranslated": 1
+        },
+        "morphology": {
+          "untranslated": 2,
+          "correct": 1,
+          "mistranslated": 2
+        },
+        "name": {
+          "correct": 2,
+          "mistranslated": 1
+        },
+        "wsd": {
+          "correct": 8,
+          "untranslated": 1,
+          "mistranslated": 1
+        },
+        "context": {
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "correct": 11,
+          "untranslated": 5,
+          "mistranslated": 6
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "composition": 17,
+        "unchanged": 11
+      },
+      "medianMs": 63.766,
+      "maxMs": 571.204,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "composition",
+          "text": "あとで化石2個を売るね",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "composition",
+          "text": "そっちはキャンプ場に遊びに行った？",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "composition",
+          "text": "あなたのジョウロを持ってきて",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "composition",
+          "text": "ぺりこに手紙2通を送った",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "composition",
+          "text": "改札でカイゾーを迎えに行って",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "composition",
+          "text": "まだ改札を開けてない",
+          "status": "mistranslated"
+        }
+      ]
+    },
+    "hybrid": {
+      "counts": {
+        "correct": 17,
+        "untranslated": 5,
+        "mistranslated": 6
+      },
+      "groups": {
+        "grammar": {
+          "correct": 4,
+          "untranslated": 2,
+          "mistranslated": 1
+        },
+        "morphology": {
+          "untranslated": 2,
+          "correct": 1,
+          "mistranslated": 2
+        },
+        "name": {
+          "correct": 2,
+          "mistranslated": 1
+        },
+        "wsd": {
+          "correct": 8,
+          "untranslated": 1,
+          "mistranslated": 1
+        },
+        "context": {
+          "mistranslated": 1
+        },
+        "unknown": {
+          "correct": 2
+        }
+      },
+      "intended": {
+        "translate": {
+          "correct": 11,
+          "untranslated": 5,
+          "mistranslated": 6
+        },
+        "preserve": {
+          "correct": 6
+        }
+      },
+      "methods": {
+        "composition": 17,
+        "unchanged": 11
+      },
+      "medianMs": 78.192,
+      "maxMs": 308.325,
+      "mismatches": [
+        {
+          "id": "composition-probes-v1.2.002",
+          "method": "unchanged",
+          "text": "昨日はふつうのオノを売った",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.008",
+          "method": "unchanged",
+          "text": "りんごが棚から落ちた",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.011",
+          "method": "unchanged",
+          "text": "まだジョニーにプレゼントを送ってない",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.012",
+          "method": "unchanged",
+          "text": "I bought three yellow roses.",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.013",
+          "method": "composition",
+          "text": "あとで化石2個を売るね",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.014",
+          "method": "composition",
+          "text": "そっちはキャンプ場に遊びに行った？",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.015",
+          "method": "composition",
+          "text": "あなたのジョウロを持ってきて",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.016",
+          "method": "composition",
+          "text": "ぺりこに手紙2通を送った",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.017",
+          "method": "composition",
+          "text": "改札でカイゾーを迎えに行って",
+          "status": "mistranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.021",
+          "method": "unchanged",
+          "text": "Will the gate open at 8?",
+          "status": "untranslated"
+        },
+        {
+          "id": "composition-probes-v1.2.022",
+          "method": "composition",
+          "text": "まだ改札を開けてない",
+          "status": "mistranslated"
+        }
+      ]
+    }
+  }
+}

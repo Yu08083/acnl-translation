@@ -79,7 +79,8 @@ class NativeTests(unittest.TestCase):
             template("minutes.question", "{number}分？", {"number": "quantity"}, "Wait {number} min?"),
             template("time.meet", "{number}時に集合", {"number": "time"}, "Meet at {number}"),
             template("wear", "{item}着てる", {"item": "item"}, "I'm wearing {item}")])
-        write(cls.english, [row("thx", "あり"), row("Isabelle", "しずえ"), row("café", "カフェ")], language="en")
+        write(cls.english, [row("thx", "あり", kind="phrase"), row("Isabelle", "しずえ"), row("café", "カフェ"),
+                            row("can", "缶", kind="name"), row("morning", "おはよう", kind="phrase")], language="en")
         write(cls.entertainment, [
             row("進撃の巨人", "Attack on Titan", category="media.anime", slotTypes=["anime"], id="aot"),
             row("進撃", "Attack on Titan", category="media.anime", slotTypes=["anime"], id="aot"),
@@ -122,6 +123,12 @@ class NativeTests(unittest.TestCase):
 
     def test_native_probe(self):
         subprocess.run([self.probe, self.japanese, self.entertainment], check=True)
+
+    def test_unknown_english_clause_keeps_words(self):
+        phrases = ["I left the empty can under the bridge.", "Did you paint the can this morning?", "thx! I left the empty can here."]
+        expected = phrases[:2] + ["あり! I left the empty can here."]
+        result = self.run_cli(self.english, ["--stdin"], ("\n".join(phrases) + "\n").encode())
+        self.assertEqual(result, expected)
 
     def test_binary_validation(self):
         self.assertEqual(self.run_cli(self.japanese, ["--check"])[0].split()[0], "1.0.0")

@@ -316,8 +316,10 @@ Status Dictionary::templates(std::string_view input, char* output, std::size_t c
 
 Status Dictionary::split(std::string_view input, char* output, std::size_t capacity, const Options& options) {
     if (input.empty() || input.size() > max_text_bytes || options.limits.max_depth < 2) return Status::Unchanged;
+    const bool english = source_language() == "en";
     std::array<char, max_text_bytes + 1> result, word;
     for (const bool strong : {true, false}) {
+        if (!strong && english) break;
         bool translated = false, separated = false;
         std::size_t start = 0, cursor = 0, written = 0, segments = 0;
         while (cursor <= input.size() && segments <= 24) {
@@ -327,6 +329,16 @@ Status Dictionary::split(std::string_view input, char* output, std::size_t capac
                 continue;
             }
             if (cursor == input.size() && !separated) break;
+            if (english && boundary && !separated) {
+                auto next = cursor + boundary;
+                while (next < input.size()) {
+                    const auto punctuation = separator(input, next, true);
+                    const auto width = punctuation ? punctuation : separator(input, next, false);
+                    if (!width) break;
+                    next += width;
+                }
+                if (next == input.size()) return Status::Unchanged;
+            }
             if (!spend_budget(0)) return Status::BudgetExceeded;
             const auto segment = input.substr(start, cursor - start);
             auto local = options;

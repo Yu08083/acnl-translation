@@ -1,12 +1,14 @@
-import { HybridGrammar } from './hybrid.mjs';
+import { ChatComposition, EnglishChatComposition, HybridGrammar, compositionInputLimit } from './hybrid.mjs';
 
 const encoder = new TextEncoder();
 const decoder = new TextDecoder('utf-8', { fatal: true });
 export const modes = ['standard', 'casual', 'compact', 'gaming', 'formal', 'literal'];
-export const clientVersion = '1.1.0';
+export const clientVersion = '1.2.0';
 const maxInput = 4096;
 const maxAsset = 100 * 1024 * 1024;
 const grammarPath = 'packs/grammar/rules.json';
+const compositionPath = 'packs/grammar/composition.json';
+const englishCompositionPath = 'packs/grammar/english-frames.json';
 const cacheName = 'acnl-translation-verified-v1';
 const slotPattern = /\{([a-z][a-z0-9_]*)(?:\|(article|plural))?\}/g;
 const separatorPattern = /([。！？，、!?;；]+|(?<!\d)[,.](?!\d)|[\r\n]+)/;
@@ -232,6 +234,18 @@ function hasQuestion(text) {
 function numericSlot(input, type, direction) {
   const value = normalize(input, direction.split('-')[0]);
   if (type === 'quantity_plural') return /^[0-9]{1,9}$/.test(value) && Number(value) >= 2 ? value : null;
+  if (type === 'price') {
+    const price = value.match(/^([0-9]{1,9})べる$/);
+    return price && direction === 'ja-en' ? price[1] + (Number(price[1]) === 1 ? ' Bell' : ' Bells') : null;
+  }
+  if (type === 'hour') {
+    const hour = value.match(/^(午前|午後)?([01]?[0-9]|2[0-3])時(?:([0-5]?[0-9])分)?$/);
+    if (!hour || (hour[1] && Number(hour[2]) > 12) || direction !== 'ja-en') return null;
+    const minutes = hour[3] ? ':' + hour[3].padStart(2, '0') : '';
+    const period = hour[1] ? (hour[1] === '午前' ? ' am' : ' pm') : '';
+    const clockHour = hour[1] ? Number(hour[2]) || 12 : Number(hour[2]);
+    return clockHour + minutes + period;
+  }
   if (['number', 'quantity', 'money', 'amount', 'duration', 'integer'].includes(type)) {
     if (/^(?:[0-9]{1,12}|[0-9]{1,3}(?:,[0-9]{3}){1,3})(?:\.[0-9]{1,3})?$/.test(value)) return value;
     const units = value.match(/^([0-9]{1,5}(?:\.[0-9]{1,2})?)万$/);
@@ -319,11 +333,14 @@ export class DictionaryClient {
     this.storage = options.cacheStorage ?? globalThis.caches;
     this.memoryLimit = options.memoryLimit ?? 16 * 1024 * 1024;
     this.memory = new Map();
+    this.lookupCache = new Map();
+    this.lookupCacheLimit = Math.min(256, Math.floor(this.memoryLimit / (32 * 1024)));
     this.inflight = new Map();
     this.memorySize = 0;
     this.manifestPromise = null;
     this.templatePromise = null;
     this.grammarPromise = null;
+    this.compositionPromises = new Map();
   }
 
   async cache() {
@@ -434,7 +451,7 @@ export class DictionaryClient {
   async saveOffline(progress = () => {}, directions = []) {
     const manifest = await this.manifest();
     const selected = directions.length ? directions : Object.keys(manifest.directions);
-    const paths = new Set(['stats.json', 'templates.json', 'categories/index.json', grammarPath]);
+    const paths = new Set(['stats.json', 'templates.json', 'categories/index.json', grammarPath, compositionPath, englishCompositionPath]);
     for (const direction of selected) {
       if (!Object.hasOwn(manifest.directions, direction)) continue;
       const { shards, rawShards } = manifest.directions[direction];
@@ -465,11 +482,23 @@ export class DictionaryClient {
     if (!Object.hasOwn(manifest.directions, direction)) throw new TypeError('Unsupported translation direction');
     const key = raw ? input : normalize(input, direction.split('-')[0]);
     if (!key) return [];
+    const index = JSON.stringify([direction, raw, key]);
+    if (this.lookupCache.has(index)) {
+      const saved = this.lookupCache.get(index);
+      this.lookupCache.delete(index);
+      this.lookupCache.set(index, saved);
+      return saved;
+    }
     const side = manifest.directions[direction];
     const path = (raw ? side.rawShards : side.shards)[shardBucket(key)];
-    if (!path) return [];
-    const shard = await this.read(path);
-    return Object.hasOwn(shard, key) ? shard[key] : [];
+    const shard = path ? await this.read(path) : null;
+    const rows = shard && Object.hasOwn(shard, key) ? shard[key] : [];
+    if (this.lookupCacheLimit > 0 && key.length <= 128 && rows.length <= 8
+      && (!rows.length || JSON.stringify(rows).length <= 4096)) {
+      this.lookupCache.set(index, rows);
+      if (this.lookupCache.size > this.lookupCacheLimit) this.lookupCache.delete(this.lookupCache.keys().next().value);
+    }
+    return rows;
   }
 
   async search(input, { direction = 'ja-en', category = '', page = 0, mode = 'gaming', seriesId } = {}) {
@@ -596,16 +625,35 @@ export class DictionaryClient {
     return grammar?.apply(input, direction, options, this.resolveSlot.bind(this)) ?? null;
   }
 
+  async compose(input, direction, options) {
+    if (!['ja-en', 'en-ja'].includes(direction)) return null;
+    const japanese = direction === 'ja-en';
+    if (input.length > (japanese ? compositionInputLimit : 160)) return null;
+    const path = japanese ? compositionPath : englishCompositionPath;
+    const manifest = await this.manifest();
+    if (!Object.hasOwn(manifest.files, path)) return null;
+    if (!this.compositionPromises.has(path)) {
+      const Engine = japanese ? ChatComposition : EnglishChatComposition;
+      this.compositionPromises.set(path, this.read(path).then(data => new Engine(data, normalize)).catch(() => {
+        this.compositionPromises.delete(path);
+        return null;
+      }));
+    }
+    const composition = await this.compositionPromises.get(path);
+    return composition?.apply(input, direction, options, this.resolveSlot.bind(this)) ?? null;
+  }
+
   async whole(input, direction, options) {
     const matched = await this.lookup(input, direction, options);
     const manifest = await this.manifest();
-    if (matched?.translated && (matched.row.priority >= 80 || matched.row.verified
-      || !Object.hasOwn(manifest.files, grammarPath))) return matched;
+    const hasRules = (direction === 'ja-en' ? [grammarPath, compositionPath] : [englishCompositionPath])
+      .some(path => Object.hasOwn(manifest.files, path));
+    if (matched?.translated && (matched.row.priority >= 80 || matched.row.verified || !hasRules)) return matched;
     const template = await this.templates(input, direction, options).catch(error => {
       if (!matched) throw error;
       return null;
     });
-    return template ?? await this.grammar(input, direction, options) ?? matched;
+    return template ?? await this.grammar(input, direction, options) ?? await this.compose(input, direction, options) ?? matched;
   }
 
   async split(input, direction, options) {

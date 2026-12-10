@@ -19,7 +19,7 @@ function row(source, target, fields = {}) {
   };
 }
 
-function fixture(grammar) {
+function fixture(grammar, composition, englishFrames) {
   const payloads = {
     'stats.json': { entries: 12 },
     'categories/index.json': {
@@ -43,6 +43,8 @@ function fixture(grammar) {
     ],
   };
   if (grammar) payloads['packs/grammar/rules.json'] = grammar;
+  if (composition) payloads['packs/grammar/composition.json'] = composition;
+  if (englishFrames) payloads['packs/grammar/english-frames.json'] = englishFrames;
   const sides = { 'ja-en': { rawShards: {}, shards: {} }, 'en-ja': { rawShards: {}, shards: {} } };
   function add(direction, key, rows, raw = false) {
     const bucket = shardBucket(key);
@@ -65,7 +67,7 @@ function fixture(grammar) {
     row('草', 'LOL', { id: 'laugh', category: 'reactions', context: ['laughter'] }),
     row('草', 'grass', { id: 'plant', category: 'plants', context: ['botany'], priority: 50, rank: 50 }),
   ]);
-  add('ja-en', 'りんご', [row('リンゴ', 'apple', { category: 'acnl.fruit', kind: 'name', forms: { plural: 'apples' } })]);
+  add('ja-en', 'りんご', [row('リンゴ', 'apple', { category: 'acnl.fruit', kind: 'name', forms: { plural: 'apples', article: 'an' } })]);
   add('ja-en', 'しま', [row('島', 'island'), row('縞', 'stripe')]);
   add('ja-en', 'むかつく', [row('むかつく', 'Pisses me off', { flags: ['offensive'] })]);
   add('ja-en', '鬼滅', [row('鬼滅', 'Demon Slayer', { category: 'media.anime', kind: 'name', slotTypes: ['anime', 'work'] })]);
@@ -158,6 +160,8 @@ test('browser client translates exact and normalized forms without arbitrary sub
   assert.equal(mixture.text, 'Hey。未知の語句');
   assert.equal(mixture.complete, false);
   const before = server.calls.length;
+  client.memory.clear();
+  client.memorySize = 0;
   await client.translate('こんにちは');
   assert.equal(server.calls.length, before);
 });
@@ -240,6 +244,181 @@ test('verified hybrid grammar resolves word sense, clause roles and mode differe
   }
   assert.equal((await client.translate('こんぶ')).text, 'こんぶ');
   assert.equal((await client.translate('青いバラ１本ほしい')).complete, false);
+  assert.equal((await client.translate('通信落ちた？')).text, '通信落ちた？');
+});
+
+function compositionFixture() {
+  const argument = (kind, particles, options = {}) => ({ kind, particles, ...options });
+  const predicate = (base, past, participle, progressive, third, ...args) => ({
+    english: { base, past, participle, progressive, third }, arguments: args,
+    defaultSubject: 'I',
+  });
+  const object = argument('item', ['を'], { bare: true });
+  const ending = (id, aspect, extra = {}) => ({ id, aspect, ...extra });
+  return {
+    version: 1,
+    forms: {
+      '送った': [ending('send', 'past'), ending('send_to', 'past')],
+      '送らなかった': [ending('send', 'past_negative')],
+      '送りましたか': [ending('send', 'past', { question: true })],
+      '買う': [ending('buy', 'plain')],
+      '買った': [ending('buy', 'past')],
+      'もってきて': [ending('bring', 'request')],
+      '持ってきて': [ending('bring', 'request')],
+      '売ってる': [ending('sell', 'progressive')],
+      '見た': [ending('see_item', 'past'), ending('see_place', 'past')],
+      '咲いた': [ending('bloom', 'past')],
+      '咲いてる': [ending('bloom', 'progressive')],
+      '話していい': [ending('speak', 'permission')],
+      '落ちた': [ending('disconnect', 'past')],
+      '売る': [ending('sell_for', 'plain')],
+      '交換した': [ending('trade', 'past')],
+      '行く': [ending('go', 'plain')],
+      '行かない': [ending('go', 'negative')],
+      '行かなくていい': [ending('go', 'unnecessary')],
+      'あいてる': [ending('gate_open', 'progressive')],
+      'あいてない': [ending('gate_open', 'perfect_negative')],
+      'あいてた': [ending('gate_open', 'past_progressive')],
+      '着いてる': [ending('arrive', 'progressive')],
+      'つれなかった': [ending('catch', 'past_negative')],
+    },
+    predicates: {
+      send: predicate('send', 'sent', 'sent', 'sending', 'sends', object),
+      send_to: predicate('send', 'sent', 'sent', 'sending', 'sends', object,
+        argument('resident', ['に'], { prefix: 'to' })),
+      buy: predicate('buy', 'bought', 'bought', 'buying', 'buys', object),
+      bring: predicate('bring', 'brought', 'brought', 'bringing', 'brings', object),
+      sell: predicate('sell', 'sold', 'sold', 'selling', 'sells', object),
+      see_item: predicate('see', 'saw', 'seen', 'seeing', 'sees', object),
+      see_place: predicate('see', 'saw', 'seen', 'seeing', 'sees', argument('place', ['を'])),
+      bloom: predicate('bloom', 'bloomed', 'bloomed', 'blooming', 'blooms',
+        argument('item', ['が'], { asSubject: true })),
+      speak: predicate('speak', 'spoke', 'spoken', 'speaking', 'speaks'),
+      disconnect: {
+        ...predicate('get disconnected', 'got disconnected', 'got disconnected', 'getting disconnected', 'gets disconnected',
+          argument('connection', ['が'], { suppress: true })),
+        statementOnly: true,
+      },
+      sell_for: predicate('sell', 'sold', 'sold', 'selling', 'sells', object,
+        argument('price', ['で'], { prefix: 'for' })),
+      trade: predicate('trade', 'traded', 'traded', 'trading', 'trades', argument('trade', ['を'])),
+      go: predicate('go', 'went', 'gone', 'going', 'goes', argument('place', ['に'], { prefix: 'to' })),
+      gate_open: {
+        ...predicate('open', 'opened', 'opened', 'opening', 'opens', argument('item', ['が'], { asSubject: true })),
+        progressiveState: 'open',
+      },
+      arrive: {
+        ...predicate('arrive', 'arrived', 'arrived', 'arriving', 'arrives', argument('place', ['に'], { prefix: 'in' })),
+        progressiveResult: true,
+      },
+      catch: {
+        ...predicate('catch', 'caught', 'caught', 'catching', 'catches', argument('item', ['が', 'を'])),
+        aspectOverride: { past_negative: 'potential_past_negative' },
+      },
+    },
+    nouns: {
+      item: {
+        '手紙': { text: 'a letter', plural: 'letters', counters: ['通'] },
+        'おれんじ': { text: 'an orange', plural: 'oranges', counters: ['個'] },
+        'あみ': { text: 'a net' },
+        'かぶ': { text: 'turnips', singular: 'turnip', plural: 'turnips', counters: ['個'] },
+        'ばら': { text: 'a rose', plural: 'roses', counters: ['本'] },
+        'はな': { text: 'flowers', subjectPlural: true },
+        '改札': { text: 'the gate' },
+        '魚': { text: 'a fish' },
+        'はし': { text: 'chopsticks' },
+      },
+      resident: { '住民': { text: 'a villager' } },
+      place: { 'はし': { text: 'a bridge' }, '家': { text: 'home' }, '村': { text: 'the town' } },
+      connection: { '通信': { text: 'connection' } },
+    },
+    subjects: { 'わたし': { text: 'I', third: false, be: 'am' }, '彼': { text: 'he', third: true, be: 'is' } },
+    times: { '明日': 'tomorrow', 'いま': 'now' },
+    adverbs: { 'もう': 'already' },
+    colors: { '白い': 'white' },
+  };
+}
+
+test('composition combines independent lexemes, tense, counters, argument order and question mood', async () => {
+  const { encoded } = fixture(null, compositionFixture());
+  const server = transport(encoded);
+  const cacheStorage = new CacheStorage();
+  const client = new DictionaryClient(base, { fetch: server.fetch, cacheStorage });
+  for (const [input, expected, mode] of [
+    ['手紙を送った？', 'Did you send a letter?'],
+    ['手紙を送りましたか', 'Did you send a letter?'],
+    ['明日オレンジを買う', "I'll buy an orange tomorrow"],
+    ['明日オレンジを買う', 'I will buy an orange tomorrow', 'formal'],
+    ['あみ持ってきて', 'Please bring a net'],
+    ['住民に手紙を送った', 'I sent a letter to a villager'],
+    ['手紙を住民に送った', 'I sent a letter to a villager'],
+    ['いまカブ売ってる？', 'Are you selling turnips now?'],
+    ['白いバラを３本買った', 'I bought 3 white roses'],
+    ['３本の白いバラを買った', 'I bought 3 white roses'],
+    ['彼はもう手紙を送った', 'He already sent a letter'],
+    ['手紙を送らなかった', "I didn't send a letter"],
+    ['白いバラが咲いた', 'A white rose bloomed'],
+    ['はなが咲いてる', 'Flowers are blooming'],
+    ['話していい？', 'Can I speak?'],
+    ['リンゴを買った', 'I bought an apple'],
+    ['通信が落ちた', 'I got disconnected'],
+    ['カブを１ベルで売る', 'I sell turnips for 1 Bell'],
+    ['リンゴを交換した', 'I traded an apple'],
+    ['明日家に行く', "I'll go home tomorrow"],
+    ['家に行かなくていい？', "Is it okay if I don't go home?"],
+    ['カブを1個買った', 'I bought 1 turnip'],
+    ['改札があいてる', 'The gate is open'],
+    ['改札があいてない？', 'Is the gate not open?'],
+    ['改札があいてた', 'The gate was open'],
+    ['村に着いてる', 'I have arrived in the town'],
+    ['魚がつれなかった', "I couldn't catch a fish"],
+  ]) {
+    const result = await client.translate(input, 'ja-en', { mode });
+    assert.equal(result.text, expected, input);
+    assert.equal(result.segments[0].method, 'composition', input);
+  }
+  for (const input of ['はしを見た', '白いバラを3頭買った', '架空素材を送った', '手紙を送ったことについて未確認',
+    '通信が落ちた？', '明日家に行かない？']) {
+    const result = await client.translate(input);
+    assert.equal(result.text, input);
+    assert.equal(result.complete, false);
+  }
+  const restricted = await client.translate('明日オレンジを買う', 'ja-en', { mode: 'formal', maxChars: 28 });
+  assert.equal(restricted.text, "I'll buy an orange tomorrow");
+  assert.ok(restricted.alternatives.includes('I will buy an orange tomorrow'));
+  await client.saveOffline();
+  server.online = false;
+  const offline = new DictionaryClient(base, { fetch: server.fetch, cacheStorage });
+  assert.equal((await offline.translate('明日オレンジを買う')).text, "I'll buy an orange tomorrow");
+});
+
+test('English composition preserves phrasal senses, demonstratives and polarity', async () => {
+  const data = JSON.parse(await readFile(new URL('../data/hybrid/english-frames.json', import.meta.url), 'utf-8'));
+  const server = transport(fixture(null, null, data).encoded);
+  const cacheStorage = new CacheStorage();
+  const client = new DictionaryClient(base, { fetch: server.fetch, cacheStorage });
+  for (const [input, output, options] of [
+    ['Pick up the phone', '電話に出て'],
+    ['Pick the shells up', '貝がらを拾って'],
+    ['Could you pick me up?', '迎えに来てくれる？'],
+    ['Can you pick that apple up?', 'そのリンゴを拾ってくれる？'],
+    ["Don't drop the key", '鍵を落とさないで'],
+    ['I did not turn down the offer', '提案を断らなかった'],
+    ['Pick it up', 'それを拾って', { context: ['inventory'] }],
+  ]) {
+    const result = await client.translate(input, 'en-ja', options);
+    assert.equal(result.text, output, input);
+    assert.equal(result.segments[0].method, 'composition', input);
+  }
+  for (const input of ['Pick it up', 'Can you pick Apollo up?', "Couldn't you pick up the phone?"]) {
+    const result = await client.translate(input, 'en-ja');
+    assert.equal(result.text, input);
+    assert.equal(result.complete, false);
+  }
+  await client.saveOffline();
+  server.online = false;
+  const offline = new DictionaryClient(base, { fetch: server.fetch, cacheStorage });
+  assert.equal((await offline.translate('Can you pick that apple up?', 'en-ja')).text, 'そのリンゴを拾ってくれる？');
 });
 
 const generated = new URL('../docs/api/v1/manifest.json', import.meta.url);
@@ -281,5 +460,14 @@ test('current distribution integrates with the browser client', { skip: !hasGene
     assert.equal((await client.translate('写真とって', 'ja-en', { mode: 'literal' })).text, 'Take a photo');
     assert.equal((await client.translate('庭に草が生えた')).text, 'Grass grew in the garden');
     assert.equal((await client.translate('草生えた')).text, 'LOL');
+  }
+  if (Object.hasOwn(manifest.files, 'packs/grammar/composition.json')) {
+    assert.equal((await client.translate('手紙を送った？')).text, 'Did you send a letter?');
+    assert.equal((await client.translate('明日オレンジを買う')).text, "I'll buy an orange tomorrow");
+    assert.equal((await client.translate('白いバラを3本買った')).text, 'I bought 3 white roses');
+  }
+  if (Object.hasOwn(manifest.files, 'packs/grammar/english-frames.json')) {
+    assert.equal((await client.translate('Pick the shells up', 'en-ja')).text, '貝がらを拾って');
+    assert.equal((await client.translate('Can you pick that apple up?', 'en-ja')).text, 'そのリンゴを拾ってくれる？');
   }
 });

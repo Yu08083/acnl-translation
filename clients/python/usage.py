@@ -1,8 +1,13 @@
+import re
 from collections import defaultdict
 
 from client import capture_slots, template_parts
 from model import VARIABLE, fallback_mode
 from normalize import bucket, normalize
+
+
+def question_mark(text):
+    return bool(re.search(r"[?？][!?！？]*\s*$", text))
 
 
 class Usage:
@@ -52,8 +57,11 @@ class Usage:
 
     def rule(self, text, direction, mode, context, resolve, *, maximum_rules=240):
         normalized = normalize(text, direction.split("-")[0])
+        is_question = question_mark(text)
         for rule, pattern, parts in self.rules[direction][:maximum_rules]:
             if set(rule.get("block", ())) & set(context):
+                continue
+            if is_question != question_mark(pattern) and not pattern.endswith(("ますか", "ですか")):
                 continue
 
             def value(surface, slot_type):

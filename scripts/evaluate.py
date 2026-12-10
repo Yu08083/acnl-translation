@@ -23,11 +23,12 @@ def status(case, translation):
     return "mistranslated"
 
 
-def run(dictionary_path, cases):
+def run(dictionary_path, cases, resources=None):
     profiles = {}
     for profile in DEPTHS:
-        dictionary = HybridDictionary(dictionary_path, result_cache=0)
+        dictionary = HybridDictionary(dictionary_path, result_cache=0, resources=resources)
         groups, counts, timings = defaultdict(Counter), Counter(), []
+        intended, methods = defaultdict(Counter), Counter()
         used_cases = []
         for case in cases:
             begin = time.perf_counter_ns()
@@ -39,9 +40,12 @@ def run(dictionary_path, cases):
             verdict = status(case, result["text"])
             groups[case["group"]][verdict] += 1
             counts[verdict] += 1
+            intended["preserve" if case.get("preserve") else "translate"][verdict] += 1
+            methods[result["strategy"]] += 1
             if verdict != "correct":
                 used_cases.append({"id": case["id"], "method": result["strategy"], "text": result["text"], "status": verdict})
         profiles[profile] = {"counts": dict(counts), "groups": {key: dict(values) for key, values in groups.items()},
+                             "intended": {key: dict(values) for key, values in intended.items()}, "methods": dict(methods),
                              "medianMs": round(statistics.median(timings), 3), "maxMs": round(max(timings), 3), "mismatches": used_cases}
     return {"cases": len(cases), "method": "accepted-rendering match", "profiles": profiles}
 
@@ -49,7 +53,7 @@ def run(dictionary_path, cases):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--dictionary", type=Path, default=ROOT / "docs/api/v1")
-    parser.add_argument("--split", choices=("development", "tuning", "holdout", "short-chat"), default="holdout")
+    parser.add_argument("--split", choices=("development", "tuning", "holdout", "short-chat", "transfer-v1.2", "composition-probes-v1.2"), default="holdout")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     path = ROOT / "tests/evaluation" / f"{args.split}.jsonl"

@@ -1,0 +1,3961 @@
+{
+  "version": 1,
+  "nouns": {
+    "item": {
+      "手紙": {
+        "text": "a letter",
+        "plural": "letters",
+        "counters": [
+          "通",
+          "枚"
+        ]
+      },
+      "てがみ": {
+        "text": "a letter",
+        "plural": "letters",
+        "counters": [
+          "通",
+          "枚"
+        ]
+      },
+      "メッセージ": {
+        "text": "a message",
+        "plural": "messages",
+        "counters": [
+          "件"
+        ]
+      },
+      "プレゼント": {
+        "text": "a gift",
+        "plural": "gifts",
+        "counters": [
+          "個"
+        ]
+      },
+      "あみ": {
+        "text": "a net",
+        "plural": "nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "網": {
+        "text": "a net",
+        "plural": "nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "虫あみ": {
+        "text": "a net",
+        "plural": "nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "虫網": {
+        "text": "a net",
+        "plural": "nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "金のあみ": {
+        "text": "a golden net",
+        "plural": "golden nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "金の網": {
+        "text": "a golden net",
+        "plural": "golden nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "きんのあみ": {
+        "text": "a golden net",
+        "plural": "golden nets",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "つりざお": {
+        "text": "a fishing rod",
+        "plural": "fishing rods",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "釣り竿": {
+        "text": "a fishing rod",
+        "plural": "fishing rods",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "釣竿": {
+        "text": "a fishing rod",
+        "plural": "fishing rods",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "金のつりざお": {
+        "text": "a golden fishing rod",
+        "plural": "golden fishing rods",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "金の釣り竿": {
+        "text": "a golden fishing rod",
+        "plural": "golden fishing rods",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "じょうろ": {
+        "text": "a watering can",
+        "plural": "watering cans",
+        "counters": [
+          "個"
+        ]
+      },
+      "スコップ": {
+        "text": "a shovel",
+        "plural": "shovels",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "オノ": {
+        "text": "an axe",
+        "plural": "axes",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "おの": {
+        "text": "an axe",
+        "plural": "axes",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "斧": {
+        "text": "an axe",
+        "plural": "axes",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "ベル": {
+        "text": "Bells",
+        "plural": "Bells",
+        "counters": [
+          "ベル"
+        ]
+      },
+      "家具": {
+        "text": "furniture"
+      },
+      "かぐ": {
+        "text": "furniture"
+      },
+      "いす": {
+        "text": "a chair",
+        "plural": "chairs",
+        "counters": [
+          "脚",
+          "個"
+        ]
+      },
+      "イス": {
+        "text": "a chair",
+        "plural": "chairs",
+        "counters": [
+          "脚",
+          "個"
+        ]
+      },
+      "椅子": {
+        "text": "a chair",
+        "plural": "chairs",
+        "counters": [
+          "脚",
+          "個"
+        ]
+      },
+      "テーブル": {
+        "text": "a table",
+        "plural": "tables",
+        "counters": [
+          "台",
+          "個"
+        ]
+      },
+      "ランプ": {
+        "text": "a lamp",
+        "plural": "lamps",
+        "counters": [
+          "個"
+        ]
+      },
+      "ソファ": {
+        "text": "a sofa",
+        "plural": "sofas",
+        "counters": [
+          "台",
+          "個"
+        ]
+      },
+      "かさ": {
+        "text": "an umbrella",
+        "plural": "umbrellas",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "傘": {
+        "text": "an umbrella",
+        "plural": "umbrellas",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "木": {
+        "text": "a tree",
+        "plural": "trees",
+        "counters": [
+          "本"
+        ]
+      },
+      "き": {
+        "text": "a tree",
+        "plural": "trees",
+        "counters": [
+          "本"
+        ]
+      },
+      "石": {
+        "text": "a rock",
+        "plural": "rocks",
+        "counters": [
+          "個"
+        ]
+      },
+      "いし": {
+        "text": "a rock",
+        "plural": "rocks",
+        "counters": [
+          "個"
+        ]
+      },
+      "貝": {
+        "text": "a shell",
+        "plural": "shells",
+        "counters": [
+          "個"
+        ]
+      },
+      "貝殻": {
+        "text": "a shell",
+        "plural": "shells",
+        "counters": [
+          "個"
+        ]
+      },
+      "かいがら": {
+        "text": "a shell",
+        "plural": "shells",
+        "counters": [
+          "個"
+        ]
+      },
+      "化石": {
+        "text": "a fossil",
+        "plural": "fossils",
+        "counters": [
+          "個"
+        ]
+      },
+      "かせき": {
+        "text": "a fossil",
+        "plural": "fossils",
+        "counters": [
+          "個"
+        ]
+      },
+      "バラ": {
+        "text": "a rose",
+        "plural": "roses",
+        "counters": [
+          "本"
+        ]
+      },
+      "薔薇": {
+        "text": "a rose",
+        "plural": "roses",
+        "counters": [
+          "本"
+        ]
+      },
+      "チューリップ": {
+        "text": "a tulip",
+        "plural": "tulips",
+        "counters": [
+          "本"
+        ]
+      },
+      "ユリ": {
+        "text": "a lily",
+        "plural": "lilies",
+        "counters": [
+          "本"
+        ]
+      },
+      "百合": {
+        "text": "a lily",
+        "plural": "lilies",
+        "counters": [
+          "本"
+        ]
+      },
+      "コスモス": {
+        "text": "a cosmos flower",
+        "plural": "cosmos flowers",
+        "counters": [
+          "本"
+        ]
+      },
+      "花": {
+        "text": "a flower",
+        "plural": "flowers",
+        "counters": [
+          "本"
+        ]
+      },
+      "はな": {
+        "text": "a flower",
+        "plural": "flowers",
+        "counters": [
+          "本"
+        ]
+      },
+      "タネ": {
+        "text": "a seed",
+        "plural": "seeds",
+        "counters": [
+          "個"
+        ]
+      },
+      "種": {
+        "text": "a seed",
+        "plural": "seeds",
+        "counters": [
+          "個"
+        ]
+      },
+      "チケット": {
+        "text": "a ticket",
+        "plural": "tickets",
+        "counters": [
+          "枚"
+        ]
+      },
+      "バッグ": {
+        "text": "a bag",
+        "plural": "bags",
+        "counters": [
+          "個"
+        ]
+      },
+      "かばん": {
+        "text": "a bag",
+        "plural": "bags",
+        "counters": [
+          "個"
+        ]
+      },
+      "鞄": {
+        "text": "a bag",
+        "plural": "bags",
+        "counters": [
+          "個"
+        ]
+      },
+      "鍵": {
+        "text": "a key",
+        "plural": "keys",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "かぎ": {
+        "text": "a key",
+        "plural": "keys",
+        "counters": [
+          "本",
+          "個"
+        ]
+      }
+    },
+    "food": {
+      "リンゴ": {
+        "text": "an apple",
+        "plural": "apples",
+        "counters": [
+          "個"
+        ]
+      },
+      "林檎": {
+        "text": "an apple",
+        "plural": "apples",
+        "counters": [
+          "個"
+        ]
+      },
+      "オレンジ": {
+        "text": "an orange",
+        "plural": "oranges",
+        "counters": [
+          "個"
+        ]
+      },
+      "モモ": {
+        "text": "a peach",
+        "plural": "peaches",
+        "counters": [
+          "個"
+        ]
+      },
+      "桃": {
+        "text": "a peach",
+        "plural": "peaches",
+        "counters": [
+          "個"
+        ]
+      },
+      "ナシ": {
+        "text": "a pear",
+        "plural": "pears",
+        "counters": [
+          "個"
+        ]
+      },
+      "梨": {
+        "text": "a pear",
+        "plural": "pears",
+        "counters": [
+          "個"
+        ]
+      },
+      "さくらんぼ": {
+        "text": "a cherry",
+        "plural": "cherries",
+        "counters": [
+          "個"
+        ]
+      },
+      "バナナ": {
+        "text": "a banana",
+        "plural": "bananas",
+        "counters": [
+          "本",
+          "個"
+        ]
+      },
+      "カブ": {
+        "text": "turnips",
+        "plural": "turnips",
+        "counters": [
+          "個",
+          "本"
+        ],
+        "singular": "a turnip"
+      },
+      "蕪": {
+        "text": "turnips",
+        "plural": "turnips",
+        "counters": [
+          "個",
+          "本"
+        ],
+        "singular": "a turnip"
+      },
+      "おいしいリンゴ": {
+        "text": "a perfect apple",
+        "plural": "perfect apples",
+        "counters": [
+          "個"
+        ]
+      },
+      "果物": {
+        "text": "fruit"
+      },
+      "フルーツ": {
+        "text": "fruit"
+      },
+      "パン": {
+        "text": "some bread"
+      },
+      "ケーキ": {
+        "text": "a cake",
+        "plural": "cakes",
+        "counters": [
+          "個"
+        ]
+      },
+      "アイス": {
+        "text": "ice cream"
+      },
+      "おにぎり": {
+        "text": "a rice ball",
+        "plural": "rice balls",
+        "counters": [
+          "個"
+        ]
+      },
+      "サンドイッチ": {
+        "text": "a sandwich",
+        "plural": "sandwiches",
+        "counters": [
+          "個"
+        ]
+      },
+      "ラーメン": {
+        "text": "ramen"
+      },
+      "カレー": {
+        "text": "curry"
+      },
+      "たこ焼き": {
+        "text": "takoyaki"
+      },
+      "お菓子": {
+        "text": "a snack",
+        "plural": "snacks",
+        "counters": [
+          "個"
+        ]
+      },
+      "おかし": {
+        "text": "a snack",
+        "plural": "snacks",
+        "counters": [
+          "個"
+        ]
+      },
+      "魚": {
+        "text": "a fish",
+        "plural": "fish",
+        "counters": [
+          "匹"
+        ]
+      },
+      "さかな": {
+        "text": "a fish",
+        "plural": "fish",
+        "counters": [
+          "匹"
+        ]
+      },
+      "お昼ご飯": {
+        "text": "lunch"
+      },
+      "おひるごはん": {
+        "text": "lunch"
+      },
+      "昼ごはん": {
+        "text": "lunch"
+      },
+      "夕ご飯": {
+        "text": "dinner"
+      },
+      "晩ごはん": {
+        "text": "dinner"
+      },
+      "夕飯": {
+        "text": "dinner"
+      }
+    },
+    "drink": {
+      "水": {
+        "text": "some water"
+      },
+      "みず": {
+        "text": "some water"
+      },
+      "お茶": {
+        "text": "some tea"
+      },
+      "おちゃ": {
+        "text": "some tea"
+      },
+      "コーヒー": {
+        "text": "some coffee"
+      },
+      "ジュース": {
+        "text": "some juice"
+      }
+    },
+    "fish": {
+      "魚": {
+        "text": "a fish",
+        "plural": "fish",
+        "counters": [
+          "匹"
+        ]
+      },
+      "さかな": {
+        "text": "a fish",
+        "plural": "fish",
+        "counters": [
+          "匹"
+        ]
+      },
+      "シーラカンス": {
+        "text": "a coelacanth",
+        "plural": "coelacanths",
+        "counters": [
+          "匹"
+        ]
+      },
+      "スズキ": {
+        "text": "a sea bass",
+        "plural": "sea bass",
+        "counters": [
+          "匹"
+        ]
+      },
+      "タイ": {
+        "text": "a red snapper",
+        "plural": "red snappers",
+        "counters": [
+          "匹"
+        ]
+      },
+      "マグロ": {
+        "text": "a tuna",
+        "plural": "tuna",
+        "counters": [
+          "匹"
+        ]
+      },
+      "フナ": {
+        "text": "a crucian carp",
+        "plural": "crucian carp",
+        "counters": [
+          "匹"
+        ]
+      },
+      "ブラックバス": {
+        "text": "a black bass",
+        "plural": "black bass",
+        "counters": [
+          "匹"
+        ]
+      },
+      "金魚": {
+        "text": "a goldfish",
+        "plural": "goldfish",
+        "counters": [
+          "匹"
+        ]
+      },
+      "きんぎょ": {
+        "text": "a goldfish",
+        "plural": "goldfish",
+        "counters": [
+          "匹"
+        ]
+      },
+      "イカ": {
+        "text": "a squid",
+        "plural": "squid",
+        "counters": [
+          "匹"
+        ]
+      },
+      "マンボウ": {
+        "text": "an ocean sunfish",
+        "plural": "ocean sunfish",
+        "counters": [
+          "匹"
+        ]
+      }
+    },
+    "creature": {
+      "虫": {
+        "text": "a bug",
+        "plural": "bugs",
+        "counters": [
+          "匹"
+        ]
+      },
+      "むし": {
+        "text": "a bug",
+        "plural": "bugs",
+        "counters": [
+          "匹"
+        ]
+      },
+      "カブトムシ": {
+        "text": "a horned dynastid",
+        "plural": "horned dynastids",
+        "counters": [
+          "匹"
+        ]
+      },
+      "チョウ": {
+        "text": "a butterfly",
+        "plural": "butterflies",
+        "counters": [
+          "匹"
+        ]
+      },
+      "蝶": {
+        "text": "a butterfly",
+        "plural": "butterflies",
+        "counters": [
+          "匹"
+        ]
+      },
+      "タランチュラ": {
+        "text": "a tarantula",
+        "plural": "tarantulas",
+        "counters": [
+          "匹"
+        ]
+      }
+    },
+    "place": {
+      "島": {
+        "text": "the island"
+      },
+      "しま": {
+        "text": "the island"
+      },
+      "村": {
+        "text": "the town"
+      },
+      "むら": {
+        "text": "the town"
+      },
+      "博物館": {
+        "text": "the museum"
+      },
+      "はくぶつかん": {
+        "text": "the museum"
+      },
+      "駅": {
+        "text": "the station"
+      },
+      "えき": {
+        "text": "the station"
+      },
+      "商店街": {
+        "text": "Main Street"
+      },
+      "しょうてんがい": {
+        "text": "Main Street"
+      },
+      "橋": {
+        "text": "the bridge"
+      },
+      "はし": {
+        "text": "the bridge"
+      },
+      "海": {
+        "text": "the sea"
+      },
+      "うみ": {
+        "text": "the sea"
+      },
+      "海辺": {
+        "text": "the beach"
+      },
+      "浜辺": {
+        "text": "the beach"
+      },
+      "はまべ": {
+        "text": "the beach"
+      },
+      "公園": {
+        "text": "the park"
+      },
+      "こうえん": {
+        "text": "the park"
+      },
+      "広場": {
+        "text": "the plaza"
+      },
+      "ひろば": {
+        "text": "the plaza"
+      },
+      "家": {
+        "text": "home"
+      },
+      "いえ": {
+        "text": "home"
+      },
+      "役場": {
+        "text": "the town hall"
+      },
+      "やくば": {
+        "text": "the town hall"
+      },
+      "交番": {
+        "text": "the police station"
+      },
+      "こうばん": {
+        "text": "the police station"
+      },
+      "庭": {
+        "text": "the garden"
+      },
+      "にわ": {
+        "text": "the garden"
+      },
+      "店": {
+        "text": "the shop"
+      },
+      "みせ": {
+        "text": "the shop"
+      },
+      "お店": {
+        "text": "the shop"
+      },
+      "おみせ": {
+        "text": "the shop"
+      },
+      "コンビニ": {
+        "text": "the convenience store"
+      },
+      "学校": {
+        "text": "school"
+      },
+      "がっこう": {
+        "text": "school"
+      },
+      "Rパーカーズ": {
+        "text": "Re-Tail"
+      },
+      "アールパーカーズ": {
+        "text": "Re-Tail"
+      },
+      "まめつぶ商店": {
+        "text": "Nookling Junction"
+      },
+      "まめつぶのお店": {
+        "text": "Nookling Junction"
+      },
+      "郵便局": {
+        "text": "the post office"
+      },
+      "ゆうびんきょく": {
+        "text": "the post office"
+      },
+      "キャンプ場": {
+        "text": "the campground"
+      },
+      "滝": {
+        "text": "the waterfall"
+      },
+      "たき": {
+        "text": "the waterfall"
+      },
+      "坂": {
+        "text": "the slope"
+      },
+      "さか": {
+        "text": "the slope"
+      },
+      "川": {
+        "text": "the river"
+      },
+      "かわ": {
+        "text": "the river"
+      }
+    },
+    "person": {
+      "友達": {
+        "text": "a friend"
+      },
+      "ともだち": {
+        "text": "a friend"
+      },
+      "友だち": {
+        "text": "a friend"
+      },
+      "フレンド": {
+        "text": "a friend"
+      },
+      "住民": {
+        "text": "a villager",
+        "plural": "villagers",
+        "counters": [
+          "人"
+        ]
+      },
+      "じゅうみん": {
+        "text": "a villager",
+        "plural": "villagers",
+        "counters": [
+          "人"
+        ]
+      },
+      "家族": {
+        "text": "family"
+      },
+      "かぞく": {
+        "text": "my family"
+      },
+      "弟": {
+        "text": "a younger brother"
+      },
+      "おとうと": {
+        "text": "a younger brother"
+      },
+      "妹": {
+        "text": "a younger sister"
+      },
+      "いもうと": {
+        "text": "a younger sister"
+      },
+      "母": {
+        "text": "Mom"
+      },
+      "お母さん": {
+        "text": "Mom"
+      },
+      "おかあさん": {
+        "text": "Mom"
+      },
+      "父": {
+        "text": "Dad"
+      },
+      "お父さん": {
+        "text": "Dad"
+      },
+      "おとうさん": {
+        "text": "Dad"
+      },
+      "みんな": {
+        "text": "everyone"
+      },
+      "皆": {
+        "text": "everyone"
+      },
+      "しずえ": {
+        "text": "Isabelle"
+      },
+      "ケント": {
+        "text": "Digby"
+      },
+      "ゆめみ": {
+        "text": "Luna"
+      },
+      "リサ": {
+        "text": "Reese"
+      },
+      "カイゾー": {
+        "text": "Cyrus"
+      },
+      "カッペイ": {
+        "text": "Kapp'n"
+      },
+      "たぬきち": {
+        "text": "Tom Nook"
+      }
+    },
+    "clothing": {
+      "ワンピース": {
+        "text": "a dress",
+        "plural": "dresses",
+        "counters": [
+          "着"
+        ]
+      },
+      "服": {
+        "text": "some clothes"
+      },
+      "ふく": {
+        "text": "some clothes"
+      },
+      "ぼうし": {
+        "text": "a hat",
+        "plural": "hats",
+        "counters": [
+          "個"
+        ]
+      },
+      "帽子": {
+        "text": "a hat",
+        "plural": "hats",
+        "counters": [
+          "個"
+        ]
+      },
+      "パーカー": {
+        "text": "a hoodie",
+        "plural": "hoodies",
+        "counters": [
+          "着"
+        ]
+      },
+      "上着": {
+        "text": "a jacket",
+        "plural": "jackets",
+        "counters": [
+          "着"
+        ]
+      },
+      "うわぎ": {
+        "text": "a jacket",
+        "plural": "jackets",
+        "counters": [
+          "着"
+        ]
+      },
+      "制服": {
+        "text": "a uniform",
+        "plural": "uniforms",
+        "counters": [
+          "着"
+        ]
+      },
+      "せいふく": {
+        "text": "a uniform",
+        "plural": "uniforms",
+        "counters": [
+          "着"
+        ]
+      },
+      "くつ": {
+        "text": "shoes",
+        "plural": "pairs of shoes",
+        "counters": [
+          "足"
+        ]
+      },
+      "靴": {
+        "text": "shoes",
+        "plural": "pairs of shoes",
+        "counters": [
+          "足"
+        ]
+      },
+      "シューズ": {
+        "text": "shoes",
+        "plural": "pairs of shoes",
+        "counters": [
+          "足"
+        ]
+      },
+      "セーター": {
+        "text": "a sweater",
+        "plural": "sweaters",
+        "counters": [
+          "着"
+        ]
+      },
+      "浴衣": {
+        "text": "a yukata",
+        "plural": "yukata",
+        "counters": [
+          "着"
+        ]
+      },
+      "ゆかた": {
+        "text": "a yukata",
+        "plural": "yukata",
+        "counters": [
+          "着"
+        ]
+      },
+      "メガネ": {
+        "text": "glasses",
+        "plural": "pairs of glasses",
+        "counters": [
+          "本"
+        ]
+      },
+      "眼鏡": {
+        "text": "glasses",
+        "plural": "pairs of glasses",
+        "counters": [
+          "本"
+        ]
+      }
+    },
+    "software": {
+      "ソフト": {
+        "text": "the software"
+      },
+      "アプリ": {
+        "text": "the app"
+      },
+      "ゲーム": {
+        "text": "the game"
+      },
+      "サーバー": {
+        "text": "the server"
+      }
+    },
+    "connection": {
+      "通信": {
+        "text": "the connection"
+      },
+      "つうしん": {
+        "text": "the connection"
+      },
+      "回線": {
+        "text": "the connection"
+      },
+      "かいせん": {
+        "text": "the connection"
+      },
+      "ネット": {
+        "text": "the connection"
+      }
+    },
+    "exam": {
+      "試験": {
+        "text": "the exam"
+      },
+      "しけん": {
+        "text": "the exam"
+      },
+      "テスト": {
+        "text": "the test"
+      },
+      "入試": {
+        "text": "the entrance exam"
+      },
+      "にゅうし": {
+        "text": "the entrance exam"
+      },
+      "面接": {
+        "text": "the interview"
+      },
+      "めんせつ": {
+        "text": "the interview"
+      },
+      "検定": {
+        "text": "the qualification exam"
+      },
+      "けんてい": {
+        "text": "the qualification exam"
+      },
+      "オーディション": {
+        "text": "the audition"
+      }
+    },
+    "height": {
+      "崖": {
+        "text": "the cliff"
+      },
+      "がけ": {
+        "text": "the cliff"
+      },
+      "屋根": {
+        "text": "the roof"
+      },
+      "やね": {
+        "text": "the roof"
+      },
+      "棚": {
+        "text": "the shelf"
+      },
+      "たな": {
+        "text": "the shelf"
+      },
+      "机": {
+        "text": "the desk"
+      },
+      "つくえ": {
+        "text": "the desk"
+      }
+    },
+    "camera": {
+      "写真": {
+        "text": "a photo",
+        "plural": "photos",
+        "counters": [
+          "枚"
+        ]
+      },
+      "しゃしん": {
+        "text": "a photo",
+        "plural": "photos",
+        "counters": [
+          "枚"
+        ]
+      },
+      "スクショ": {
+        "text": "a screenshot",
+        "plural": "screenshots",
+        "counters": [
+          "枚"
+        ]
+      },
+      "動画": {
+        "text": "a video",
+        "plural": "videos",
+        "counters": [
+          "本"
+        ]
+      },
+      "どうが": {
+        "text": "a video",
+        "plural": "videos",
+        "counters": [
+          "本"
+        ]
+      }
+    },
+    "reservation": {
+      "席": {
+        "text": "a seat",
+        "plural": "seats",
+        "counters": [
+          "席"
+        ]
+      },
+      "せき": {
+        "text": "a seat",
+        "plural": "seats",
+        "counters": [
+          "席"
+        ]
+      },
+      "窓側の席": {
+        "text": "a window seat"
+      },
+      "まどがわのせき": {
+        "text": "a window seat"
+      },
+      "ホテル": {
+        "text": "a hotel room"
+      },
+      "部屋": {
+        "text": "a room"
+      },
+      "へや": {
+        "text": "a room"
+      }
+    },
+    "removable": {
+      "リボン": {
+        "text": "the ribbon"
+      },
+      "手袋": {
+        "text": "the gloves",
+        "subjectPlural": true
+      },
+      "てぶくろ": {
+        "text": "the gloves",
+        "subjectPlural": true
+      },
+      "電池": {
+        "text": "the batteries"
+      },
+      "でんち": {
+        "text": "the batteries"
+      }
+    },
+    "openable": {
+      "改札": {
+        "text": "the gate"
+      },
+      "かいさつ": {
+        "text": "the gate"
+      },
+      "ゲート": {
+        "text": "the gate"
+      },
+      "ドア": {
+        "text": "the door"
+      },
+      "扉": {
+        "text": "the door"
+      },
+      "とびら": {
+        "text": "the door"
+      },
+      "窓": {
+        "text": "the window"
+      },
+      "まど": {
+        "text": "the window"
+      },
+      "店": {
+        "text": "the shop"
+      },
+      "みせ": {
+        "text": "the shop"
+      },
+      "箱": {
+        "text": "the box"
+      },
+      "はこ": {
+        "text": "the box"
+      }
+    },
+    "door": {
+      "ドア": {
+        "text": "the door"
+      },
+      "扉": {
+        "text": "the door"
+      },
+      "とびら": {
+        "text": "the door"
+      },
+      "玄関": {
+        "text": "the front door"
+      },
+      "げんかん": {
+        "text": "the front door"
+      }
+    },
+    "lock": {
+      "鍵": {
+        "text": "a lock"
+      },
+      "かぎ": {
+        "text": "a lock"
+      }
+    },
+    "phone": {
+      "電話": {
+        "text": "a call"
+      },
+      "でんわ": {
+        "text": "a call"
+      }
+    },
+    "readable": {
+      "本": {
+        "text": "a book",
+        "plural": "books",
+        "counters": [
+          "冊"
+        ]
+      },
+      "ほん": {
+        "text": "a book",
+        "plural": "books",
+        "counters": [
+          "冊"
+        ]
+      },
+      "手紙": {
+        "text": "a letter",
+        "plural": "letters",
+        "counters": [
+          "通"
+        ]
+      },
+      "てがみ": {
+        "text": "a letter",
+        "plural": "letters",
+        "counters": [
+          "通"
+        ]
+      }
+    },
+    "device": {
+      "時計": {
+        "text": "the clock"
+      },
+      "とけい": {
+        "text": "the clock"
+      },
+      "カメラ": {
+        "text": "the camera"
+      },
+      "パソコン": {
+        "text": "the computer"
+      },
+      "PC": {
+        "text": "the computer"
+      },
+      "ゲーム機": {
+        "text": "the console"
+      }
+    },
+    "visible": {
+      "星": {
+        "text": "a star",
+        "plural": "stars",
+        "counters": [
+          "個"
+        ]
+      },
+      "ほし": {
+        "text": "a star",
+        "plural": "stars",
+        "counters": [
+          "個"
+        ]
+      },
+      "花火": {
+        "text": "the fireworks"
+      },
+      "はなび": {
+        "text": "the fireworks"
+      },
+      "虹": {
+        "text": "a rainbow"
+      },
+      "にじ": {
+        "text": "a rainbow"
+      },
+      "花": {
+        "text": "a flower"
+      },
+      "はな": {
+        "text": "a flower"
+      }
+    },
+    "viewing": {
+      "映画": {
+        "text": "a movie",
+        "plural": "movies",
+        "counters": [
+          "本"
+        ]
+      },
+      "えいが": {
+        "text": "a movie",
+        "plural": "movies",
+        "counters": [
+          "本"
+        ]
+      },
+      "テレビ": {
+        "text": "TV"
+      },
+      "アニメ": {
+        "text": "anime"
+      },
+      "動画": {
+        "text": "a video",
+        "plural": "videos",
+        "counters": [
+          "本"
+        ]
+      },
+      "どうが": {
+        "text": "a video",
+        "plural": "videos",
+        "counters": [
+          "本"
+        ]
+      }
+    },
+    "rain": {
+      "雨": {
+        "text": "it"
+      },
+      "あめ": {
+        "text": "it"
+      }
+    },
+    "snow": {
+      "雪": {
+        "text": "it"
+      },
+      "ゆき": {
+        "text": "it"
+      }
+    },
+    "ringable": {
+      "電話": {
+        "text": "the phone"
+      },
+      "でんわ": {
+        "text": "the phone"
+      },
+      "ベル": {
+        "text": "the bell"
+      }
+    },
+    "growing": {
+      "草": {
+        "text": "grass"
+      },
+      "くさ": {
+        "text": "grass"
+      },
+      "雑草": {
+        "text": "weeds",
+        "subjectPlural": true
+      },
+      "ざっそう": {
+        "text": "weeds",
+        "subjectPlural": true
+      },
+      "花": {
+        "text": "flowers",
+        "subjectPlural": true
+      },
+      "はな": {
+        "text": "flowers",
+        "subjectPlural": true
+      }
+    },
+    "game": {
+      "マイクラ": {
+        "text": "Minecraft"
+      },
+      "Minecraft": {
+        "text": "Minecraft"
+      },
+      "スプラ": {
+        "text": "Splatoon"
+      },
+      "スプラトゥーン": {
+        "text": "Splatoon"
+      },
+      "マリカ": {
+        "text": "Mario Kart"
+      },
+      "とび森": {
+        "text": "Animal Crossing: New Leaf"
+      },
+      "とびもり": {
+        "text": "Animal Crossing: New Leaf"
+      }
+    }
+  },
+  "subjects": {
+    "私": {
+      "text": "I",
+      "third": false,
+      "be": "am"
+    },
+    "わたし": {
+      "text": "I",
+      "third": false,
+      "be": "am"
+    },
+    "ぼく": {
+      "text": "I",
+      "third": false,
+      "be": "am"
+    },
+    "僕": {
+      "text": "I",
+      "third": false,
+      "be": "am"
+    },
+    "俺": {
+      "text": "I",
+      "third": false,
+      "be": "am"
+    },
+    "おれ": {
+      "text": "I",
+      "third": false,
+      "be": "am"
+    },
+    "あなた": {
+      "text": "you",
+      "third": false,
+      "be": "are"
+    },
+    "きみ": {
+      "text": "you",
+      "third": false,
+      "be": "are"
+    },
+    "君": {
+      "text": "you",
+      "third": false,
+      "be": "are"
+    },
+    "彼": {
+      "text": "he",
+      "third": true,
+      "be": "is"
+    },
+    "かれ": {
+      "text": "he",
+      "third": true,
+      "be": "is"
+    },
+    "彼女": {
+      "text": "she",
+      "third": true,
+      "be": "is"
+    },
+    "かのじょ": {
+      "text": "she",
+      "third": true,
+      "be": "is"
+    },
+    "私たち": {
+      "text": "we",
+      "third": false,
+      "be": "are"
+    },
+    "わたしたち": {
+      "text": "we",
+      "third": false,
+      "be": "are"
+    },
+    "僕たち": {
+      "text": "we",
+      "third": false,
+      "be": "are"
+    },
+    "ぼくたち": {
+      "text": "we",
+      "third": false,
+      "be": "are"
+    }
+  },
+  "times": {
+    "今すぐ": "right now",
+    "いますぐ": "right now",
+    "今から": "now",
+    "いまから": "now",
+    "いま": "now",
+    "今": "now",
+    "今日": "today",
+    "きょう": "today",
+    "明日": "tomorrow",
+    "あした": "tomorrow",
+    "明後日": "the day after tomorrow",
+    "あさって": "the day after tomorrow",
+    "昨日": "yesterday",
+    "きのう": "yesterday",
+    "今夜": "tonight",
+    "こんや": "tonight",
+    "今晩": "tonight",
+    "こんばん": "tonight",
+    "午後": "this afternoon",
+    "ごご": "this afternoon",
+    "今朝": "this morning",
+    "けさ": "this morning",
+    "後で": "later",
+    "あとで": "later",
+    "さっき": "earlier",
+    "先ほど": "earlier",
+    "さきほど": "earlier",
+    "来週": "next week",
+    "らいしゅう": "next week",
+    "来月": "next month",
+    "らいげつ": "next month",
+    "週末": "this weekend",
+    "しゅうまつ": "this weekend"
+  },
+  "adverbs": {
+    "まだ": "still",
+    "また": "again",
+    "もう": "already",
+    "ちょうど": "just",
+    "先に": "first",
+    "さきに": "first",
+    "一緒に": "together",
+    "いっしょに": "together",
+    "全部": "all",
+    "ぜんぶ": "all",
+    "すぐ": "right away"
+  },
+  "colors": {
+    "青い": "blue",
+    "あおい": "blue",
+    "青の": "blue",
+    "あおの": "blue",
+    "赤い": "red",
+    "あかい": "red",
+    "赤の": "red",
+    "あかの": "red",
+    "白い": "white",
+    "しろい": "white",
+    "白の": "white",
+    "しろの": "white",
+    "黒い": "black",
+    "くろい": "black",
+    "黒の": "black",
+    "くろの": "black",
+    "黄色い": "yellow",
+    "きいろい": "yellow",
+    "黄色の": "yellow",
+    "きいろの": "yellow",
+    "ピンクの": "pink",
+    "紫の": "purple",
+    "むらさきの": "purple",
+    "緑の": "green",
+    "みどりの": "green",
+    "金色の": "golden",
+    "きんいろの": "golden"
+  },
+  "verbs": [
+    {
+      "ja": "買う",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "buy",
+          "english": {
+            "base": "buy",
+            "past": "bought",
+            "participle": "bought",
+            "progressive": "buying",
+            "third": "buys"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "buy-price",
+          "english": {
+            "base": "buy",
+            "past": "bought",
+            "participle": "bought",
+            "progressive": "buying",
+            "third": "buys"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ]
+            },
+            {
+              "kind": "price",
+              "particles": [
+                "で"
+              ],
+              "prefix": "for"
+            }
+          ]
+        },
+        {
+          "id": "buy-store",
+          "english": {
+            "base": "buy",
+            "past": "bought",
+            "participle": "bought",
+            "progressive": "buying",
+            "third": "buys"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "で"
+              ],
+              "prefix": "at",
+              "order": 1
+            },
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "かう"
+        }
+      ]
+    },
+    {
+      "ja": "売る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "sell",
+          "english": {
+            "base": "sell",
+            "past": "sold",
+            "participle": "sold",
+            "progressive": "selling",
+            "third": "sells"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "sell-price",
+          "english": {
+            "base": "sell",
+            "past": "sold",
+            "participle": "sold",
+            "progressive": "selling",
+            "third": "sells"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ]
+            },
+            {
+              "kind": "price",
+              "particles": [
+                "で"
+              ],
+              "prefix": "for"
+            }
+          ]
+        },
+        {
+          "id": "sell-store",
+          "english": {
+            "base": "sell",
+            "past": "sold",
+            "participle": "sold",
+            "progressive": "selling",
+            "third": "sells"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "で"
+              ],
+              "prefix": "at",
+              "order": 1
+            },
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "うる"
+        }
+      ]
+    },
+    {
+      "ja": "飲む",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "drink",
+          "english": {
+            "base": "drink",
+            "past": "drank",
+            "participle": "drunk",
+            "progressive": "drinking",
+            "third": "drinks"
+          },
+          "arguments": [
+            {
+              "kind": "drink",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "のむ"
+        }
+      ]
+    },
+    {
+      "ja": "食べる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "eat",
+          "english": {
+            "base": "eat",
+            "past": "ate",
+            "participle": "eaten",
+            "progressive": "eating",
+            "third": "eats"
+          },
+          "arguments": [
+            {
+              "kind": "food",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "たべる"
+        }
+      ]
+    },
+    {
+      "ja": "見かける",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "spot",
+          "english": {
+            "base": "see",
+            "past": "saw",
+            "participle": "seen",
+            "progressive": "seeing",
+            "third": "sees"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "みかける"
+        }
+      ]
+    },
+    {
+      "ja": "着る",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "wear",
+          "english": {
+            "base": "wear",
+            "past": "wore",
+            "participle": "worn",
+            "progressive": "wearing",
+            "third": "wears"
+          },
+          "arguments": [
+            {
+              "kind": "clothing",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "きる"
+        }
+      ]
+    },
+    {
+      "ja": "読む",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "read",
+          "english": {
+            "base": "read",
+            "past": "read",
+            "participle": "read",
+            "progressive": "reading",
+            "third": "reads"
+          },
+          "arguments": [
+            {
+              "kind": "readable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "よむ"
+        }
+      ]
+    },
+    {
+      "ja": "やる",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "play-game",
+          "english": {
+            "base": "play",
+            "past": "played",
+            "participle": "played",
+            "progressive": "playing",
+            "third": "plays"
+          },
+          "arguments": [
+            {
+              "kind": "game",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "釣る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "fish-catch",
+          "english": {
+            "base": "catch",
+            "past": "caught",
+            "participle": "caught",
+            "progressive": "catching",
+            "third": "catches"
+          },
+          "arguments": [
+            {
+              "kind": "fish",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "つる"
+        }
+      ]
+    },
+    {
+      "ja": "捕まえる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "catch-creature",
+          "english": {
+            "base": "catch",
+            "past": "caught",
+            "participle": "caught",
+            "progressive": "catching",
+            "third": "catches"
+          },
+          "arguments": [
+            {
+              "kind": "creature",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "つかまえる"
+        }
+      ]
+    },
+    {
+      "ja": "拾う",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "pick-up",
+          "english": {
+            "base": "pick up",
+            "past": "picked up",
+            "participle": "picked up",
+            "progressive": "picking up",
+            "third": "picks up"
+          },
+          "arguments": [
+            {
+              "kind": "pickable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "ひろう"
+        }
+      ]
+    },
+    {
+      "ja": "落とす",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "drop",
+          "english": {
+            "base": "drop",
+            "past": "dropped",
+            "participle": "dropped",
+            "progressive": "dropping",
+            "third": "drops"
+          },
+          "arguments": [
+            {
+              "kind": "pickable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "おとす"
+        }
+      ]
+    },
+    {
+      "ja": "撮る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "capture",
+          "english": {
+            "base": "take",
+            "past": "took",
+            "participle": "taken",
+            "progressive": "taking",
+            "third": "takes"
+          },
+          "arguments": [
+            {
+              "kind": "camera",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "とる"
+        }
+      ]
+    },
+    {
+      "ja": "開ける",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "open",
+          "english": {
+            "base": "open",
+            "past": "opened",
+            "participle": "opened",
+            "progressive": "opening",
+            "third": "opens"
+          },
+          "arguments": [
+            {
+              "kind": "openable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "あける"
+        }
+      ]
+    },
+    {
+      "ja": "閉める",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "close",
+          "english": {
+            "base": "close",
+            "past": "closed",
+            "participle": "closed",
+            "progressive": "closing",
+            "third": "closes"
+          },
+          "arguments": [
+            {
+              "kind": "openable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "しめる"
+        }
+      ]
+    },
+    {
+      "ja": "探す",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "look-for",
+          "english": {
+            "base": "look for",
+            "past": "looked for",
+            "participle": "looked for",
+            "progressive": "looking for",
+            "third": "looks for"
+          },
+          "arguments": [
+            {
+              "kind": "pickable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "さがす"
+        }
+      ]
+    },
+    {
+      "ja": "見つける",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "find",
+          "english": {
+            "base": "find",
+            "past": "found",
+            "participle": "found",
+            "progressive": "finding",
+            "third": "finds"
+          },
+          "arguments": [
+            {
+              "kind": "pickable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "みつける"
+        }
+      ]
+    },
+    {
+      "ja": "なくす",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "lose",
+          "english": {
+            "base": "lose",
+            "past": "lost",
+            "participle": "lost",
+            "progressive": "losing",
+            "third": "loses"
+          },
+          "arguments": [
+            {
+              "kind": "pickable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "借りる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "borrow",
+          "english": {
+            "base": "borrow",
+            "past": "borrowed",
+            "participle": "borrowed",
+            "progressive": "borrowing",
+            "third": "borrows"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "かりる"
+        }
+      ]
+    },
+    {
+      "ja": "返す",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "return",
+          "english": {
+            "base": "return",
+            "past": "returned",
+            "participle": "returned",
+            "progressive": "returning",
+            "third": "returns"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "かえす"
+        }
+      ]
+    },
+    {
+      "ja": "直す",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "fix",
+          "english": {
+            "base": "fix",
+            "past": "fixed",
+            "participle": "fixed",
+            "progressive": "fixing",
+            "third": "fixes"
+          },
+          "arguments": [
+            {
+              "kind": "device",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "なおす"
+        }
+      ]
+    },
+    {
+      "ja": "送る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "send",
+          "english": {
+            "base": "send",
+            "past": "sent",
+            "participle": "sent",
+            "progressive": "sending",
+            "third": "sends"
+          },
+          "arguments": [
+            {
+              "kind": "sendable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "send-recipient",
+          "english": {
+            "base": "send",
+            "past": "sent",
+            "participle": "sent",
+            "progressive": "sending",
+            "third": "sends"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "prefix": "to",
+              "order": 1
+            },
+            {
+              "kind": "sendable",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        },
+        {
+          "id": "send-reordered",
+          "english": {
+            "base": "send",
+            "past": "sent",
+            "participle": "sent",
+            "progressive": "sending",
+            "third": "sends"
+          },
+          "arguments": [
+            {
+              "kind": "sendable",
+              "particles": [
+                "を"
+              ]
+            },
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "prefix": "to"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "おくる"
+        }
+      ]
+    },
+    {
+      "ja": "渡す",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "hand",
+          "english": {
+            "base": "hand",
+            "past": "handed",
+            "participle": "handed",
+            "progressive": "handing",
+            "third": "hands"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "hand-recipient",
+          "english": {
+            "base": "hand",
+            "past": "handed",
+            "participle": "handed",
+            "progressive": "handing",
+            "third": "hands"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "prefix": "to",
+              "order": 1
+            },
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        },
+        {
+          "id": "hand-reordered",
+          "english": {
+            "base": "hand",
+            "past": "handed",
+            "participle": "handed",
+            "progressive": "handing",
+            "third": "hands"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ]
+            },
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "prefix": "to"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "わたす"
+        }
+      ]
+    },
+    {
+      "ja": "あげる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "give",
+          "english": {
+            "base": "give",
+            "past": "gave",
+            "participle": "given",
+            "progressive": "giving",
+            "third": "gives"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "give-recipient",
+          "english": {
+            "base": "give",
+            "past": "gave",
+            "participle": "given",
+            "progressive": "giving",
+            "third": "gives"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "prefix": "to",
+              "order": 1
+            },
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        },
+        {
+          "id": "give-reordered",
+          "english": {
+            "base": "give",
+            "past": "gave",
+            "participle": "given",
+            "progressive": "giving",
+            "third": "gives"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ]
+            },
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "prefix": "to"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "見る",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "watch",
+          "english": {
+            "base": "watch",
+            "past": "watched",
+            "participle": "watched",
+            "progressive": "watching",
+            "third": "watches"
+          },
+          "arguments": [
+            {
+              "kind": "viewing",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "see",
+          "english": {
+            "base": "see",
+            "past": "saw",
+            "participle": "seen",
+            "progressive": "seeing",
+            "third": "sees"
+          },
+          "arguments": [
+            {
+              "kind": "visible",
+              "particles": [
+                "を",
+                "が"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "みる"
+        }
+      ]
+    },
+    {
+      "ja": "遊ぶ",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "play-with",
+          "english": {
+            "base": "play",
+            "past": "played",
+            "participle": "played",
+            "progressive": "playing",
+            "third": "plays"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "と"
+              ],
+              "prefix": "with"
+            }
+          ]
+        },
+        {
+          "id": "hang-out",
+          "english": {
+            "base": "hang out",
+            "past": "hung out",
+            "participle": "hung out",
+            "progressive": "hanging out",
+            "third": "hangs out"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "で"
+              ],
+              "prefix": "at"
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "あそぶ"
+        }
+      ]
+    },
+    {
+      "ja": "釣れる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "caught",
+          "english": {
+            "base": "catch",
+            "past": "caught",
+            "participle": "caught",
+            "progressive": "catching",
+            "third": "catches"
+          },
+          "arguments": [
+            {
+              "kind": "fish",
+              "particles": [
+                "が"
+              ],
+              "bare": true
+            }
+          ],
+          "aspects": [
+            "past",
+            "past_negative",
+            "perfect_negative"
+          ],
+          "aspectOverride": {
+            "past_negative": "potential_past_negative"
+          }
+        }
+      ],
+      "readings": [
+        {
+          "ja": "つれる"
+        }
+      ]
+    },
+    {
+      "ja": "落ちる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "connection-lost",
+          "english": {
+            "base": "disconnect",
+            "past": "got disconnected",
+            "participle": "got disconnected",
+            "progressive": "disconnecting",
+            "third": "disconnects"
+          },
+          "arguments": [
+            {
+              "kind": "connection",
+              "particles": [
+                "が",
+                "から"
+              ],
+              "bare": true,
+              "suppress": true
+            }
+          ],
+          "aspects": [
+            "past",
+            "perfect_negative"
+          ],
+          "statementOnly": true
+        },
+        {
+          "id": "crash",
+          "english": {
+            "base": "crash",
+            "past": "crashed",
+            "participle": "crashed",
+            "progressive": "crashing",
+            "third": "crashes"
+          },
+          "arguments": [
+            {
+              "kind": "software",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        },
+        {
+          "id": "fail-selection",
+          "english": {
+            "base": "fail",
+            "past": "failed",
+            "participle": "failed",
+            "progressive": "failing",
+            "third": "fails"
+          },
+          "arguments": [
+            {
+              "kind": "exam",
+              "particles": [
+                "に",
+                "も",
+                "は"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "physical-fall",
+          "english": {
+            "base": "fall",
+            "past": "fell",
+            "participle": "fallen",
+            "progressive": "falling",
+            "third": "falls"
+          },
+          "arguments": [
+            {
+              "kind": "fallable",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        },
+        {
+          "id": "physical-fall-origin",
+          "english": {
+            "base": "fall",
+            "past": "fell",
+            "participle": "fallen",
+            "progressive": "falling",
+            "third": "falls"
+          },
+          "arguments": [
+            {
+              "kind": "height",
+              "particles": [
+                "から"
+              ],
+              "prefix": "from",
+              "order": 1
+            },
+            {
+              "kind": "fallable",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true,
+              "order": 0
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "おちる"
+        }
+      ]
+    },
+    {
+      "ja": "取る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "get-item",
+          "english": {
+            "base": "pick up",
+            "past": "picked up",
+            "participle": "picked up",
+            "progressive": "picking up",
+            "third": "picks up"
+          },
+          "arguments": [
+            {
+              "kind": "pickable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "reserve",
+          "english": {
+            "base": "book",
+            "past": "booked",
+            "participle": "booked",
+            "progressive": "booking",
+            "third": "books"
+          },
+          "arguments": [
+            {
+              "kind": "reservation",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "remove",
+          "english": {
+            "base": "take off",
+            "past": "took off",
+            "participle": "taken off",
+            "progressive": "taking off",
+            "third": "takes off"
+          },
+          "arguments": [
+            {
+              "kind": "removable",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "とる"
+        }
+      ]
+    },
+    {
+      "ja": "持っていく",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "take-along",
+          "english": {
+            "base": "bring",
+            "past": "brought",
+            "participle": "brought",
+            "progressive": "bringing",
+            "third": "brings"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "te": "持っていって",
+      "ta": "持っていった",
+      "readings": [
+        {
+          "ja": "もっていく",
+          "te": "もっていって",
+          "ta": "もっていった"
+        }
+      ]
+    },
+    {
+      "ja": "持って行く",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "take-along-kanji",
+          "english": {
+            "base": "bring",
+            "past": "brought",
+            "participle": "brought",
+            "progressive": "bringing",
+            "third": "brings"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "te": "持って行って",
+      "ta": "持って行った"
+    },
+    {
+      "ja": "持ってくる",
+      "class": "irregular",
+      "predicates": [
+        {
+          "id": "bring-here",
+          "english": {
+            "base": "bring",
+            "past": "brought",
+            "participle": "brought",
+            "progressive": "bringing",
+            "third": "brings"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        }
+      ],
+      "stems": [
+        "持ってこ",
+        "持ってき",
+        "持ってこられ",
+        "持ってこられ",
+        "持ってこさせ",
+        "持ってこい",
+        "持ってこよう",
+        "持ってくれば",
+        "持ってきて",
+        "持ってきた"
+      ],
+      "readings": [
+        {
+          "ja": "もってくる",
+          "stems": [
+            "もってこ",
+            "もってき",
+            "もってこられ",
+            "もってこられ",
+            "もってこさせ",
+            "もってこい",
+            "もってこよう",
+            "もってくれば",
+            "もってきて",
+            "もってきた"
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "持つ",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "have",
+          "english": {
+            "base": "have",
+            "past": "had",
+            "participle": "had",
+            "progressive": "having",
+            "third": "has"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ],
+          "progressiveAsPlain": true,
+          "aspects": [
+            "progressive",
+            "perfect_negative",
+            "polite"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "もつ"
+        }
+      ]
+    },
+    {
+      "ja": "開く",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "opens",
+          "english": {
+            "base": "open",
+            "past": "opened",
+            "participle": "opened",
+            "progressive": "opening",
+            "third": "opens"
+          },
+          "arguments": [
+            {
+              "kind": "openable",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ],
+          "progressiveState": "open"
+        }
+      ],
+      "readings": [
+        {
+          "ja": "あく"
+        }
+      ]
+    },
+    {
+      "ja": "入る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "enter",
+          "english": {
+            "base": "enter",
+            "past": "entered",
+            "participle": "entered",
+            "progressive": "entering",
+            "third": "enters"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "enter-alone",
+          "english": {
+            "base": "come in",
+            "past": "came in",
+            "participle": "come in",
+            "progressive": "coming in",
+            "third": "comes in"
+          },
+          "arguments": [],
+          "aspects": [
+            "request",
+            "polite_request",
+            "permission",
+            "prohibition",
+            "potential",
+            "potential_negative"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "はいる"
+        }
+      ]
+    },
+    {
+      "ja": "会う",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "meet",
+          "english": {
+            "base": "meet",
+            "past": "met",
+            "participle": "met",
+            "progressive": "meeting",
+            "third": "meets"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "と"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "meet-at",
+          "english": {
+            "base": "meet",
+            "past": "met",
+            "participle": "met",
+            "progressive": "meeting",
+            "third": "meets"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "で"
+              ],
+              "prefix": "at",
+              "order": 1
+            },
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "と"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "あう"
+        }
+      ]
+    },
+    {
+      "ja": "行く",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "go",
+          "english": {
+            "base": "go",
+            "past": "went",
+            "participle": "gone",
+            "progressive": "going",
+            "third": "goes"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "へ",
+                "まで"
+              ],
+              "bare": true,
+              "prefix": "to"
+            }
+          ]
+        },
+        {
+          "id": "go-with",
+          "english": {
+            "base": "go",
+            "past": "went",
+            "participle": "gone",
+            "progressive": "going",
+            "third": "goes"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "と"
+              ],
+              "prefix": "with",
+              "order": 1
+            },
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "へ",
+                "まで"
+              ],
+              "bare": true,
+              "prefix": "to",
+              "order": 0
+            }
+          ]
+        }
+      ],
+      "te": "行って",
+      "ta": "行った",
+      "readings": [
+        {
+          "ja": "いく",
+          "te": "いって",
+          "ta": "いった"
+        }
+      ]
+    },
+    {
+      "ja": "来る",
+      "class": "irregular",
+      "predicates": [
+        {
+          "id": "come",
+          "english": {
+            "base": "come",
+            "past": "came",
+            "participle": "come",
+            "progressive": "coming",
+            "third": "comes"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "へ",
+                "まで"
+              ],
+              "bare": true,
+              "prefix": "to"
+            }
+          ]
+        },
+        {
+          "id": "come-alone",
+          "english": {
+            "base": "come",
+            "past": "came",
+            "participle": "come",
+            "progressive": "coming",
+            "third": "comes"
+          },
+          "arguments": [],
+          "aspects": [
+            "potential",
+            "potential_negative",
+            "request",
+            "polite_request",
+            "negative",
+            "past_negative",
+            "past"
+          ]
+        }
+      ],
+      "stems": [
+        "来",
+        "来",
+        "来られ",
+        "来られ",
+        "来させ",
+        "来い",
+        "来よう",
+        "来れば",
+        "来て",
+        "来た"
+      ],
+      "readings": [
+        {
+          "ja": "くる",
+          "stems": [
+            "こ",
+            "き",
+            "こられ",
+            "こられ",
+            "こさせ",
+            "こい",
+            "こよう",
+            "くれば",
+            "きて",
+            "きた"
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "着く",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "arrive",
+          "english": {
+            "base": "arrive",
+            "past": "arrived",
+            "participle": "arrived",
+            "progressive": "arriving",
+            "third": "arrives"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "へ"
+              ],
+              "bare": true,
+              "prefix": "at"
+            }
+          ],
+          "progressiveResult": true
+        }
+      ],
+      "readings": [
+        {
+          "ja": "つく"
+        }
+      ]
+    },
+    {
+      "ja": "帰る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "go-home",
+          "english": {
+            "base": "go home",
+            "past": "went home",
+            "participle": "gone home",
+            "progressive": "going home",
+            "third": "goes home"
+          },
+          "arguments": []
+        }
+      ],
+      "readings": [
+        {
+          "ja": "かえる"
+        }
+      ]
+    },
+    {
+      "ja": "待つ",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "wait",
+          "english": {
+            "base": "wait",
+            "past": "waited",
+            "participle": "waited",
+            "progressive": "waiting",
+            "third": "waits"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "prefix": "for"
+            }
+          ]
+        },
+        {
+          "id": "wait-place",
+          "english": {
+            "base": "wait",
+            "past": "waited",
+            "participle": "waited",
+            "progressive": "waiting",
+            "third": "waits"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "で"
+              ],
+              "prefix": "at"
+            }
+          ]
+        },
+        {
+          "id": "wait-alone",
+          "english": {
+            "base": "wait",
+            "past": "waited",
+            "participle": "waited",
+            "progressive": "waiting",
+            "third": "waits"
+          },
+          "arguments": [],
+          "aspects": [
+            "request",
+            "polite_request",
+            "volitional",
+            "past_negative",
+            "want"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "まつ"
+        }
+      ]
+    },
+    {
+      "ja": "置く",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "put",
+          "english": {
+            "base": "put",
+            "past": "put",
+            "participle": "put",
+            "progressive": "putting",
+            "third": "puts"
+          },
+          "arguments": [
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ]
+            },
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "で"
+              ],
+              "prefix": "at"
+            }
+          ]
+        },
+        {
+          "id": "put-reordered",
+          "english": {
+            "base": "put",
+            "past": "put",
+            "participle": "put",
+            "progressive": "putting",
+            "third": "puts"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "で"
+              ],
+              "prefix": "at",
+              "order": 1
+            },
+            {
+              "kind": "trade",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "order": 0
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "おく"
+        }
+      ]
+    },
+    {
+      "ja": "寝る",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "sleep",
+          "english": {
+            "base": "go to bed",
+            "past": "went to bed",
+            "participle": "gone to bed",
+            "progressive": "going to bed",
+            "third": "goes to bed"
+          },
+          "arguments": [],
+          "progressiveState": "asleep",
+          "aspects": [
+            "past_progressive",
+            "perfect_negative",
+            "progressive"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "ねる"
+        }
+      ]
+    },
+    {
+      "ja": "起きる",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "wake",
+          "english": {
+            "base": "wake up",
+            "past": "woke up",
+            "participle": "woken up",
+            "progressive": "waking up",
+            "third": "wakes up"
+          },
+          "arguments": [],
+          "progressiveState": "awake",
+          "aspects": [
+            "past_progressive",
+            "perfect_negative",
+            "progressive"
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "おきる"
+        }
+      ]
+    },
+    {
+      "ja": "かける",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "lock",
+          "english": {
+            "base": "lock",
+            "past": "locked",
+            "participle": "locked",
+            "progressive": "locking",
+            "third": "locks"
+          },
+          "arguments": [
+            {
+              "kind": "door",
+              "particles": [
+                "に"
+              ]
+            },
+            {
+              "kind": "lock",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "suppress": true
+            }
+          ]
+        },
+        {
+          "id": "phone",
+          "english": {
+            "base": "make",
+            "past": "made",
+            "participle": "made",
+            "progressive": "making",
+            "third": "makes"
+          },
+          "arguments": [
+            {
+              "kind": "phone",
+              "particles": [
+                "を"
+              ],
+              "bare": true
+            }
+          ]
+        },
+        {
+          "id": "phone-person",
+          "english": {
+            "base": "call",
+            "past": "called",
+            "participle": "called",
+            "progressive": "calling",
+            "third": "calls"
+          },
+          "arguments": [
+            {
+              "kind": "person",
+              "particles": [
+                "に",
+                "へ"
+              ]
+            },
+            {
+              "kind": "phone",
+              "particles": [
+                "を"
+              ],
+              "bare": true,
+              "suppress": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "ja": "降る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "rain",
+          "english": {
+            "base": "rain",
+            "past": "rained",
+            "participle": "rained",
+            "progressive": "raining",
+            "third": "rains"
+          },
+          "arguments": [
+            {
+              "kind": "rain",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        },
+        {
+          "id": "snow",
+          "english": {
+            "base": "snow",
+            "past": "snowed",
+            "participle": "snowed",
+            "progressive": "snowing",
+            "third": "snows"
+          },
+          "arguments": [
+            {
+              "kind": "snow",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "ふる"
+        }
+      ]
+    },
+    {
+      "ja": "鳴る",
+      "class": "godan",
+      "predicates": [
+        {
+          "id": "ring",
+          "english": {
+            "base": "ring",
+            "past": "rang",
+            "participle": "rung",
+            "progressive": "ringing",
+            "third": "rings"
+          },
+          "arguments": [
+            {
+              "kind": "ringable",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "なる"
+        }
+      ]
+    },
+    {
+      "ja": "生える",
+      "class": "ichidan",
+      "predicates": [
+        {
+          "id": "grow",
+          "english": {
+            "base": "grow",
+            "past": "grew",
+            "participle": "grown",
+            "progressive": "growing",
+            "third": "grows"
+          },
+          "arguments": [
+            {
+              "kind": "growing",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        },
+        {
+          "id": "grow-place",
+          "english": {
+            "base": "grow",
+            "past": "grew",
+            "participle": "grown",
+            "progressive": "growing",
+            "third": "grows"
+          },
+          "arguments": [
+            {
+              "kind": "place",
+              "particles": [
+                "に",
+                "で"
+              ],
+              "prefix": "in"
+            },
+            {
+              "kind": "growing",
+              "particles": [
+                "が",
+                "は"
+              ],
+              "bare": true,
+              "asSubject": true
+            }
+          ]
+        }
+      ],
+      "readings": [
+        {
+          "ja": "はえる"
+        }
+      ]
+    }
+  ],
+  "nounKinds": {
+    "trade": [
+      "item",
+      "food"
+    ],
+    "sendable": [
+      "item",
+      "camera"
+    ],
+    "fallable": [
+      "item"
+    ],
+    "pickable": [
+      "item",
+      "food",
+      "clothing"
+    ],
+    "creature": [
+      "fish"
+    ]
+  }
+}

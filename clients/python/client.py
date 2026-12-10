@@ -26,7 +26,8 @@ SLOT_CATEGORIES = {
     "color": ("colors", "color"), "action": ("actions", "action"), "state": ("states", "state"),
     "anime": ("media.anime",), "character": ("media.character",), "manga": ("media.manga",),
     "light_novel": ("media.light_novel",), "work": ("media.anime", "media.manga", "media.light_novel"),
-    "game": ("domain.gaming.titles",), "food": ("domain.food", "acnl.food", "acnl.fruit"), "person": ("domain.names", "domain.people", "media.character"),
+    "game": ("domain.gaming.titles",), "food": ("domain.food", "acnl.food", "acnl.fruit"),
+    "person": ("domain.names", "domain.people", "media.character", "acnl.villagers", "acnl.npcs"),
     "song": ("domain.music.songs",), "artist": ("domain.music.artists",), "film": ("domain.movies",),
     "species": ("domain.animals", "domain.plants"), "animal": ("domain.animals",), "team": ("domain.sports",), "brand": ("domain.brands",),
 }
